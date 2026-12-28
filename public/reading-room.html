@@ -21,6 +21,11 @@
     <textarea id="rr-note-text" maxlength="2000" rows="4" placeholder="Write your own private note…" disabled></textarea>
     <div class="rr-note-actions"><button type="button" id="rr-note-save" disabled>Save note</button><button type="button" id="rr-note-delete" disabled>Delete note</button><a href="/bookshelf.html#page-notes-panel">All my page notes</a></div>
   </section>
+  <section id="rr-highlights" class="rr-highlights" hidden aria-label="Private PDF highlights">
+    <div><strong>My PDF highlights</strong><p id="rr-highlight-status" role="status" aria-live="polite">Select a region on the page to highlight.</p></div>
+    <div class="rr-highlight-actions"><button type="button" id="rr-highlight-mode" aria-pressed="false" disabled>Draw highlight</button><button type="button" id="rr-highlight-save" disabled>Save highlight</button><button type="button" id="rr-highlight-cancel" disabled>Cancel draft</button><a href="/bookshelf.html#page-highlights-panel">All my highlights</a></div>
+    <div id="rr-highlight-list" class="rr-highlight-list"></div>
+  </section>
   <form class="pdf-find" id="rr-find-form"><label class="sr-only" for="rr-find">Search document text</label><input id="rr-find" type="search" placeholder="Find text in this PDF" maxlength="150"><button type="submit">Find</button><button type="button" id="rr-stop" hidden>Stop</button><span id="rr-find-status" role="status"></span></form>
   <div id="rr-find-results" class="pdf-find-results" hidden></div>
   <p id="rr-pdf-status" role="status" aria-live="polite">Opening the PDF…</p>

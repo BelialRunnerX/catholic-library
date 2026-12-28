@@ -1,4 +1,5 @@
 import * as pdfjs from '/pdfjs/pdf.min.mjs';
+import {point,rectangle,valid,paint} from '/pdf-highlight.mjs';
 pdfjs.GlobalWorkerOptions.workerSrc='/pdfjs/pdf.worker.min.mjs';
 const $=id=>document.getElementById(id);
 const levels=['.75','1','1.25','1.5','2','2.5'];
@@ -40,6 +41,60 @@ export async function startPdfReader(id,edition){
   }catch(e){if(notePage===n)noteStatus.textContent=e.message;}finally{noteBusy=false;noteControls();}
  }
  noteSave.onclick=()=>noteWrite('POST');noteDelete.onclick=()=>noteWrite('DELETE');
+ const highSection=$('rr-highlights'),highStatus=$('rr-highlight-status'),highMode=$('rr-highlight-mode'),highSave=$('rr-highlight-save'),highCancel=$('rr-highlight-cancel'),highList=$('rr-highlight-list');
+ let highReady=false,highCsrf='',highBusy=false,highDrawing=false,overlay=null,draft=null,drag=null;
+ const highlights=new Map(),highlightKey=r=>r.page+":"+r.highlight_id;
+ const currentHighlights=()=>[...highlights.values()].filter(r=>r.page===page);
+ function highPaint(){if(overlay&&renderedPage===page)paint(overlay,currentHighlights(),draft?.page===page?draft:null);}
+ function highControls(){
+  const ok=highReady&&renderedPage===page&&!highBusy&&!!overlay;
+  highMode.disabled=!ok;highMode.setAttribute('aria-pressed',String(ok&&highDrawing));
+  highMode.textContent=highDrawing?'Stop drawing':'Draw highlight';
+  highSave.disabled=!ok||!!drag||!draft||draft.page!==page||!draft.highlight_id||!valid(draft);
+  highCancel.disabled=!draft||draft.page!==page||highBusy;
+  if(overlay)overlay.classList.toggle('drawing',ok&&highDrawing);
+ }
+ function highShow(){
+  if(!highReady)return;
+  highList.replaceChildren();
+  const rows=currentHighlights();
+  for(let i=0;i<rows.length;i++){
+   const r=rows[i],b=document.createElement('button');b.type='button';b.textContent='Remove highlight '+(i+1);b.disabled=highBusy;
+   b.onclick=()=>highWrite('DELETE',r);highList.append(b);
+  }
+  highStatus.textContent=rows.length+' saved highlight'+(rows.length===1?'':'s')+' on page '+page+'. '+(draft?.page===page?'Unsaved highlight. Save or cancel it.':'Select Draw highlight to mark a region.');
+  highPaint();highControls();
+ }
+ function cancelDrawing(){drag=null;highDrawing=false;draft=null;highPaint();highControls();}
+ highMode.onclick=()=>{if(!highReady||renderedPage!==page||highBusy)return;highDrawing=!highDrawing;drag=null;highControls();highStatus.textContent=highDrawing?'Drag over a region of the PDF page, then choose Save highlight.':'Drawing stopped. Existing highlights are unchanged.';};
+ highCancel.onclick=()=>{cancelDrawing();highShow();};
+ async function highWrite(method,row){
+  if(!highCsrf||!highReady||highBusy||!row||row.page!==page||renderedPage!==page)return;
+  if(method==='POST'&&(drag||!row.highlight_id||!valid(row)))return;
+  if(method==='DELETE'&&!confirm('Remove this private highlight?'))return;
+  highBusy=true;highDrawing=false;highControls();highShow();
+  const payload={edition_id:id,pdf_sha:edition.sha256,page:row.page,highlight_id:row.highlight_id};
+  if(method==='POST')Object.assign(payload,{x0:row.x0,y0:row.y0,x1:row.x1,y1:row.y1});
+  try{
+   await privateRequest('/api/page-highlights',{method,headers:{'Content-Type':'application/json','X-CSRF-Token':highCsrf},body:JSON.stringify(payload)});
+   if(method==='POST'){highlights.set(highlightKey(row),{...row});if(draft?.highlight_id===row.highlight_id)draft=null;}
+   else highlights.delete(highlightKey(row));
+   if(row.page===page)highStatus.textContent=method==='POST'?'Highlight saved privately.':'Highlight removed.';
+  }catch(e){highStatus.textContent=e.message;return;}
+  finally{highBusy=false;highControls();highPaint();if(row.page===page){const message=highStatus.textContent;highShow();highStatus.textContent=message;}}
+ }
+ highSave.onclick=()=>highWrite('POST',draft);
+ function mountHighlights(canvas){
+  if(!highReady){holder.replaceChildren(canvas);return;}
+  const wrapper=document.createElement('div');wrapper.className='pdf-page-wrap';wrapper.append(canvas);
+  const layer=document.createElement('canvas');layer.className='rr-highlight-overlay';layer.setAttribute('aria-hidden','true');layer.width=canvas.width;layer.height=canvas.height;wrapper.append(layer);holder.replaceChildren(wrapper);overlay=layer;
+  function local(e){return point(layer.getBoundingClientRect(),e.clientX,e.clientY);}
+  function active(){return overlay===layer&&renderedPage===page&&highDrawing&&!highBusy;}
+  layer.onpointerdown=e=>{if(!active()||e.button!==0||drag)return;const a=local(e);if(!a)return;e.preventDefault();drag={id:e.pointerId,start:a,page};layer.setPointerCapture(e.pointerId);draft=null;highPaint();highControls();};
+  layer.onpointermove=e=>{if(!active()||!drag||drag.id!==e.pointerId||drag.page!==page)return;const rect=rectangle(drag.start,local(e));draft=rect?{...rect,page,highlight_id:''}:null;highPaint();};
+  layer.onpointerup=e=>{if(!active()||!drag||drag.id!==e.pointerId||drag.page!==page)return;const rect=rectangle(drag.start,local(e));drag=null;if(layer.hasPointerCapture(e.pointerId))layer.releasePointerCapture(e.pointerId);draft=rect?{...rect,page,highlight_id:crypto.randomUUID()}:null;highDrawing=false;highShow();if(!rect)highStatus.textContent='Region too small. Draw a larger rectangle.';};
+  layer.onpointercancel=e=>{if(overlay===layer&&drag?.id===e.pointerId){cancelDrawing();highShow();}};
+ }
  function markerControls(){
   save.disabled=!csrf||saving||renderedPage!==page;resume.hidden=!csrf||!savedPage||savedPage===page;resume.textContent='Resume page '+(savedPage||'');
  }
@@ -51,6 +106,8 @@ export async function startPdfReader(id,edition){
   else {
    noteCsrf=account.csrfToken||'';
    if(noteCsrf){noteSection.hidden=false;try{const saved=await privateRequest('/api/page-notes?edition='+encodeURIComponent(id));for(const row of saved.items||[])if(row.available&&row.pdf_sha===edition.sha256&&Number.isInteger(row.page)&&row.page>=1&&row.page<=doc.numPages)pageNotes.set(row.page,String(row.note||''));notesReady=true;}catch{noteStatus.textContent='Page notes temporarily unavailable.';}}
+   highCsrf=account.csrfToken||'';
+   if(highCsrf){highSection.hidden=false;try{const saved=await privateRequest('/api/page-highlights?edition='+encodeURIComponent(id));for(const row of saved.items||[])if(row.available&&row.pdf_sha===edition.sha256&&Number.isInteger(row.page)&&row.page>=1&&row.page<=doc.numPages&&valid(row)&&typeof row.highlight_id==='string')highlights.set(highlightKey(row),row);highReady=true;}catch{highStatus.textContent='Highlights temporarily unavailable.';}}
    const marks=await privateRequest('/api/reading-progress?edition='+encodeURIComponent(id));
    const marker=(marks.items||[]).find(x=>x.available&&x.pdf_sha===edition.sha256&&Number.isInteger(x.page)&&x.page>=1&&x.page<=doc.numPages);
    csrf=account.csrfToken||'';savedPage=marker?.page||null;save.hidden=!csrf;if(savedPage&&!explicit)page=savedPage;markerStatus();
@@ -73,7 +130,8 @@ export async function startPdfReader(id,edition){
   $('rr-zoom').value=zoom;$('rr-zoom-out').disabled=zoom===levels[0];$('rr-zoom-in').disabled=zoom===levels[levels.length-1];
  }
  async function draw(n=page,scroll=true){
-  page=clamp(Number(n)||1,1,doc.numPages);renderedPage=null;controls();markerControls();noteControls();
+  const targetPage=clamp(Number(n)||1,1,doc.numPages);if(targetPage!==page){draft=null;drag=null;highDrawing=false;}else if(drag){drag=null;draft=null;highDrawing=false;}
+  page=targetPage;renderedPage=null;controls();markerControls();noteControls();highControls();
   const t=++serial;if(renderTask)renderTask.cancel();
   $('rr-pdf-status').textContent='Rendering page '+page+' of '+doc.numPages+'…';
   try{
@@ -90,10 +148,10 @@ export async function startPdfReader(id,edition){
    const ctx=canvas.getContext('2d',{alpha:false});
    const drawTask=p.render({canvasContext:ctx,viewport,transform:res!==1?[res,0,0,res,0,0]:null});
    renderTask=drawTask;await drawTask.promise;if(t!==serial)return;
-   holder.replaceChildren(canvas);renderTask=null;
+   mountHighlights(canvas);renderTask=null;
    if(scroll)stage.scrollTo({top:0,left:0});
    $('rr-pdf-status').textContent='Page '+page+' of '+doc.numPages+' · '+Math.round(scale*100)+'%';
-   renderedPage=page;markerControls();noteShow(page);
+   renderedPage=page;markerControls();noteShow(page);highShow();
   }catch(err){if(t!==serial||err?.name==='RenderingCancelledException')return;$('rr-pdf-status').textContent='Unable to render this page. Use Open PDF separately or Download PDF.';if(!holder.firstChild)throw err;}
  }
  function go(n){draw(n).catch(()=>{});}

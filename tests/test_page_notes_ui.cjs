@@ -1,17 +1,18 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const source=fs.readFileSync('public/pdf-reader.mjs','utf8').replace(/^import \* as pdfjs from .*;\n/,'').replace('export async function startPdfReader','async function startPdfReader')+'\nstartPdfReader';
+const source=fs.readFileSync('public/pdf-reader.mjs','utf8').replace(/^import \* as pdfjs from .*;\n/,'').replace(/^import \{point,rectangle,valid,paint\} from .*;\n/m,'').replace('export async function startPdfReader','async function startPdfReader')+'\nstartPdfReader';
 const digest='a'.repeat(64),edition={sha256:digest,pages:4};
 function fixture(signedIn=true){
  const controls=new Map(),writes=[],notes=new Map([[2,'Saved page two note']]);
  const newElement=()=>({hidden:false,disabled:false,value:'',textContent:'',style:{},clientWidth:700,children:[],get firstChild(){return this.children[0]},replaceChildren(...x){this.children=x},append(x){this.children.push(x)},setAttribute(){},addEventListener(){},scrollTo(){},getContext(){return {}},blur(){}});
  const get=id=>{if(!controls.has(id))controls.set(id,newElement());return controls.get(id);};
- for(const id of ['rr-page-notes','rr-progress-save','rr-progress-resume','rr-progress-signin'])get(id).hidden=true;
+ for(const id of ['rr-page-notes','rr-progress-save','rr-progress-resume','rr-progress-signin','rr-highlights'])get(id).hidden=true;
  const document={getElementById:get,createElement:newElement,addEventListener(){}};
  const doc={numPages:4,async getPage(n){return {getViewport:({scale})=>({width:500*scale,height:700*scale}),render:()=>({promise:Promise.resolve(),cancel(){}}),getTextContent:async()=>({items:[{str:'Page '+n}]})};}};
  const response=(data,status=200)=>({ok:status<400,json:async()=>data});
  async function fetch(path,opts={}){
   if(path==='/api/account')return response({signedIn,csrfToken:signedIn?'csrf-token':''});
+  if(path.startsWith('/api/page-highlights'))return response({error:'QA unavailable'},503);
   if(path.startsWith('/api/reading-progress'))return response({items:[]});
   if(path.startsWith('/api/page-notes')){
    if(!signedIn)return response({error:'Not signed in'},401);

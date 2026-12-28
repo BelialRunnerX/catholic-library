@@ -37,7 +37,7 @@ PUBLIC_FILES = {
     "/home.css": "home.css", "/home.js": "home.js", "/collections.js": "collections.js",
     "/support": "support.html", "/support.html": "support.html",
     "/reading-room": "reading-room.html", "/reading-room.html": "reading-room.html",
-    "/reading-room.js": "reading-room.js", "/pdf-reader.mjs":"pdf-reader.mjs", "/reading-room.css": "reading-room.css",
+    "/reading-room.js": "reading-room.js", "/pdf-highlight.mjs":"pdf-highlight.mjs", "/pdf-reader.mjs":"pdf-reader.mjs", "/reading-room.css": "reading-room.css",
     "/bookshelf": "bookshelf.html", "/bookshelf/": "bookshelf.html",
     "/bookshelf.html": "bookshelf.html", "/catalog.json": "catalog.json",
     "/catalogue-status.json": "catalogue-status.json",
@@ -93,6 +93,19 @@ CREATE TABLE IF NOT EXISTS page_notes(
 );
 CREATE INDEX IF NOT EXISTS page_notes_recent ON page_notes(user_id,updated_at DESC);
 
+CREATE TABLE IF NOT EXISTS page_highlights(
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    edition_id TEXT NOT NULL, pdf_sha TEXT NOT NULL, title TEXT NOT NULL, author TEXT NOT NULL,
+    page INTEGER NOT NULL CHECK(page BETWEEN 1 AND 10000),
+    pages INTEGER NOT NULL CHECK(pages BETWEEN page AND 10000),
+    highlight_id TEXT NOT NULL,
+    x0 INTEGER NOT NULL CHECK(x0 BETWEEN 0 AND 999999),
+    y0 INTEGER NOT NULL CHECK(y0 BETWEEN 0 AND 999999),
+    x1 INTEGER NOT NULL CHECK(x1 BETWEEN x0+1 AND 1000000),
+    y1 INTEGER NOT NULL CHECK(y1 BETWEEN y0+1 AND 1000000),
+    updated_at INTEGER NOT NULL, PRIMARY KEY(user_id,edition_id,pdf_sha,page,highlight_id)
+);
+CREATE INDEX IF NOT EXISTS page_highlights_recent ON page_highlights(user_id,updated_at DESC);
 CREATE TABLE IF NOT EXISTS rate_limits(
     key TEXT PRIMARY KEY, hits INTEGER NOT NULL, expires_at INTEGER NOT NULL
 );
@@ -462,6 +475,59 @@ class Library:
                     (uid,eid,sha256,current["title"],current["author"],page,total,note,int(time.time()*1000)))
         return private_json({"ok":True})
 
+    def highlights_get(self, request: Request, archive: Archive, edition=None):
+        if edition is not None and (not isinstance(edition,str) or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,79}",edition)):
+            raise ApiError(400,"Invalid edition identifier.")
+        with self.db() as c:
+            sess=self.require_session(request,c)
+            query="SELECT edition_id,pdf_sha,title,author,page,pages,highlight_id,x0,y0,x1,y1,updated_at FROM page_highlights WHERE user_id=?"
+            params=[sess["user_id"]]
+            if edition is not None:query+=" AND edition_id=?";params.append(edition)
+            rows=c.execute(query+" ORDER BY updated_at DESC,edition_id,pdf_sha,page,highlight_id LIMIT ?",(*params,MAX_BOOKS)).fetchall()
+        records=archive.pdf_records(only=edition) if rows else {}
+        result=[]
+        for row in rows:
+            item=dict(row); current=records.get(item["edition_id"])
+            item["available"]=bool(current and current["sha256"]==item["pdf_sha"] and current.get("pages")==item["pages"])
+            item["reader_url"]=f'/reading-room.html?edition={item["edition_id"]}&page={item["page"]}' if item["available"] else None
+            result.append(item)
+        return private_json({"items":result})
+
+    def highlights_write(self, request: Request, data:dict, archive:Archive, delete=False):
+        sess=self.require_session(request);self.require_csrf(request,sess)
+        eid,sha256,page,hid=(data.get(k) for k in ("edition_id","pdf_sha","page","highlight_id"))
+        if not isinstance(eid,str) or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,79}",eid) or not isinstance(sha256,str) or not re.fullmatch(r"[0-9a-f]{64}",sha256) or type(page) is not int or not 1<=page<=10000 or not isinstance(hid,str) or not re.fullmatch(r"[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}",hid):
+            raise ApiError(400,"Invalid edition, file digest, page or highlight identifier.")
+        self.rate([("highlight-write:"+str(sess["user_id"]),180,300)])
+        if not delete:
+            x0,y0,x1,y1=(data.get(k) for k in ("x0","y0","x1","y1"))
+            # Millionths of the exact PDF page's intrinsic displayed orientation.
+            if any(type(n) is not int for n in (x0,y0,x1,y1)) or not (0<=x0<x1<=1000000 and 0<=y0<y1<=1000000 and x1-x0>=1000 and y1-y0>=1000):
+                raise ApiError(400,"Highlight rectangle must lie inside the PDF page.")
+            current=archive.pdf_record(eid)
+            if not current:raise ApiError(404,"Edition unavailable.")
+            if current["sha256"]!=sha256:raise ApiError(409,"This exact PDF edition has changed. Open it again before highlighting.")
+            total=current.get("pages")
+            if type(total) is not int or not 1<=total<=10000:raise ApiError(409,"Verified page metadata is temporarily unavailable.")
+            if page>total:raise ApiError(400,"Page is outside this exact PDF edition.")
+        with self.db() as c:
+            c.execute("BEGIN IMMEDIATE");sess=self.require_session(request,c);self.require_csrf(request,sess);uid=sess["user_id"]
+            key=(uid,eid,sha256,page,hid)
+            if delete:
+                c.execute("DELETE FROM page_highlights WHERE user_id=? AND edition_id=? AND pdf_sha=? AND page=? AND highlight_id=?",key)
+            else:
+                existing=c.execute("SELECT x0,y0,x1,y1 FROM page_highlights WHERE user_id=? AND edition_id=? AND pdf_sha=? AND page=? AND highlight_id=?",key).fetchone()
+                if existing:
+                    if tuple(existing)!=(x0,y0,x1,y1):raise ApiError(409,"Highlight identifier already used for a different rectangle.")
+                else:
+                    count=c.execute("SELECT COUNT(*) FROM page_highlights WHERE user_id=?",(uid,)).fetchone()[0]
+                    page_count=c.execute("SELECT COUNT(*) FROM page_highlights WHERE user_id=? AND edition_id=? AND pdf_sha=? AND page=?",key[:4]).fetchone()[0]
+                    if count>=MAX_BOOKS or page_count>=50:raise ApiError(409,"Highlight limit reached. Remove a highlight first.")
+                    c.execute("""INSERT INTO page_highlights(user_id,edition_id,pdf_sha,page,highlight_id,title,author,pages,x0,y0,x1,y1,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)""",(*key,current["title"],current["author"],total,x0,y0,x1,y1,int(time.time()*1000)))
+        return private_json({"ok":True})
+
+
+
 
 def credentials(data):
     username, password = data.get("username"), data.get("password")
@@ -636,6 +702,20 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
     async def delete_page_note(request:Request):
         library.require_origin(request);data=await read_json(request)
         return await run_in_threadpool(library.page_notes_write,request,data,archive,True)
+
+    @web.get("/api/page-highlights")
+    def page_highlights(request: Request, edition: str | None = None):
+        return library.highlights_get(request,archive,edition)
+
+    @web.post("/api/page-highlights")
+    async def save_page_highlight(request:Request):
+        library.require_origin(request);data=await read_json(request)
+        return await run_in_threadpool(library.highlights_write,request,data,archive)
+
+    @web.delete("/api/page-highlights")
+    async def delete_page_highlight(request:Request):
+        library.require_origin(request);data=await read_json(request)
+        return await run_in_threadpool(library.highlights_write,request,data,archive,True)
 
     @web.get("/api/text-search")
     def text_search(request: Request, q: str, phrase: bool = False, edition: str | None = None):

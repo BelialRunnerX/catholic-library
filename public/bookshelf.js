@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id),form=$('book-form'),fields=Object.fromEn
 const esc=s=>String(s??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
 const labels={'to-read':'Want to read',reading:'Currently reading',read:'Completed',reference:'Reference'};
 const message=s=>$('shelf-message').textContent=s;
-let items=[],progressItems=[],progressSerial=0,noteItems=[],noteSerial=0,filter='all',pending=new URLSearchParams(location.search).get('add'),csrf='',authMode='login';
+let items=[],progressItems=[],progressSerial=0,noteItems=[],noteSerial=0,highlightItems=[],highlightSerial=0,filter='all',pending=new URLSearchParams(location.search).get('add'),csrf='',authMode='login';
 const authForm=$('auth-form');
 const request=async(path,opts={})=>{let headers={...(opts.method?{'Content-Type':'application/json','X-CSRF-Token':csrf}:{}),...(opts.headers||{})};let res=await fetch(path,{credentials:'same-origin',cache:'no-store',...opts,headers});if(!res.ok){let x=await res.json().catch(()=>({}));throw new Error(x.error||'Request failed ('+res.status+')');}return res.json();};
 function cleanUrl(x){try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password?u.href:'';}catch{return '';}}
@@ -43,18 +43,32 @@ function renderNotes(){
 async function refreshNotes(){const serial=++noteSerial;try{const r=await request('/api/page-notes');if(serial!==noteSerial)return;noteItems=r.items||[];renderNotes();}catch{if(serial===noteSerial){noteItems=[];renderNotes();$('shelf-notes-status').textContent='Private notes temporarily unavailable.';}}}
 $('shelf-notes-search').oninput=renderNotes;
 
+function renderHighlights(){
+ const holder=$('shelf-highlight-cards');holder.replaceChildren();const q=$('shelf-highlights-search').value.trim().toLowerCase();
+ const shown=highlightItems.filter(n=>[n.title,n.author].join(' ').toLowerCase().includes(q));
+ $('shelf-highlights-status').textContent=highlightItems.length?shown.length+' of '+highlightItems.length+' private PDF highlights':'No private PDF highlights yet. Open a PDF and draw a highlight.';
+ for(const n of shown){const card=document.createElement('article');card.className='shelfcard';
+  const title=document.createElement('h3');title.textContent=n.title;const pos=document.createElement('p');pos.textContent=(n.author||'Author not specified')+' · PDF page '+n.page+' of '+n.pages+(n.available?'':' · Exact edition unavailable or changed');
+  const actions=document.createElement('div');actions.className='shelfactions';
+  if(n.available&&/^[a-z0-9][a-z0-9_-]{0,79}$/.test(n.edition_id)&&Number.isInteger(n.page)&&n.page>0){const a=document.createElement('a');a.className='button';a.href='/reading-room.html?edition='+encodeURIComponent(n.edition_id)+'&page='+n.page;a.textContent='Open highlighted page';actions.append(a);}
+  const remove=document.createElement('button');remove.type='button';remove.className='remove';remove.textContent='Remove highlight';remove.onclick=async()=>{if(!confirm('Remove this private PDF highlight?'))return;try{await request('/api/page-highlights',{method:'DELETE',body:JSON.stringify({edition_id:n.edition_id,pdf_sha:n.pdf_sha,page:n.page,highlight_id:n.highlight_id})});await refreshHighlights();message('Private highlight removed.');}catch(e){message(e.message);}};
+  actions.append(remove);card.append(title,pos,actions);holder.append(card);
+ }
+}
+async function refreshHighlights(){const serial=++highlightSerial;try{const r=await request('/api/page-highlights');if(serial!==highlightSerial)return;highlightItems=r.items||[];renderHighlights();}catch{if(serial===highlightSerial){highlightItems=[];renderHighlights();$('shelf-highlights-status').textContent='Private highlights temporarily unavailable.';}}}
+$('shelf-highlights-search').oninput=renderHighlights;
 form.onsubmit=async e=>{e.preventDefault();try{const x={};for(const k of ['id','title','author','isbn','url','notes','status'])x[k]=fields[k].value;x.owned=fields.owned.checked;if(!x.id)x.id=crypto.randomUUID();await request('/api/bookshelf',{method:'POST',body:JSON.stringify(x)});await refresh();edit();message('Saved to your account bookshelf.');}catch(e){message(e.message);}};
 $('clear-edit').onclick=()=>edit();$('shelf-search').oninput=render;
 document.addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.filter){filter=d.filter;render();}if(d.edit){edit(items.find(x=>x.id===d.edit));$('edit-panel').scrollIntoView({behavior:'smooth'});}if(d.remove){if(!confirm('Remove this book from your account bookshelf?'))return;try{await request('/api/bookshelf',{method:'DELETE',body:JSON.stringify({id:d.remove})});await refresh();message('Book removed.');}catch(e){message(e.message);}}});
-$('shelf-export').onclick=()=>{let u=URL.createObjectURL(new Blob([JSON.stringify({format:'benedicts-account-bookshelf-v1',items,reading_progress:progressItems,page_notes:noteItems},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='benedicts-bookshelf.json';a.click();URL.revokeObjectURL(u);};
+$('shelf-export').onclick=()=>{let u=URL.createObjectURL(new Blob([JSON.stringify({format:'benedicts-account-bookshelf-v1',items,reading_progress:progressItems,page_notes:noteItems,page_highlights:highlightItems},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='benedicts-bookshelf.json';a.click();URL.revokeObjectURL(u);};
 function mode(m){authMode=m;const signup=m==='signup';$('auth-login').setAttribute('aria-pressed',String(!signup));$('auth-signup').setAttribute('aria-pressed',String(signup));$('auth-title').textContent=signup?'Create your account':'Sign in';$('auth-submit').textContent=signup?'Create account':'Sign in';$('confirm-label').hidden=!signup;$('auth-confirm').required=signup;$('auth-password').autocomplete=signup?'new-password':'current-password';$('auth-password').minLength=signup?12:1;authForm.reset();message('');}
 $('auth-login').onclick=()=>mode('login');
 $('auth-signup').onclick=()=>mode('signup');
 async function showAccount(account){csrf=account.csrfToken||'';const signedIn=account.signedIn;
  $('signedout').hidden=signedIn;$('shelfapp').hidden=!signedIn;$('signout').hidden=!signedIn;$('signin').hidden=signedIn;
- if(!signedIn){progressSerial++;noteSerial++;items=[];progressItems=[];noteItems=[];render();renderProgress();renderNotes();return;}
+ if(!signedIn){progressSerial++;noteSerial++;highlightSerial++;items=[];progressItems=[];noteItems=[];highlightItems=[];render();renderProgress();renderNotes();renderHighlights();return;}
  $('account-welcome').textContent='Signed in as '+account.username;
- await refresh();await Promise.all([refreshProgress(),refreshNotes()]);
+ await refresh();await Promise.all([refreshProgress(),refreshNotes(),refreshHighlights()]);
  if(pending&&/^[A-Za-z0-9_-]{1,100}$/.test(pending)){let existing=items.find(x=>x.id===pending);if(existing)edit(existing);else{let r=await request('/catalog.json'),rec=r.find(x=>x.id===pending);if(rec)edit({id:rec.id,title:rec.title,author:rec.author,url:rec.url});}history.replaceState(null,'','bookshelf.html');pending=null;}
 }
 authForm.onsubmit=async e=>{e.preventDefault();if(authMode==='signup'&&$('auth-password').value!==$('auth-confirm').value){message('Your passwords do not match.');return;}
