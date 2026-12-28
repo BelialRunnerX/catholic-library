@@ -9,6 +9,61 @@
     aquinas:['thomas','thomism','thomistic','summa','metaphysics'],
     mary:['marian','theotokos','virgin','mother of god']
   };
+  const ROLE={
+    scripture:'Scripture',teaching:'Church teaching (recorded)',law:'Church law (recorded)',
+    papal:'Papal catechesis / address',official:'Official source — genre unspecified',
+    primary:'Historical primary text',mixed:'Mixed edition / collection',
+    council:'Conciliar edition — check contents',scholar:'Scholarship / commentary',
+    dialogue:'Ecumenical dialogue / commission study',education:'Education / apologetics',
+    witness:'Historical or disputed witness',spiritual:'Historical theological / spiritual writing',unknown:'Source role not classified'
+  };
+  const CHIETI='https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html';
+  const ORANGE_ID='ia-selectantipelagi00auguuoft',ORANGE_SHA='284d7fdaf502db70a950b2f5ed553047f3ac97d02e17ce3d8db88f70fccf7b7f';
+  const orangeComponents=[
+    {title:'William Bright’s introduction',role:'Historical editorial scholarship',language:'English',start:13,end:74,note:'The nineteenth-century Anglican scholar’s introduction; not a council act.'},
+    {title:'Augustine’s selected anti-Pelagian treatises',role:'Patristic primary texts, with editorial headings',language:'Latin; English headings',start:75,end:457,note:'Historical primary writings, not conciliar decrees. Check editorial headings and notes separately.'},
+    {title:'Second Council of Orange',role:'Historical conciliar text, with editorial headings',language:'Latin; English headings',start:458,end:466,note:'The historical council act; headings and editorial apparatus are distinct from the act.'},
+    {title:'Index and later end matter',role:'Editorial apparatus',language:'English / mixed',start:467,end:518,note:'Index, errata and publisher material, not the underlying primary text.'}
+  ];
+  const chalcedonComponents=[
+    {title:'Definition of Faith',role:'Formal conciliar definition (historical translation)',language:'English translation',url:'https://ccel.org/ccel/schaff/npnf214/npnf214.xi.xiii.html',note:'The formal definition is distinct from the recorded proceedings and annotations.'},
+    {title:'Session II — acclamation after the reading of Leo’s letter',role:'Recorded conciliar proceedings',language:'English translation',url:'https://www.ccel.org/ccel/schaff/npnf214.xi.viii.html',note:'A recorded acclamation, not the separate formal Definition of Faith; the edition also includes brackets and notes.'},
+    {title:'Canon 28',role:'Conciliar canon with appended editorial notes',language:'English translation',url:'https://ccel.org/ccel/schaff/npnf214/npnf214.xi.xviii.xxviii.html',note:'Read the canon itself separately from the following epitome and scholarly notes. Its reception is historically disputed.'},
+    {title:'Later history of Canon 28',role:'Editorial historical excursus',language:'English',url:'https://ccel.org/ccel/schaff/npnf214/npnf214.xi.xviii.xxix.html',note:'Later commentary in the edition; not a decree of Chalcedon.'}
+  ];
+  const orangeRecord=r=>r?.id==='ext-fc38e22181e7386a'&&r.url==='https://archive.org/details/selectantipelagi00auguuoft';
+  const chalcedonRecord=r=>r?.id==='r101'&&r.url==='https://www.newadvent.org/fathers/3811.htm';
+  const dialogueRecord=r=>r?.url===CHIETI;
+  const verifiedEdition=e=>e?.edition_id===ORANGE_ID&&e.sha256===ORANGE_SHA&&e.pages===518;
+  const reviewedLabel=(role,note,components=[],comparison=[])=>({role,basis:'Individually reviewed source description',note,components,comparison});
+  function profile(r){
+    if(chalcedonRecord(r))return reviewedLabel(ROLE.mixed,'This compilation includes formal definitions, proceedings, canons and editorial material. The component links are to the corresponding historical CCEL edition; authority belongs to the particular document, not the entire webpage.',chalcedonComponents,[{title:'Chieti joint Catholic–Orthodox dialogue (2016)',role:'Ecumenical dialogue document, not a council decree',url:CHIETI,note:'A later comparative source; not part of Chalcedon or a standalone magisterial definition.'}]);
+    if(orangeRecord(r))return reviewedLabel(ROLE.mixed,'Latin primary texts with English introduction and headings. This edition is not an English translation of the treatises or council act. The introduction and editorial apparatus are not conciliar teaching.',orangeComponents.map(c=>({...c})));
+    if(dialogueRecord(r))return reviewedLabel(ROLE.dialogue,'Joint Catholic–Orthodox dialogue document; its official hosting does not make it a council decree or a standalone magisterial definition.');
+    const a=String(r?.authority||'');
+    // Conservative mapping from the already recorded catalogue label, not a
+    // fresh individual review, not a declaration of doctrinal rank.
+    let role=ROLE.unknown;
+    if(a==='Sacred Scripture')role=ROLE.scripture;
+    else if(a==='Official Church teaching')role=ROLE.teaching;
+    else if(a==='Official Church law')role=ROLE.law;
+    else if(a==='Papal catechesis / address')role=ROLE.papal;
+    else if(a==='Official Church source'||a==='Official Church document'||a==='Official Biblical Commission source / historical context')role=ROLE.official;
+    else if(a==='Official theological commission study (not itself magisterial teaching)')role=ROLE.dialogue;
+    else if(a==='Conciliar text (historical edition)')role=ROLE.council;
+    else if(['Historical primary text','Historical primary text (Anglican period)','Historical primary source (not magisterial)'].includes(a))role=ROLE.primary;
+    else if(['Historical primary text collection','Historical text / edition','Historical primary text / edition; translation and editor apparatus distinct from Catholic magisterium','Historical edition or anthology; translation/editorial commentary not magisterial'].includes(a))role=ROLE.mixed;
+    else if(['Reference / scholarship','Historical edition / study — not magisterial authority','Historical scholarship; not magisterial authority'].includes(a))role=ROLE.scholar;
+    else if(a==='Historical Catholic spiritual or theological writing')role=ROLE.spiritual;
+    else if(['Catholic adult education','Catholic apologetics / selected quotations','Educational / commentary'].includes(a))role=ROLE.education;
+    else if(a==='Historical witness / disputed or non-Catholic theological source')role=ROLE.witness;
+    return {role,basis:'Derived from existing catalogue metadata; not individually reviewed',note:'Source role is a research aid, not a judgment of dogmatic weight. Verify the document, edition and exact passage; hosting by an official site does not itself establish magisterial authority.',components:[],comparison:[]};
+  }
+  function editionProfile(e,page){
+    if(!verifiedEdition(e))return null;
+    const component=Number.isInteger(page)?orangeComponents.find(c=>page>=c.start&&page<=c.end):null;
+    return {role:ROLE.mixed,component:component||null,components:orangeComponents,note:'Individually reviewed scan. Section ranges use PDF viewer pages, not printed pagination. Editorial headings may appear on primary-text pages; verify each passage before quoting.'};
+  }
   const dimensions=[
     {key:'category',label:'Collection',plural:'Collections',open:true},
     {key:'author',label:'Author',plural:'Authors',search:true},
@@ -17,7 +72,8 @@
     {key:'topic',label:'Subject',plural:'Exact subject tags',search:true},
     {key:'era',label:'Historical era',plural:'Historical eras'},
     {key:'date',label:'Date',plural:'Document date'},
-    {key:'authority',label:'Authority',plural:'Authority / source type'},
+    {key:'role',label:'Source role',plural:'Evidence / source role',search:true},
+    {key:'authority',label:'Recorded authority',plural:'Recorded authority labels'},
     {key:'language',label:'Language',plural:'Languages'},
     {key:'access',label:'Availability',plural:'Availability'},
     {key:'verification',label:'Verification',plural:'Link verification'},
@@ -26,7 +82,7 @@
   const dateBucket=year=>year===null||year===undefined||year===''||!Number.isFinite(Number(year))?dateOrder[6]
     :year<500?dateOrder[0]:year<1500?dateOrder[1]:year<1800?dateOrder[2]:year<1900?dateOrder[3]:year<2000?dateOrder[4]:dateOrder[5];
   const cmp=(a,b)=>String(a).localeCompare(String(b),'en',{sensitivity:'base',numeric:true});
-  const values=(r,k)=>k==='topic'?r.topics||[]:k==='date'?[dateBucket(r.year)]:[r[k]];
+  const values=(r,k)=>k==='topic'?r.topics||[]:k==='role'?[profile(r).role]:k==='date'?[dateBucket(r.year)]:[r[k]];
   function selections(v){return Array.isArray(v)?v.filter(Boolean):v?[v]:[];}
   const hasTopic=(r,q)=>(r.topics||[]).some(t=>normal(t)===normal(q));
   const cache=new WeakMap();
@@ -127,6 +183,6 @@
   }
   const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null;}catch{return null;}};
   const citation=r=>[r.author,r.title+(r.year?' ('+r.year+')':''),r.source,r.url].filter(Boolean).join('. ');
-  const api={normal,hasTopic,exactSubject,searchScore,matches:recordMatches,filtered,faceted,dimensions,selections,dateBucket,readState,writeState,safeUrl,citation};
+  const api={normal,hasTopic,exactSubject,searchScore,matches:recordMatches,filtered,faceted,dimensions,selections,dateBucket,readState,writeState,safeUrl,citation,profile,editionProfile,ROLE,CHIETI};
   if(typeof module!=='undefined')module.exports=api;else root.Catalogue=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

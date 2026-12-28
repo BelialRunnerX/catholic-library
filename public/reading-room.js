@@ -24,6 +24,13 @@ function fallbackPDF(id){
  $('pdf-viewer').hidden=true;$('rr-native').hidden=false;const p=Number(new URLSearchParams(location.search).get('page'));$('rr-pdf').src='/archive/pdf/'+id+(Number.isInteger(p)&&p>0?'#page='+p:'');
  $('rr-pdf-fallback').hidden=false;$('rr-pdf-fallback').textContent='If your device cannot embed the PDF, select Download PDF or Open PDF separately.';
 }
+function mountSourceContext(section,r,id){
+ const prof=C.editionProfile(r,null);if(!prof||!section)return ()=>{};
+ section.hidden=false;section.replaceChildren(el('h3','Mixed historical edition'),el('p',prof.note));
+ const context=el('p','Select a page to identify its source section.');context.setAttribute('role','status');section.append(context);
+ const parts=el('ul');for(const c of prof.components){const li=el('li');const a=link(c.title,'/reading-room.html?edition='+encodeURIComponent(id)+'&page='+c.start);li.append(a,el('span',' · '+c.role+' · '+c.language+' · PDF pages '+c.start+'–'+c.end));parts.append(li);}section.append(parts);
+ return n=>{const cur=C.editionProfile(r,n)?.component;context.textContent=cur?'Current PDF section: '+cur.title+' — '+cur.role+' ('+cur.language+'). '+cur.note:'Current page has no reviewed source section.';};
+}
 async function openEdition(id){
  if(!validId(id))return;let r;
  try{r=await fetchJSON('/api/reading-room/'+id);}catch{$('rr-count').textContent='The requested PDF is not available.';return;}
@@ -36,8 +43,10 @@ async function openEdition(id){
  const d=link('Download PDF','/archive/download/'+id);d.className='primary';$('rr-actions').append(d,link('Open PDF separately','/archive/pdf/'+id));
  for(const [name,key] of [['Original source','source_item'],['Source rights notice','source_license']]){const a=external(name,r[key]);if(a)$('rr-actions').append(a);}
  for(let rid of r.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/catalogue?resource='+encodeURIComponent(rid)));}
+ const updateSource=mountSourceContext($('rr-source-profile'),r,id);
  const citation=BCLCitation.mount($('rr-citation'),r,{hosted:true});
- try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id,r,n=>citation.setPage(n));}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
+ const updatePage=n=>{citation.setPage(n);updateSource(n);};
+ try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id,r,updatePage);}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
 }
 let searchGeneration=0,searchController=null;
 async function searchArchiveText(){
@@ -49,7 +58,7 @@ async function searchArchiveText(){
   const response=await fetch('/api/text-search?'+params,{signal:searchController.signal});const data=await response.json();if(serial!==searchGeneration)return;if(!response.ok)throw Error(data.error||'Search unavailable');
   if(!data.available){status.textContent='The text index is being built or is temporarily unavailable. You can still search titles and open any available edition.';return;}
   status.textContent=data.results.length+' matching page'+(data.results.length===1?'':'s')+' shown · '+data.indexed_pages.toLocaleString()+' searchable pages across '+data.indexed_editions+' indexed editions · '+data.total_pdf_pages.toLocaleString()+' hosted pages with known pagination. Check the original page before quoting OCR.';
-  for(const r of data.results){if(!validId(r.edition_id)||!Number.isInteger(r.page)||r.page<1)continue;const card=el('article');card.className='rr-passage';const meta=el('p',r.author+' · '+r.publication_year+' · PDF page '+r.page);meta.className='rr-note';const quote=el('blockquote',r.excerpt);const read=link('Read page '+r.page,'/reading-room.html?edition='+encodeURIComponent(r.edition_id)+'&page='+r.page);card.append(el('h3',r.title),meta,quote,read);output.append(card);}
+  for(const r of data.results){if(!validId(r.edition_id)||!Number.isInteger(r.page)||r.page<1)continue;const card=el('article');card.className='rr-passage';const meta=el('p',r.author+' · '+r.publication_year+' · PDF page '+r.page);meta.className='rr-note';const edition=editions.find(e=>e.edition_id===r.edition_id),part=C.editionProfile(edition,r.page)?.component;const quote=el('blockquote',r.excerpt);const read=link('Read page '+r.page,'/reading-room.html?edition='+encodeURIComponent(r.edition_id)+'&page='+r.page);card.append(el('h3',r.title),meta);if(part)card.append(el('p','Source section: '+part.title+' — '+part.role));card.append(quote,read);output.append(card);}
   if(!data.results.length)output.append(el('p','No matching passage. Try fewer words or turn off exact phrase.'));
  }catch(err){if(serial===searchGeneration&&err.name!=='AbortError')status.textContent=err.message||'Passage search temporarily unavailable.';}
 }

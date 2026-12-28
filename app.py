@@ -794,7 +794,7 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
     @web.api_route("/{path:path}", methods=["GET","HEAD"], include_in_schema=False)
     def public_files(path: str, request: Request):
         # Existing shared catalogue query and record links remain valid when the home page changes.
-        old_query={"q","resource","category","topic","author","source","kind","era","authority","language","access","date","featured","saved","sort","view","page","mode"}
+        old_query={"q","resource","category","topic","author","source","kind","era","role","authority","language","access","date","featured","saved","sort","view","page","mode"}
         if path in ("", "index.html") and old_query.intersection(request.query_params.keys()):
             return RedirectResponse("/catalogue?"+urlencode(list(request.query_params.multi_items())),status_code=307)
         if path in ("catalogue/", "catalogue.html"):
