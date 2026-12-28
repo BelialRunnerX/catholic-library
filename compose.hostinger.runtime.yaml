@@ -1,0 +1,112 @@
+# Hostinger Docker Manager only pulls images; bootstrap fetches verified pinned public source.
+services:
+  bootstrap:
+    image: python:3.13-slim
+    restart: "no"
+    environment:
+      BCL_SOURCE_COMMIT: 734c00ef4d78910b86ecb644df1ec1a01f680df9
+      BCL_SOURCE_SHA256: c1a2623f976d42cb380e35158eaf0ac2386354104eb258742a7a16d2797c5447
+    volumes:
+      - library_app:/app
+      - library_db:/var/lib/bcl
+    command:
+      - sh
+      - -ec
+      - |
+        chown 10001:10001 /var/lib/bcl
+        chmod 700 /var/lib/bcl
+        mkdir -p /app/releases
+        if [ ! -f /app/releases/734c00ef4d78910b86ecb644df1ec1a01f680df9/.ready ]; then
+          python - <<'PY'
+        import os, urllib.request, hashlib, tarfile, io, pathlib
+        commit=os.environ['BCL_SOURCE_COMMIT']
+        url='https://codeload.github.com/BelialRunnerX/catholic-library/tar.gz/'+commit
+        with urllib.request.urlopen(url, timeout=90) as r: data=r.read(4*1024*1024)
+        if hashlib.sha256(data).hexdigest()!=os.environ['BCL_SOURCE_SHA256']: raise SystemExit('Source digest mismatch')
+        release=pathlib.Path('/app/releases')/commit
+        release.mkdir(parents=True,exist_ok=True)
+        with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as tar:
+            tar.extractall(release,filter='data')
+        PY
+          cd /app/releases/734c00ef4d78910b86ecb644df1ec1a01f680df9
+          cd catholic-library-734c00ef4d78910b86ecb644df1ec1a01f680df9
+          python -m pip install --disable-pip-version-check --no-cache-dir --target ../deps -r requirements.txt
+          touch ../.ready
+        fi
+  library:
+    image: python:3.13-slim
+    user: "10001:10001"
+    init: true
+    restart: unless-stopped
+    environment:
+      BCL_DB_PATH: /var/lib/bcl/library.sqlite3
+      BCL_ORIGINS: https://benedictscatholiclibrary.com,https://www.benedictscatholiclibrary.com
+      BCL_ARCHIVE_RIGHTS_APPROVED: "0"
+      FORWARDED_ALLOW_IPS: 172.30.78.2
+      PYTHONPATH: /app/releases/734c00ef4d78910b86ecb644df1ec1a01f680df9/deps
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    working_dir: /app/releases/734c00ef4d78910b86ecb644df1ec1a01f680df9/catholic-library-734c00ef4d78910b86ecb644df1ec1a01f680df9
+    command: ["python", "-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--no-access-log"]
+    volumes:
+      - library_app:/app:ro
+      - library_db:/var/lib/bcl
+    read_only: true
+    tmpfs:
+      - /tmp:size=16M
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 15s
+    pids_limit: 128
+    networks:
+      library_net:
+        ipv4_address: 172.30.78.3
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2).read()"]
+      interval: 30s
+      timeout: 3s
+      start_period: 15s
+      retries: 3
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    configs:
+      - source: caddyfile
+        target: /etc/caddy/Caddyfile
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      library_net:
+        ipv4_address: 172.30.78.2
+    depends_on:
+      library:
+        condition: service_healthy
+configs:
+  caddyfile:
+    content: |
+      benedictscatholiclibrary.com {
+        reverse_proxy library:8000
+      }
+      www.benedictscatholiclibrary.com {
+        redir https://benedictscatholiclibrary.com{uri} permanent
+      }
+volumes:
+  library_app:
+  library_db:
+  caddy_data:
+  caddy_config:
+networks:
+  library_net:
+    ipam:
+      config:
+        - subnet: 172.30.78.0/24
