@@ -5224,14 +5224,1903 @@
       "catalogue_subjects": [
         "Fathers of the church"
       ]
+    },
+    {
+      "edition_id": "ia-thewayofperfecti00tereuoft",
+      "catalogue_id": "ext-b28614ecfb67b9d8",
+      "source_identifier": "thewayofperfecti00tereuoft",
+      "title": "The Way of Perfection — Second Edition",
+      "author": "St. Teresa of Ávila",
+      "publication_year": 1919,
+      "publication": "London : Baker",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Prayer",
+        "Teresa of Ávila"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/thewayofperfecti00tereuoft",
+      "metadata_url": "https://archive.org/metadata/thewayofperfecti00tereuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1919, London : Baker, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative thewayofperfecti00tereuoft_djvu.txt (580254 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: OCR title identifies second edition with translator notes, Thomas Baker, London 1919, Westminster 1911 and Birmingham 1919 approvals.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thewayofperfecti00tereuoft/thewayofperfecti00tereuoft_djvu.txt",
+      "source_file": {
+        "name": "thewayofperfecti00tereuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "580254",
+        "sha1": "85b789ac3aad63fff91e9391acfe27400958b269",
+        "md5": "2d30b27eae845a312cd56ab564e117f5",
+        "source": "derivative",
+        "original": "thewayofperfecti00tereuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "thewayofperfecti00tereuoft",
+        "title": "The way of perfection",
+        "creator": [
+          "Teresa, of Avila, Saint, 1515-1582",
+          "Stanbrook Abbey",
+          "Zimmerman, Benedict, 1859-1937"
+        ],
+        "date": "1919",
+        "publisher": "London : Baker",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xxxviii, 265 p",
+          "Translation of: Camino de perfectión",
+          "Includes bibliographical references and index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "322"
+      },
+      "source_bytes": 580254,
+      "source_sha1": "85b789ac3aad63fff91e9391acfe27400958b269",
+      "source_md5": "2d30b27eae845a312cd56ab564e117f5",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "thewayofperfecti00tereuoft.pdf",
+        "format": "Text PDF",
+        "size": "22616611",
+        "sha1": "6ef6f1310d14ac48ddf868dc648b6fdf3200d8ca",
+        "md5": "be8bf2f3b15a58d3796e0b2843fce437"
+      },
+      "verified_at": "2026-12-28T07:53:50Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Canonical OCR includes index through Z/Yepes, chapter references through XLII, and library end matter; 322 provider scans.",
+      "file": "files/ia-thewayofperfecti00tereuoft.txt",
+      "bytes": 580254,
+      "sha256": "43abd2c7bbd9142a4572d76ecaaaf64c29a0913b338821ca80e1144226b70567",
+      "source_validation": {
+        "word_count": 91444,
+        "characters": 579685,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "The way of perfection",
+      "catalogue_author": "Teresa, of Avila, Saint, 1515-1582; Stanbrook Abbey; Zimmerman, Benedict, 1859-1937",
+      "translator_editor": "Benedictines of Stanbrook; revised by Benedict Zimmerman, O.C.D.",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-b28614ecfb67b9d8"
+      ],
+      "catalogue_subjects": [
+        "Lord's prayer",
+        "Devotional literature",
+        "Perfection -- Religious aspects Catholic Church",
+        "God -- Worship and love"
+      ]
+    },
+    {
+      "edition_id": "ia-spiritualconfere00franuoft",
+      "catalogue_id": "ext-6855835c5d35c15a",
+      "source_identifier": "spiritualconfere00franuoft",
+      "title": "The Spiritual Conferences",
+      "author": "St. Francis de Sales",
+      "publication_year": 1909,
+      "publication": "London (England) : Burns & Oates ; New York, NY : Benziger",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Francis de Sales",
+        "Religious life"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/spiritualconfere00franuoft",
+      "metadata_url": "https://archive.org/metadata/spiritualconfere00franuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1909, London (England) : Burns & Oates ; New York, NY : Benziger, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative spiritualconfere00franuoft_djvu.txt (905593 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Title and title-leaf text identify Annecy translation, Burns & Oates and Benziger Brothers, 1909; 1906 printed approbation.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/spiritualconfere00franuoft/spiritualconfere00franuoft_djvu.txt",
+      "source_file": {
+        "name": "spiritualconfere00franuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "905593",
+        "sha1": "9bdac0d508ea8d8a3ae27695b5e1a2f18017304e",
+        "md5": "1bbcb55dda4e7ed9e13bdafe2adc4e5d",
+        "source": "derivative",
+        "original": "spiritualconfere00franuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "spiritualconfere00franuoft",
+        "title": "The spiritual conferences",
+        "creator": [
+          "Francis, de Sales, Saint, 1567-1622",
+          "Sisters of the Visitation, Harrow-on-the-Hill, Eng",
+          "Mackey, Benedict, 1846-1906",
+          "Gasquet, Francis Aidan, 1846-1929",
+          "Wiseman, Nicholas Patrick, 1802-1865"
+        ],
+        "date": "1909",
+        "publisher": "London (England) : Burns & Oates ; New York, NY : Benziger",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "lxxi, 406 p. ; 19 cm",
+          "Translation of: Les vrais entretiens spirituels, by the Sisters of the Visitation, Harrow-on-the-Hill, England",
+          "Includes bibliographical references"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "500"
+      },
+      "source_bytes": 905593,
+      "source_sha1": "9bdac0d508ea8d8a3ae27695b5e1a2f18017304e",
+      "source_md5": "1bbcb55dda4e7ed9e13bdafe2adc4e5d",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "spiritualconfere00franuoft.pdf",
+        "format": "Text PDF",
+        "size": "31764139",
+        "sha1": "8e74f63ce1c1e069c8f4911ec4d9ad6e48bdd0b1",
+        "md5": "fab28231e79877e8cadc5b1b70990fde"
+      },
+      "verified_at": "2026-12-28T07:53:55Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Final address to the Sisters of Lyons, closing blessing and THE END, then St. Michael’s library accession; 500 provider images.",
+      "file": "files/ia-spiritualconfere00franuoft.txt",
+      "bytes": 905593,
+      "sha256": "a187add845f44c91932963db2719fac17deb878a7c5eed8f3299c92332ea3f48",
+      "source_validation": {
+        "word_count": 142108,
+        "characters": 904919,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "The spiritual conferences",
+      "catalogue_author": "Francis, de Sales, Saint, 1567-1622; Sisters of the Visitation, Harrow-on-the-Hill, Eng; Mackey, Benedict, 1846-1906; Gasquet, Francis Aidan, 1846-1929; Wiseman, Nicholas Patrick, 1802-1865",
+      "translator_editor": "Translated from Annecy 1895 text under Abbot Gasquet and Canon Mackey, O.S.B.",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-f53a17b0c512b730"
+      ],
+      "catalogue_subjects": [
+        "Spiritual life -- Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-incarnationofjes04liguuoft",
+      "catalogue_id": "ext-b9d64f1acdb4da2e",
+      "source_identifier": "incarnationofjes04liguuoft",
+      "title": "The Incarnation, Birth and Infancy of Jesus Christ — Ascetical Works IV",
+      "author": "St. Alphonsus Liguori",
+      "publication_year": 1886,
+      "publication": "New York : Benziger Brothers",
+      "volume": "4",
+      "subjects": [
+        "Spirituality",
+        "Incarnation",
+        "Christology",
+        "Christmas"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/incarnationofjes04liguuoft",
+      "metadata_url": "https://archive.org/metadata/incarnationofjes04liguuoft",
+      "source_collection": [
+        "regislibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1886, New York : Benziger Brothers, Regis - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative incarnationofjes04liguuoft_djvu.txt (1030051 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Actual front identifies Ascetical Works volume IV, title, Eugene Grimm editorship, Baltimore 1886 approbation and 1886 copyright.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft_djvu.txt",
+      "source_file": {
+        "name": "incarnationofjes04liguuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1030051",
+        "sha1": "3899f7122c52109cb354bafbcbb05d8e3bc33657",
+        "md5": "6ed45b6b135928b3483422cc3ce45cda",
+        "source": "derivative",
+        "original": "incarnationofjes04liguuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "incarnationofjes04liguuoft",
+        "title": "The incarnation, birth, and infancy of Jesus Christ, or, The mysteries of the faith",
+        "creator": [
+          "Liguori, Alfonso Maria de', Saint, 1696-1787",
+          "Grimm, Eugene, 1835-1891"
+        ],
+        "date": "1886",
+        "publisher": "New York : Benziger Brothers",
+        "contributor": "Regis - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "469 p. 19 cm",
+          "Translation of: Novena del Santo Natale"
+        ],
+        "volume": "4",
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "500"
+      },
+      "source_bytes": 1030051,
+      "source_sha1": "3899f7122c52109cb354bafbcbb05d8e3bc33657",
+      "source_md5": "6ed45b6b135928b3483422cc3ce45cda",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "incarnationofjes04liguuoft.pdf",
+        "format": "Text PDF",
+        "size": "32063705",
+        "sha1": "f6692d99c418008056cae8e0c2f8f72d931468a9",
+        "md5": "63a9b884183ed070370ab89edfe94a78"
+      },
+      "verified_at": "2026-12-28T07:53:58Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Full canonical OCR includes historical publisher catalogue after main work and index/end matter; 500 source scans.",
+      "file": "files/ia-incarnationofjes04liguuoft.txt",
+      "bytes": 1030051,
+      "sha256": "571b32b37ce99ddb09af490e17e96e49373373a01267d111868184e2e795eacb",
+      "source_validation": {
+        "word_count": 164621,
+        "characters": 1027906,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "The incarnation, birth, and infancy of Jesus Christ, or, The mysteries of the faith",
+      "catalogue_author": "Liguori, Alfonso Maria de', Saint, 1696-1787; Grimm, Eugene, 1835-1891",
+      "translator_editor": "Translated from Italian; Rev. Eugene Grimm, C.Ss.R., editor",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-b9d64f1acdb4da2e"
+      ],
+      "catalogue_subjects": [
+        "Incarnation"
+      ]
+    },
+    {
+      "edition_id": "ia-alphonsusworks12liguuoft",
+      "catalogue_id": "ext-3feb2cb710e3fdc6",
+      "source_identifier": "alphonsusworks12liguuoft",
+      "title": "Dignity and Duties of the Priest; or, Selva — Ascetical Works XII",
+      "author": "St. Alphonsus Liguori",
+      "publication_year": 1889,
+      "publication": "New York : Benziger Brothers",
+      "volume": "12",
+      "subjects": [
+        "Priesthood",
+        "Spirituality",
+        "Moral theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/alphonsusworks12liguuoft",
+      "metadata_url": "https://archive.org/metadata/alphonsusworks12liguuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1889, New York : Benziger Brothers, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative alphonsusworks12liguuoft_djvu.txt (1056249 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Actual front identifies volume XII, exact title and editor, 1889 London/Dublin printed edition and 1888 copyright.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/alphonsusworks12liguuoft/alphonsusworks12liguuoft_djvu.txt",
+      "source_file": {
+        "name": "alphonsusworks12liguuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1056249",
+        "sha1": "5f1128818fb8237696e2f201f51625b86adc6df9",
+        "md5": "08b607475f2a3e828f4b8c151188debe",
+        "source": "derivative",
+        "original": "alphonsusworks12liguuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "alphonsusworks12liguuoft",
+        "title": "Dignity and duties of the priest : or, Selva ; a collection of materials for ecclesiastical retreats. Rule of life and spiritual rules",
+        "creator": [
+          "Liguori, Alfonso Maria de', Saint, 1696-1787",
+          "Grimm, Eugene, 1835-1891"
+        ],
+        "date": "1889",
+        "publisher": "New York : Benziger Brothers",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references and index",
+          "31"
+        ],
+        "volume": "12",
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "496"
+      },
+      "source_bytes": 1056249,
+      "source_sha1": "5f1128818fb8237696e2f201f51625b86adc6df9",
+      "source_md5": "08b607475f2a3e828f4b8c151188debe",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "alphonsusworks12liguuoft.pdf",
+        "format": "Text PDF",
+        "size": "26527521",
+        "sha1": "ff689844fc177ed00708d7bdf9847e7b186b4a10",
+        "md5": "f7b3318e42c49445e7626b3454524929"
+      },
+      "verified_at": "2026-12-28T07:54:02Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Ends with Index p480 and alphabetic W/Z sections, historical library tail; 496 source scans.",
+      "file": "files/ia-alphonsusworks12liguuoft.txt",
+      "bytes": 1056249,
+      "sha256": "319718f3304432235485250729e1ca4b5191bfa3a1a0b14a01f6f63c44d0314d",
+      "source_validation": {
+        "word_count": 161310,
+        "characters": 1052596,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "Dignity and duties of the priest : or, Selva ; a collection of materials for ecclesiastical retreats. Rule of life and spiritual rules",
+      "catalogue_author": "Liguori, Alfonso Maria de', Saint, 1696-1787; Grimm, Eugene, 1835-1891",
+      "translator_editor": "Rev. Eugene Grimm, C.Ss.R., editor and English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-3feb2cb710e3fdc6"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Clergy",
+        "Spiritual retreats"
+      ]
+    },
+    {
+      "edition_id": "ia-bookoffoundation00tereuoft",
+      "catalogue_id": "ext-0099277793d58f36",
+      "source_identifier": "bookoffoundation00tereuoft",
+      "title": "The Book of the Foundations of St. Teresa",
+      "author": "St. Teresa of Ávila",
+      "publication_year": 1913,
+      "publication": "London, Baker",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Monasticism",
+        "Religious life",
+        "Teresa of Ávila"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/bookoffoundation00tereuoft",
+      "metadata_url": "https://archive.org/metadata/bookoffoundation00tereuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1913, London, Baker, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative bookoffoundation00tereuoft_djvu.txt (1115277 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Actual OCR front identifies Foundations, Visitation of Nunneries, Constitutions, David Lewis translator, new revised edition, London Thomas Baker MCMXIII.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/bookoffoundation00tereuoft/bookoffoundation00tereuoft_djvu.txt",
+      "source_file": {
+        "name": "bookoffoundation00tereuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1115277",
+        "sha1": "8a23ebb111dd6c8328cc869b6ba7f298db34fbbe",
+        "md5": "d8f57107d711fa244b8ae26bb1b845da",
+        "source": "derivative",
+        "original": "bookoffoundation00tereuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "bookoffoundation00tereuoft",
+        "title": "The book of the foundations of S. Teresa of Jesus of the Order of our Lady of Carmel, with the visitation of nunneries, the rule and constitutions",
+        "creator": [
+          "Teresa, of Avila, Saint, 1515-1582",
+          "Lewis, David, 1814-1895",
+          "Zimmerman, Benedict, 1859-1937"
+        ],
+        "date": "1913",
+        "publisher": "London, Baker",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26 28",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "580"
+      },
+      "source_bytes": 1115277,
+      "source_sha1": "8a23ebb111dd6c8328cc869b6ba7f298db34fbbe",
+      "source_md5": "d8f57107d711fa244b8ae26bb1b845da",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "bookoffoundation00tereuoft.pdf",
+        "format": "Text PDF",
+        "size": "31021821",
+        "sha1": "8753e2bf86fbaa53d111dc8a9bed35f4829cb735",
+        "md5": "2fb7b2329154c0305c7514f9329321ab"
+      },
+      "verified_at": "2026-12-28T07:54:06Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. End contains index p489, W/V entries, printed Edinburgh colophon and library end matter. 580 source images; OCR artifacts retained.",
+      "file": "files/ia-bookoffoundation00tereuoft.txt",
+      "bytes": 1115277,
+      "sha256": "d287b9cde00b25239b69e6165ce0acb4d4a8be0c9fed69a17a03bc33b87fb64a",
+      "source_validation": {
+        "word_count": 202470,
+        "characters": 1109791,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "The book of the foundations of S. Teresa of Jesus of the Order of our Lady of Carmel, with the visitation of nunneries, the rule and constitutions",
+      "catalogue_author": "Teresa, of Avila, Saint, 1515-1582; Lewis, David, 1814-1895; Zimmerman, Benedict, 1859-1937",
+      "translator_editor": "David Lewis, English translation; revised with introduction by Benedict Zimmerman, O.C.D.",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-0099277793d58f36"
+      ],
+      "catalogue_subjects": []
+    },
+    {
+      "edition_id": "ia-thegloriesofmary00liguuoft",
+      "catalogue_id": "ext-cc1996bd05aaa4f3",
+      "source_identifier": "thegloriesofmary00liguuoft",
+      "title": "The Glories of Mary — New Revised Edition",
+      "author": "St. Alphonsus Liguori",
+      "publication_year": 1888,
+      "publication": "New York : P.J. Kenedy",
+      "volume": null,
+      "subjects": [
+        "Mary",
+        "Marian devotion",
+        "Spirituality"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/thegloriesofmary00liguuoft",
+      "metadata_url": "https://archive.org/metadata/thegloriesofmary00liguuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1888, New York : P.J. Kenedy, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative thegloriesofmary00liguuoft_djvu.txt (1412116 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Actual front title New Revised Edition; P. J. Kenedy & Sons New York; 1888 copyright and earlier printed 1862 archiepiscopal approval.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thegloriesofmary00liguuoft/thegloriesofmary00liguuoft_djvu.txt",
+      "source_file": {
+        "name": "thegloriesofmary00liguuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1412116",
+        "sha1": "355d6a723f3c7dffd759744b93f19ece7fc3e5e6",
+        "md5": "75f8bca7f72020dc0104bea59d4bf3ee",
+        "source": "derivative",
+        "original": "thegloriesofmary00liguuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "thegloriesofmary00liguuoft",
+        "title": "The glories of Mary",
+        "creator": "Liguori, Alfonso Maria de', Saint, 1696-1787",
+        "date": "1888",
+        "publisher": "New York : P.J. Kenedy",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "802 p. ; 18 cm",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "812"
+      },
+      "source_bytes": 1412116,
+      "source_sha1": "355d6a723f3c7dffd759744b93f19ece7fc3e5e6",
+      "source_md5": "75f8bca7f72020dc0104bea59d4bf3ee",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "thegloriesofmary00liguuoft.pdf",
+        "format": "Text PDF",
+        "size": "46241965",
+        "sha1": "2c24a918ee37d50665a76ef72fc353dad50fa342",
+        "md5": "886e7004728b9188fe123a5221ba1f64"
+      },
+      "verified_at": "2026-12-28T07:54:09Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. End includes detailed index of Marian typology, reflections and virtues, prayers with print pages in 780s, and library tail; 812 source scans.",
+      "file": "files/ia-thegloriesofmary00liguuoft.txt",
+      "bytes": 1412116,
+      "sha256": "ddee71a8c2441c551e8ffd9db6273dc8d517d867539c3031f26d529b15f68752",
+      "source_validation": {
+        "word_count": 218464,
+        "characters": 1410278,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "The glories of Mary",
+      "catalogue_author": "Liguori, Alfonso Maria de', Saint, 1696-1787",
+      "translator_editor": "Historical English translation; translator not named on title page",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-cc1996bd05aaa4f3"
+      ],
+      "catalogue_subjects": [
+        "Mary, Blessed Virgin, Saint"
+      ]
+    },
+    {
+      "edition_id": "ia-selectworksofsep41ephr",
+      "catalogue_id": "ext-7144ad5336d66dc9",
+      "source_identifier": "selectworksofsep41ephr",
+      "title": "Select Works of St. Ephrem the Syrian",
+      "author": "St. Ephrem the Syrian",
+      "publication_year": 1847,
+      "publication": "Oxford : John Henry Parker",
+      "volume": "41",
+      "subjects": [
+        "Patristics",
+        "Ephrem the Syrian",
+        "Trinity",
+        "Christology",
+        "Nativity"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/selectworksofsep41ephr",
+      "metadata_url": "https://archive.org/metadata/selectworksofsep41ephr",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1847, Oxford : John Henry Parker, Princeton Theological Seminary Library, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative selectworksofsep41ephr_djvu.txt (1550226 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Observed title identifies Morris, original Syriac, Parker Oxford and Rivington London, historical Roman date corresponding to 1847.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/selectworksofsep41ephr/selectworksofsep41ephr_djvu.txt",
+      "source_file": {
+        "name": "selectworksofsep41ephr_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1550226",
+        "sha1": "2ef429b6e50d3a82f95cd7fa8c0ac874684008da",
+        "md5": "3278a5866d9b7095f129301329b0f881",
+        "source": "derivative",
+        "original": "selectworksofsep41ephr_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "selectworksofsep41ephr",
+        "title": "Select works of S. Ephrem the Syrian : translated out of the original Syriac, with notes and indices",
+        "creator": "Ephraem, Syrus, Saint, 303-373",
+        "date": "1847",
+        "publisher": "Oxford : John Henry Parker",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Includes bibliographical references and index",
+        "volume": "41",
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "486"
+      },
+      "source_bytes": 1550226,
+      "source_sha1": "2ef429b6e50d3a82f95cd7fa8c0ac874684008da",
+      "source_md5": "3278a5866d9b7095f129301329b0f881",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "selectworksofsep41ephr.pdf",
+        "format": "Text PDF",
+        "size": "30645773",
+        "sha1": "b544c47b5d8b0d7f324a3e0262a762a1241547ba",
+        "md5": "f28d671ea9f05e9b52676340914bbf59"
+      },
+      "verified_at": "2026-12-28T07:54:13Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Ends with English alphabetical index through Z/DEO GRATIAS and library matter; 486 provider images. Historical polemical context, not endorsement of anti-Jewish rhetoric.",
+      "file": "files/ia-selectworksofsep41ephr.txt",
+      "bytes": 1550226,
+      "sha256": "44fbcf9174cc21be51dd421245e7610c47139c17e59f442786f729ecebe41c42",
+      "source_validation": {
+        "word_count": 244258,
+        "characters": 1546794,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_title": "Select works of S. Ephrem the Syrian : translated out of the original Syriac, with notes and indices",
+      "catalogue_author": "Ephraem, Syrus, Saint, 303-373",
+      "translator_editor": "Rev. J. B. Morris, M.A., translated from Syriac, notes and indices",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-1537b122c224502c"
+      ],
+      "catalogue_subjects": [
+        "Christian literature, Early",
+        "Fathers of the church"
+      ]
+    },
+    {
+      "edition_id": "ia-niceneandpostnic05unknuoft",
+      "catalogue_id": "ext-12f26826f69e2e51",
+      "source_identifier": "niceneandpostnic05unknuoft",
+      "title": "St. Gregory of Nyssa: Dogmatic Treatises — NPNF, Second Series V",
+      "author": "St. Gregory of Nyssa",
+      "publication_year": 1893,
+      "publication": "Oxford : Parker",
+      "volume": "5",
+      "subjects": [
+        "Patristics",
+        "Gregory of Nyssa",
+        "Trinity",
+        "Christology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/niceneandpostnic05unknuoft",
+      "metadata_url": "https://archive.org/metadata/niceneandpostnic05unknuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1891, Oxford : Parker, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative niceneandpostnic05unknuoft_djvu.txt (3143192 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Actual title leaf OCR identifies second series V, Gregory of Nyssa Dogmatic Treatises, Parker Oxford and Christian Literature Co. New York, MDCCCXCIII; dated 1892 preface. Actual title leaf OCR identifies second series V, Gregory of Nyssa Dogmatic Treatises, Parker Oxford and Christian Literature Co. New York, MDCCCXCIII; dated 1892 preface.; institution catalogue date reflects the series rather than this individual volume. ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/niceneandpostnic05unknuoft/niceneandpostnic05unknuoft_djvu.txt",
+      "source_file": {
+        "name": "niceneandpostnic05unknuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "3143192",
+        "sha1": "b56bb6f64fb9dc888ab0c6e6f8a16268ca8cd3cb",
+        "md5": "1da3ee55f1a38921b5faafbdedb2925b",
+        "source": "derivative",
+        "original": "niceneandpostnic05unknuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "niceneandpostnic05unknuoft",
+        "title": "Nicene and post-Nicene Fathers of the Christian Church, A select library of : A new series translated into English with prolegomena and explanatory notes",
+        "creator": [
+          "Ambrose, Saint, Bishop of Milan, d. 397",
+          "Aphraates, the Persian sage, fl. 337-345",
+          "Athanasius, Saint, Patriarch of Alexandria, d. 373",
+          "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+          "Cassian, John, ca. 360-ca. 435",
+          "Cyril, Saint, Bishop of Jerusalem, ca. 315-386",
+          "Ephraem, Syrus, Saint, 303-373",
+          "Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340",
+          "Gennadius, of Marseilles, 5th cent",
+          "Gregory I, Pope, ca. 540-604",
+          "Gregory, of Nazianzus, Saint",
+          "Hilary, Saint, Bishop of Poitiers, d. 367?",
+          "Jerome, Saint, d. 419 or 20",
+          "John, of Damascus, Saint",
+          "Leo I, Pope, d. 461",
+          "Rufinus, of Aquileia, 345-410",
+          "Socrates, Scholasticus, ca. 379-ca. 440",
+          "Sozomen, ca. 400-ca. 450",
+          "Sulpitius Severus",
+          "Theodoret, Bishop of Cyrrhus",
+          "Vincentius Lirinensis",
+          "Gregory, of Nyssa, Saint, ca. 335-ca. 394"
+        ],
+        "date": "1891",
+        "publisher": "Oxford : Parker",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "vol. 5",
+          "v",
+          "Vol. 1. Eusebius, Pamph. Church history, Life of Constantine, Oration in praise of Constantine.- Vol. 2. Socrates, Sozomenus: Church histories.- Vol. 3. Theodoret, Jerome, Gennadius, Rufinus: Historical writings, etc.- Vol. 4. Athanasius (st.): Select works and letters.- Vol. 5. Gregory, of Nyssa: Dogmatic treatises [etc.]- Vol. 6. Jerome (St.): Letters and selected works.- Vol. 7. S. Cyril of Jerusalem; Catechetical lectures. S. Gregory of Naz.: Select orations, and letters.- Vol. 8. Basil (St.): Letters and select works.- Vol. 9. Hilary (St.) of Poitiers: Selected works. John, of Damascus: Expos. of the orthodox faith.- Vol. 10. Ambrose (St.): Select works and letters.- Vol. 11. Sulpitius Severus, Vincent of Lerins, John Cassian.- Vol. 12. Leo the Great, Gregory the Great, pt. 1.- Vol. 13. Gregory the Great, pt. 2, Ephraim Syrus-Aphrahat.-"
+        ],
+        "volume": "5",
+        "language": [
+          "eng",
+          "und"
+        ],
+        "ppi": "400",
+        "imagecount": "594"
+      },
+      "source_bytes": 3143192,
+      "source_sha1": "b56bb6f64fb9dc888ab0c6e6f8a16268ca8cd3cb",
+      "source_md5": "1da3ee55f1a38921b5faafbdedb2925b",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": null,
+      "verified_at": "2026-12-28T07:54:38Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Greek terms index and historical errata/printing colophon to end, provider 594 images. OCR Greek index includes errors; consult original scan.",
+      "file": "files/ia-niceneandpostnic05unknuoft.txt",
+      "bytes": 3143192,
+      "sha256": "62360650accba9d6b7656549f9ffced9e3a9ab5836d2f6445e6d9c1f638d3edc",
+      "source_validation": {
+        "word_count": 551705,
+        "characters": 3109431,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Searchable typeset historical transcription of complete provider OCR, not original facsimile. OCR errors retained. Consult source scan for original printed pagination and images.",
+      "catalogue_publication_year": 1891,
+      "bibliographic_date_note": "Actual title leaf OCR identifies second series V, Gregory of Nyssa Dogmatic Treatises, Parker Oxford and Christian Literature Co. New York, MDCCCXCIII; dated 1892 preface.; institution catalogue date reflects the series rather than this individual volume.",
+      "catalogue_title": "Nicene and post-Nicene Fathers of the Christian Church, A select library of : A new series translated into English with prolegomena and explanatory notes",
+      "catalogue_author": "Ambrose, Saint, Bishop of Milan, d. 397; Aphraates, the Persian sage, fl. 337-345; Athanasius, Saint, Patriarch of Alexandria, d. 373; Basil, Saint, Bishop of Caesarea, ca. 329-379; Cassian, John, ca. 360-ca. 435; Cyril, Saint, Bishop of Jerusalem, ca. 315-386; Ephraem, Syrus, Saint, 303-373; Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340; Gennadius, of Marseilles, 5th cent; Gregory I, Pope, ca. 540-604; Gregory, of Nazianzus, Saint; Hilary, Saint, Bishop of Poitiers, d. 367?; Jerome, Saint, d. 419 or 20; John, of Damascus, Saint; Leo I, Pope, d. 461; Rufinus, of Aquileia, 345-410; Socrates, Scholasticus, ca. 379-ca. 440; Sozomen, ca. 400-ca. 450; Sulpitius Severus; Theodoret, Bishop of Cyrrhus; Vincentius Lirinensis; Gregory, of Nyssa, Saint, ca. 335-ca. 394",
+      "translator_editor": "Henry Wace and Philip Schaff, general editors; historical translations by multiple scholars",
+      "catalogue_language": [
+        "eng",
+        "und"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-12f26826f69e2e51"
+      ],
+      "catalogue_subjects": [
+        "Theology"
+      ]
+    },
+    {
+      "edition_id": "ia-tostudentsongree00basiuoft",
+      "catalogue_id": "ext-c187e07189686d0d",
+      "source_identifier": "tostudentsongree00basiuoft",
+      "title": "St. Basil the Great: To Students on Greek Literature",
+      "author": "St. Basil the Great",
+      "publication_year": 1901,
+      "publication": "New York : American Book Co.",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Basil the Great",
+        "Greek literature",
+        "Christian education"
+      ],
+      "language": "grc-en",
+      "source_item": "https://archive.org/details/tostudentsongree00basiuoft",
+      "metadata_url": "https://archive.org/metadata/tostudentsongree00basiuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1901, New York : American Book Co., Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative tostudentsongree00basiuoft.pdf (4845702 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual title p9 names Basil, Maloney, American Book Company; copyright leaf p10 dated 1901. Greek edition with English apparatus, not English translation.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/tostudentsongree00basiuoft/tostudentsongree00basiuoft.pdf",
+      "source_file": {
+        "name": "tostudentsongree00basiuoft.pdf",
+        "format": "Text PDF",
+        "size": "4845702",
+        "sha1": "fe54a56aac7d1ea2ff1e3f96834f81b4154f95e8",
+        "md5": "f3ad8a3a506fe96dcad8d1ea6f64b760",
+        "source": "derivative",
+        "original": "tostudentsongree00basiuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "tostudentsongree00basiuoft",
+        "title": "To students on Greek literature",
+        "creator": "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+        "date": "1901",
+        "publisher": "New York : American Book Co.",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "31",
+        "volume": null,
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "400",
+        "imagecount": "108"
+      },
+      "source_bytes": 4845702,
+      "source_sha1": "fe54a56aac7d1ea2ff1e3f96834f81b4154f95e8",
+      "source_md5": "f3ad8a3a506fe96dcad8d1ea6f64b760",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "tostudentsongree00basiuoft.pdf",
+        "format": "Text PDF",
+        "size": "4845702",
+        "sha1": "fe54a56aac7d1ea2ff1e3f96834f81b4154f95e8",
+        "md5": "f3ad8a3a506fe96dcad8d1ea6f64b760"
+      },
+      "verified_at": "2026-12-28T07:54:45Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF104 pages versus 108 source images, vocabulary continues through omega, printed p86 on PDF94, then library end. Original scan retained.",
+      "file": "files/ia-tostudentsongree00basiuoft.pdf",
+      "bytes": 4845702,
+      "sha256": "662f1f1b5022a6fd950a55f95fd43e8f6aba9ef893310363a1169aa6d8834ef0",
+      "source_validation": {
+        "pages": 104,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 104,
+      "catalogue_title": "To students on Greek literature",
+      "catalogue_author": "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+      "translator_editor": "Edward R. Maloney, notes and vocabulary; Greek original",
+      "catalogue_language": [
+        "eng",
+        "grc"
+      ],
+      "related_catalogue_ids": [
+        "ext-a723cec4778b6ea2"
+      ],
+      "catalogue_subjects": [
+        "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+        "Greek literature -- History and criticism",
+        "Christian literature, Early -- Greek authors",
+        "Fathers of the church"
+      ]
+    },
+    {
+      "edition_id": "ia-holinessoflifebe00bonauoft",
+      "catalogue_id": "ext-e2c4cd37ea6043c4",
+      "source_identifier": "holinessoflifebe00bonauoft",
+      "title": "Holiness of Life — De Perfectione Vitae ad Sorores, Second Edition",
+      "author": "St. Bonaventure",
+      "publication_year": 1928,
+      "publication": "St. Louis, Mo. ; London : B. Herder book co",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Bonaventure",
+        "Religious life"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/holinessoflifebe00bonauoft",
+      "metadata_url": "https://archive.org/metadata/holinessoflifebe00bonauoft",
+      "source_collection": [
+        "emmanuelcollege",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-catholic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1928, St. Louis, Mo. ; London : B. Herder book co, Emmanuel - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative holinessoflifebe00bonauoft.pdf (5506111 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p5 title, Costello/Wilfrid editorship, B. Herder, second edition 1928; p6 1923 copyright.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/holinessoflifebe00bonauoft/holinessoflifebe00bonauoft.pdf",
+      "source_file": {
+        "name": "holinessoflifebe00bonauoft.pdf",
+        "format": "Text PDF",
+        "size": "5506111",
+        "sha1": "d85bafab2d303f716f91549b381d1e375d1ada61",
+        "md5": "dd9bb5324e04ce119fa139e6b313716f",
+        "source": "derivative",
+        "original": "holinessoflifebe00bonauoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "holinessoflifebe00bonauoft",
+        "title": "Holiness of life : being St. Bonaventure's treatise De perfectione vitæ ad sorores",
+        "creator": [
+          "Bonaventure, Saint, Cardinal, ca. 1217-1274",
+          "Costello, Laurence, 1870-1909",
+          "Wilfred, father, 1877-"
+        ],
+        "date": "1928",
+        "publisher": "St. Louis, Mo. ; London : B. Herder book co",
+        "contributor": "Emmanuel - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xxxi, 103 p. ; 20 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "156"
+      },
+      "source_bytes": 5506111,
+      "source_sha1": "d85bafab2d303f716f91549b381d1e375d1ada61",
+      "source_md5": "dd9bb5324e04ce119fa139e6b313716f",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "holinessoflifebe00bonauoft.pdf",
+        "format": "Text PDF",
+        "size": "5506111",
+        "sha1": "d85bafab2d303f716f91549b381d1e375d1ada61",
+        "md5": "dd9bb5324e04ce119fa139e6b313716f"
+      },
+      "verified_at": "2026-12-28T07:54:47Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF152 of156 source images. Chapter VIII Final Perseverance closes Amen/THE END on PDF142 printed p98, followed by index.",
+      "file": "files/ia-holinessoflifebe00bonauoft.pdf",
+      "bytes": 5506111,
+      "sha256": "10991a96d217210850a7a5095f70a78fbac8287e0a741c1bda645ae615454ef5",
+      "source_validation": {
+        "pages": 152,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 152,
+      "catalogue_title": "Holiness of life : being St. Bonaventure's treatise De perfectione vitæ ad sorores",
+      "catalogue_author": "Bonaventure, Saint, Cardinal, ca. 1217-1274; Costello, Laurence, 1870-1909; Wilfred, father, 1877-",
+      "translator_editor": "Laurence Costello, O.F.M., translation; Fr. Wilfrid, O.F.M., editor",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-8ded06792ef6319a"
+      ],
+      "catalogue_subjects": [
+        "Self-actualization (Psychology) -- Religious aspects Catholic Church Early works to 1800",
+        "Christian life -- Early works to 1800",
+        "Monasticism and religious orders -- Early works to 1800"
+      ]
+    },
+    {
+      "edition_id": "ia-saintbernardlove00bernuoft",
+      "catalogue_id": "ext-40e0529d2258900f",
+      "source_identifier": "saintbernardlove00bernuoft",
+      "title": "Saint Bernard on the Love of God and Three Rosaries of Our Lady — Second Edition",
+      "author": "St. Bernard of Clairvaux; accompanying rosary meditations",
+      "publication_year": 1884,
+      "publication": "London : Burns and Oates",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Love of God",
+        "Prayer",
+        "Mary"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/saintbernardlove00bernuoft",
+      "metadata_url": "https://archive.org/metadata/saintbernardlove00bernuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1884, London : Burns and Oates, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative saintbernardlove00bernuoft.pdf (7803028 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p7 title, Patmore translators, Burns and Oates London 1884, second edition; p5 names additional Three Rosaries.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/saintbernardlove00bernuoft/saintbernardlove00bernuoft.pdf",
+      "source_file": {
+        "name": "saintbernardlove00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "7803028",
+        "sha1": "1983a25a22c8d80f0d36ec02cf46ed8f778cd0c8",
+        "md5": "a7e2e805d10cebc326892ad2db0d7642",
+        "source": "derivative",
+        "original": "saintbernardlove00bernuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "saintbernardlove00bernuoft",
+        "title": "Saint Bernard on the love of God",
+        "creator": "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+        "date": "1884",
+        "publisher": "London : Burns and Oates",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "viii, 222 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "244"
+      },
+      "source_bytes": 7803028,
+      "source_sha1": "1983a25a22c8d80f0d36ec02cf46ed8f778cd0c8",
+      "source_md5": "a7e2e805d10cebc326892ad2db0d7642",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "saintbernardlove00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "7803028",
+        "sha1": "1983a25a22c8d80f0d36ec02cf46ed8f778cd0c8",
+        "md5": "a7e2e805d10cebc326892ad2db0d7642"
+      },
+      "verified_at": "2026-12-28T07:54:50Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF240 pages of244 source scans. Rosary meditations finish Fifth Glorious Mystery and printer colophon on PDF234 printed p222, then historical advertisements.",
+      "file": "files/ia-saintbernardlove00bernuoft.pdf",
+      "bytes": 7803028,
+      "sha256": "f06fab8971f2f0101b2ca500a59b517075f49630aae40b0e1cde912fbf15a89d",
+      "source_validation": {
+        "pages": 240,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 240,
+      "catalogue_title": "Saint Bernard on the love of God",
+      "catalogue_author": "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+      "translator_editor": "Marianne Caroline and Coventry Patmore, English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-40e0529d2258900f"
+      ],
+      "catalogue_subjects": [
+        "God -- Worship and love"
+      ]
+    },
+    {
+      "edition_id": "ia-bernarddeclirvau00bernuoft",
+      "catalogue_id": "ext-9fe23fae547e94ac",
+      "source_identifier": "bernarddeclirvau00bernuoft",
+      "title": "Saint Bernard on Consideration",
+      "author": "St. Bernard of Clairvaux",
+      "publication_year": 1908,
+      "publication": "Oxford Clarendon Press",
+      "volume": null,
+      "subjects": [
+        "Theology",
+        "Bernard of Clairvaux",
+        "Ecclesiology",
+        "Spirituality"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/bernarddeclirvau00bernuoft",
+      "metadata_url": "https://archive.org/metadata/bernarddeclirvau00bernuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1908, Oxford Clarendon Press, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative bernarddeclirvau00bernuoft.pdf (10182432 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p5 exact title, Lewis translator, Clarendon Press Oxford 1908.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/bernarddeclirvau00bernuoft/bernarddeclirvau00bernuoft.pdf",
+      "source_file": {
+        "name": "bernarddeclirvau00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "10182432",
+        "sha1": "ecb0d2142c6e62488dbb6e86a66175e516d64a55",
+        "md5": "4426b5ed27bbde380279f69c2d0000e1",
+        "source": "derivative",
+        "original": "bernarddeclirvau00bernuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "bernarddeclirvau00bernuoft",
+        "title": "Saint Bernard On consideration. Tr. by George Lewis",
+        "creator": [
+          "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+          "Lewis, George, b. 1848"
+        ],
+        "date": "1908",
+        "publisher": "Oxford Clarendon Press",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "171,1p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "184"
+      },
+      "source_bytes": 10182432,
+      "source_sha1": "ecb0d2142c6e62488dbb6e86a66175e516d64a55",
+      "source_md5": "4426b5ed27bbde380279f69c2d0000e1",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "bernarddeclirvau00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "10182432",
+        "sha1": "ecb0d2142c6e62488dbb6e86a66175e516d64a55",
+        "md5": "4426b5ed27bbde380279f69c2d0000e1"
+      },
+      "verified_at": "2026-12-28T07:54:55Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF180 pages of184 images, final Book V and Oxford Horace Hart printer colophon on p176; complete published edition scan.",
+      "file": "files/ia-bernarddeclirvau00bernuoft.pdf",
+      "bytes": 10182432,
+      "sha256": "91168eba7609213699103192bd29effd2662795f7f80bd0e3afc253ffd265032",
+      "source_validation": {
+        "pages": 180,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 180,
+      "catalogue_title": "Saint Bernard On consideration. Tr. by George Lewis",
+      "catalogue_author": "Bernard, of Clairvaux, Saint, 1090 or 91-1153; Lewis, George, b. 1848",
+      "translator_editor": "George Lewis, M.A., English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-9fe23fae547e94ac"
+      ],
+      "catalogue_subjects": []
+    },
+    {
+      "edition_id": "ia-franciscanviewof00bonauoft",
+      "catalogue_id": "ext-0bd54c58c58976de",
+      "source_identifier": "franciscanviewof00bonauoft",
+      "title": "A Franciscan View of the Spiritual and Religious Life",
+      "author": "St. Bonaventure (historical attribution)",
+      "publication_year": 1922,
+      "publication": "London : T. Baker",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Bonaventure",
+        "Franciscan spirituality",
+        "Religious life"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/franciscanviewof00bonauoft",
+      "metadata_url": "https://archive.org/metadata/franciscanviewof00bonauoft",
+      "source_collection": [
+        "pimslibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1922, London : T. Baker, PIMS - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative franciscanviewof00bonauoft.pdf (10246831 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p7 identifies three treatises, Dominic Devas O.F.M., Thomas Baker London 1922; p6 historical approvals 1921.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/franciscanviewof00bonauoft/franciscanviewof00bonauoft.pdf",
+      "source_file": {
+        "name": "franciscanviewof00bonauoft.pdf",
+        "format": "Text PDF",
+        "size": "10246831",
+        "sha1": "ca944e7f2fdfbe6c8427182ae3b96fb0bfaa60cb",
+        "md5": "10c8bd2c58760336ec920e5f133f6adb",
+        "source": "derivative",
+        "original": "franciscanviewof00bonauoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "franciscanviewof00bonauoft",
+        "title": "A Franciscan view of the spiritual and religious life : being three treatises from the writing of Saint Bonaventure",
+        "creator": "Bonaventure, Saint, Cardinal, ca. 1217-1274",
+        "date": "1922",
+        "publisher": "London : T. Baker",
+        "contributor": "PIMS - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "27",
+        "volume": null,
+        "language": "eng",
+        "ppi": "300",
+        "imagecount": "164"
+      },
+      "source_bytes": 10246831,
+      "source_sha1": "ca944e7f2fdfbe6c8427182ae3b96fb0bfaa60cb",
+      "source_md5": "10c8bd2c58760336ec920e5f133f6adb",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "franciscanviewof00bonauoft.pdf",
+        "format": "Text PDF",
+        "size": "10246831",
+        "sha1": "ca944e7f2fdfbe6c8427182ae3b96fb0bfaa60cb",
+        "md5": "10c8bd2c58760336ec920e5f133f6adb"
+      },
+      "verified_at": "2026-12-28T07:55:06Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF160 pages of164 source images; concluding index p144 and printer colophon on PDF154, followed by library matter.",
+      "file": "files/ia-franciscanviewof00bonauoft.pdf",
+      "bytes": 10246831,
+      "sha256": "04d4d9dd795fe87753bcbe6a351b01eace6aceab53a6f11821799dd0b490b53f",
+      "source_validation": {
+        "pages": 160,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 160,
+      "catalogue_title": "A Franciscan view of the spiritual and religious life : being three treatises from the writing of Saint Bonaventure",
+      "catalogue_author": "Bonaventure, Saint, Cardinal, ca. 1217-1274",
+      "translator_editor": "Dominic Devas, O.F.M., English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-235367a56c06d8dc"
+      ],
+      "catalogue_subjects": []
+    },
+    {
+      "edition_id": "ia-sermonsofstberna00bernuoft",
+      "catalogue_id": "ext-8cd126792196666a",
+      "source_identifier": "sermonsofstberna00bernuoft",
+      "title": "Sermons of St. Bernard on Advent and Christmas",
+      "author": "St. Bernard of Clairvaux",
+      "publication_year": 1909,
+      "publication": "London : R & T. Washbourne ; New York : Benziger Bros",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Advent",
+        "Christmas",
+        "Incarnation",
+        "Homilies"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/sermonsofstberna00bernuoft",
+      "metadata_url": "https://archive.org/metadata/sermonsofstberna00bernuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1909, London : R & T. Washbourne ; New York : Benziger Bros, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative sermonsofstberna00bernuoft.pdf (12663428 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p3 title and Missus Est treatise, translated from 1508 edition, St Mary’s Convent and Hedley, R. & T. Washbourne/Benziger 1909.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/sermonsofstberna00bernuoft/sermonsofstberna00bernuoft.pdf",
+      "source_file": {
+        "name": "sermonsofstberna00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "12663428",
+        "sha1": "422a1c45118af96417bd265280e360321ca1c51c",
+        "md5": "85e599c2e976de9c284ae79652984d90",
+        "source": "derivative",
+        "original": "sermonsofstberna00bernuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "sermonsofstberna00bernuoft",
+        "title": "Sermons of St. Bernard on Advent and Christmas : including the famous treatise on the incarnation called \"Missus est\"",
+        "creator": "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+        "date": "1909",
+        "publisher": "London : R & T. Washbourne ; New York : Benziger Bros",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "x, 166 p. ; 20 cm",
+          "Includes bibliographical references"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "186"
+      },
+      "source_bytes": 12663428,
+      "source_sha1": "422a1c45118af96417bd265280e360321ca1c51c",
+      "source_md5": "85e599c2e976de9c284ae79652984d90",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "sermonsofstberna00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "12663428",
+        "sha1": "422a1c45118af96417bd265280e360321ca1c51c",
+        "md5": "85e599c2e976de9c284ae79652984d90"
+      },
+      "verified_at": "2026-12-28T07:55:12Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF182 of186 source scans, final sermon concludes THE END and publisher colophon on PDF178, then accession.",
+      "file": "files/ia-sermonsofstberna00bernuoft.pdf",
+      "bytes": 12663428,
+      "sha256": "c50d779cd1a20fea5ee3643f8c964791e5911b0d02f1c11a9ed0a1ae9cf0cec4",
+      "source_validation": {
+        "pages": 182,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 182,
+      "catalogue_title": "Sermons of St. Bernard on Advent and Christmas : including the famous treatise on the incarnation called \"Missus est\"",
+      "catalogue_author": "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+      "translator_editor": "St. Mary’s Convent, York, translation; Bishop J. C. Hedley, O.S.B., introduction",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-8cd126792196666a"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Advent sermons",
+        "Christmas sermons",
+        "Incarnation -- Sermons"
+      ]
+    },
+    {
+      "edition_id": "ia-saintanselmsbook00anseuoft",
+      "catalogue_id": "ext-6dd2374a7f54604c",
+      "source_identifier": "saintanselmsbook00anseuoft",
+      "title": "St. Anselm’s Book of Meditations and Prayers",
+      "author": "St. Anselm of Canterbury (historical attribution)",
+      "publication_year": 1872,
+      "publication": "London : Burns and Oates",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Anselm",
+        "Prayer",
+        "Meditations"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/saintanselmsbook00anseuoft",
+      "metadata_url": "https://archive.org/metadata/saintanselmsbook00anseuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1872, London : Burns and Oates, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative saintanselmsbook00anseuoft.pdf (11276132 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p7 title and translator initials M. R., Burns and Oates London 1872, Westminster archbishop preface.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/saintanselmsbook00anseuoft/saintanselmsbook00anseuoft.pdf",
+      "source_file": {
+        "name": "saintanselmsbook00anseuoft.pdf",
+        "format": "Text PDF",
+        "size": "11276132",
+        "sha1": "addad0fa6995c9ca85297ee8937aa44e7eb30918",
+        "md5": "9e85887993c74f5a10a251cb16e03e65",
+        "source": "derivative",
+        "original": "saintanselmsbook00anseuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "saintanselmsbook00anseuoft",
+        "title": "Saint Anselm's book of meditations and prayers",
+        "creator": "Anselm, Saint, Archbishop of Canterbury, 1033-1109",
+        "date": "1872",
+        "publisher": "London : Burns and Oates",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "31",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "324"
+      },
+      "source_bytes": 11276132,
+      "source_sha1": "addad0fa6995c9ca85297ee8937aa44e7eb30918",
+      "source_md5": "9e85887993c74f5a10a251cb16e03e65",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "saintanselmsbook00anseuoft.pdf",
+        "format": "Text PDF",
+        "size": "11276132",
+        "sha1": "addad0fa6995c9ca85297ee8937aa44e7eb30918",
+        "md5": "9e85887993c74f5a10a251cb16e03e65"
+      },
+      "verified_at": "2026-12-28T07:55:15Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF320 pages vs324 images, final prayers and historical catalogue recommendations after main text, library accession. Historical attribution as printed.",
+      "file": "files/ia-saintanselmsbook00anseuoft.pdf",
+      "bytes": 11276132,
+      "sha256": "be7fc8e822ea00a5c78267af23b541533601098cea7c0a9f3579283db886ff17",
+      "source_validation": {
+        "pages": 320,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 320,
+      "catalogue_title": "Saint Anselm's book of meditations and prayers",
+      "catalogue_author": "Anselm, Saint, Archbishop of Canterbury, 1033-1109",
+      "translator_editor": "M. R., translation from Latin; Archbishop of Westminster preface",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-bc8201577a72b275"
+      ],
+      "catalogue_subjects": [
+        "Meditations"
+      ]
+    },
+    {
+      "edition_id": "ia-stbernardofclair00bernuoft",
+      "catalogue_id": "ext-4bed4dc1a4942d00",
+      "source_identifier": "stbernardofclair00bernuoft",
+      "title": "St. Bernard of Clairvaux’s Life of St. Malachy of Armagh",
+      "author": "St. Bernard of Clairvaux",
+      "publication_year": 1920,
+      "publication": "London : Society for Promoting Christian Knowledge ; New York : Macmillan",
+      "volume": null,
+      "subjects": [
+        "Saints",
+        "Ireland",
+        "Church history",
+        "Bernard of Clairvaux"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/stbernardofclair00bernuoft",
+      "metadata_url": "https://archive.org/metadata/stbernardofclair00bernuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1920, London : Society for Promoting Christian Knowledge ; New York : Macmillan, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative stbernardofclair00bernuoft.pdf (13247782 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual title p7 names Lawlor, SPCK London and Macmillan New York 1920; contents include life, letters, sermons and additional notes.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/stbernardofclair00bernuoft/stbernardofclair00bernuoft.pdf",
+      "source_file": {
+        "name": "stbernardofclair00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "13247782",
+        "sha1": "f6fdb7ec0e94df740cd0604ad40e8ee43a35f7ee",
+        "md5": "7d94b922c889224b306067982a5cd4db",
+        "source": "derivative",
+        "original": "stbernardofclair00bernuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "stbernardofclair00bernuoft",
+        "title": "St. Bernard of Clairvaux's Life of St. Malachy of Armagh",
+        "creator": [
+          "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+          "Lawlor, Hugh Jackson, 1860-1938"
+        ],
+        "date": "1920",
+        "publisher": "London : Society for Promoting Christian Knowledge ; New York : Macmillan",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references and index",
+          "26"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "282"
+      },
+      "source_bytes": 13247782,
+      "source_sha1": "f6fdb7ec0e94df740cd0604ad40e8ee43a35f7ee",
+      "source_md5": "7d94b922c889224b306067982a5cd4db",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "stbernardofclair00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "13247782",
+        "sha1": "f6fdb7ec0e94df740cd0604ad40e8ee43a35f7ee",
+        "md5": "7d94b922c889224b306067982a5cd4db"
+      },
+      "verified_at": "2026-12-28T07:55:17Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF278 of282 provider images; full historical bibliography/end matter, SPCK advertisements p273–274 and printer dated 1920.",
+      "file": "files/ia-stbernardofclair00bernuoft.pdf",
+      "bytes": 13247782,
+      "sha256": "15f04a0fc7f30d9e1ee89216b93fb4565f3dc5a8cc403c89ec1b13a5dc0eaaa7",
+      "source_validation": {
+        "pages": 278,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 278,
+      "catalogue_title": "St. Bernard of Clairvaux's Life of St. Malachy of Armagh",
+      "catalogue_author": "Bernard, of Clairvaux, Saint, 1090 or 91-1153; Lawlor, Hugh Jackson, 1860-1938",
+      "translator_editor": "H. J. Lawlor, D.D., Litt.D., translator and editor",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-4bed4dc1a4942d00"
+      ],
+      "catalogue_subjects": [
+        "Malachy, Saint, 1094?-1148"
+      ]
+    },
+    {
+      "edition_id": "ia-minorworksconcep00tereuoft",
+      "catalogue_id": "ext-cebdeaf1e6172a07",
+      "source_identifier": "minorworksconcep00tereuoft",
+      "title": "Minor Works of St. Teresa: Conceptions of the Love of God, Exclamations, Maxims and Poems",
+      "author": "St. Teresa of Ávila",
+      "publication_year": 1913,
+      "publication": "London, Baker",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Teresa of Ávila",
+        "Prayer",
+        "Mysticism"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/minorworksconcep00tereuoft",
+      "metadata_url": "https://archive.org/metadata/minorworksconcep00tereuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1913, London, Baker, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative minorworksconcep00tereuoft.pdf (14826617 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual p7 identifies exact title, translators, Zimmerman, Thomas Baker London MCMXIII; p6 approval July 1913.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/minorworksconcep00tereuoft/minorworksconcep00tereuoft.pdf",
+      "source_file": {
+        "name": "minorworksconcep00tereuoft.pdf",
+        "format": "Text PDF",
+        "size": "14826617",
+        "sha1": "e1492372d34913a0388e384d88282c0e80a9a040",
+        "md5": "49cd1f79554129b8f75ca1a635bcd2ec",
+        "source": "derivative",
+        "original": "minorworksconcep00tereuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "minorworksconcep00tereuoft",
+        "title": "Minor works; Conceptions of the love of God, Exclamations, Maxims and poems;",
+        "creator": [
+          "Teresa, of Avila, Saint, 1515-1582",
+          "Zimmerman, Benedict, 1859-1937"
+        ],
+        "date": "1913",
+        "publisher": "London, Baker",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "332"
+      },
+      "source_bytes": 14826617,
+      "source_sha1": "e1492372d34913a0388e384d88282c0e80a9a040",
+      "source_md5": "49cd1f79554129b8f75ca1a635bcd2ec",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "minorworksconcep00tereuoft.pdf",
+        "format": "Text PDF",
+        "size": "14826617",
+        "sha1": "e1492372d34913a0388e384d88282c0e80a9a040",
+        "md5": "49cd1f79554129b8f75ca1a635bcd2ec"
+      },
+      "verified_at": "2026-12-28T07:55:21Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF328 of332 source images: historical canonization document and 36 cardinal signatures p317, index to p278 on PDF322 and printer colophon.",
+      "file": "files/ia-minorworksconcep00tereuoft.pdf",
+      "bytes": 14826617,
+      "sha256": "feda293dbe79789e5472cf55425b5d58df43f15c47cd4046dd4317f4b3b38599",
+      "source_validation": {
+        "pages": 328,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 328,
+      "catalogue_title": "Minor works; Conceptions of the love of God, Exclamations, Maxims and poems;",
+      "catalogue_author": "Teresa, of Avila, Saint, 1515-1582; Zimmerman, Benedict, 1859-1937",
+      "translator_editor": "Benedictines of Stanbrook, translation; Benedict Zimmerman, O.C.D., notes and introduction",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-cebdeaf1e6172a07"
+      ],
+      "catalogue_subjects": []
+    },
+    {
+      "edition_id": "ia-summacontragenti02thomuoft",
+      "catalogue_id": "ext-d8d8105dd3ffca69",
+      "source_identifier": "summacontragenti02thomuoft",
+      "title": "Summa Contra Gentiles — Book II",
+      "author": "St. Thomas Aquinas",
+      "publication_year": 1923,
+      "publication": "London : Burns, Oates & Washbourne",
+      "volume": "2",
+      "subjects": [
+        "Thomism",
+        "Aquinas",
+        "Metaphysics",
+        "Creation",
+        "Theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/summacontragenti02thomuoft",
+      "metadata_url": "https://archive.org/metadata/summacontragenti02thomuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1923-1929, London : Burns, Oates & Washbourne, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative summacontragenti02thomuoft.pdf (20573709 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual title p7 identifies second book, English Dominican Fathers, Burns Oates & Washbourne London 1923; historical approbations p6.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/summacontragenti02thomuoft/summacontragenti02thomuoft.pdf",
+      "source_file": {
+        "name": "summacontragenti02thomuoft.pdf",
+        "format": "Text PDF",
+        "size": "20573709",
+        "sha1": "c3d9fc4852e9b3727fb6aa1013c7b2a7852a8089",
+        "md5": "470a4d3d2ef739fd9269adfc47c24a67",
+        "source": "derivative",
+        "original": "summacontragenti02thomuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "summacontragenti02thomuoft",
+        "title": "The Summa contra gentiles of Saint Thomas Aquinas",
+        "creator": "Thomas, Aquinas, Saint, 1225?-1274",
+        "date": "1923-1929",
+        "publisher": "London : Burns, Oates & Washbourne",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "msn",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references",
+          "18 27 28 30 31 36 43"
+        ],
+        "volume": "2",
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "328"
+      },
+      "source_bytes": 20573709,
+      "source_sha1": "c3d9fc4852e9b3727fb6aa1013c7b2a7852a8089",
+      "source_md5": "470a4d3d2ef739fd9269adfc47c24a67",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "summacontragenti02thomuoft.pdf",
+        "format": "Text PDF",
+        "size": "20573709",
+        "sha1": "c3d9fc4852e9b3727fb6aa1013c7b2a7852a8089",
+        "md5": "470a4d3d2ef739fd9269adfc47c24a67"
+      },
+      "verified_at": "2026-12-28T07:55:34Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF324 of328 source images; chapter CI ends Amen on printed p305/PDF319, exact complete Book II followed by end matter.",
+      "file": "files/ia-summacontragenti02thomuoft.pdf",
+      "bytes": 20573709,
+      "sha256": "41ceff27616230f737cd6f225e5a940e6e1fb2d9798022cc5c074d6a26a51455",
+      "source_validation": {
+        "pages": 324,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 324,
+      "catalogue_title": "The Summa contra gentiles of Saint Thomas Aquinas",
+      "catalogue_author": "Thomas, Aquinas, Saint, 1225?-1274",
+      "translator_editor": "English Dominican Fathers translation from Leonine edition",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-d8d8105dd3ffca69"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Apologetics -- Early works to 1800"
+      ]
+    },
+    {
+      "edition_id": "ia-somelettersofsai00bernuoft",
+      "catalogue_id": "ext-a9e87e63e481f1cb",
+      "source_identifier": "somelettersofsai00bernuoft",
+      "title": "Some Letters of Saint Bernard — New Edition",
+      "author": "St. Bernard of Clairvaux",
+      "publication_year": 1906,
+      "publication": "New York : Benziger",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Bernard of Clairvaux",
+        "Letters"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/somelettersofsai00bernuoft",
+      "metadata_url": "https://archive.org/metadata/somelettersofsai00bernuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1906, New York : Benziger, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative somelettersofsai00bernuoft.pdf (15848276 bytes). Operator review: Historical edition dated before 1931; actual title/edition, end matter and institutional NOT_IN_COPYRIGHT screen reviewed. Exact provider length, MD5, SHA1 and local SHA256 verified. No later copyright-bearing additions identified; US hosting scope only. Title-page evidence: Visual title p9 names Eales translation, selected with Gasquet preface, Benziger Brothers New York/Cincinnati/Chicago new edition 1906.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/somelettersofsai00bernuoft/somelettersofsai00bernuoft.pdf",
+      "source_file": {
+        "name": "somelettersofsai00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "15848276",
+        "sha1": "efb2215b4f2a20e8f0cd89425f182cfb4b4a68cd",
+        "md5": "f0b6310bb82270ed145d5a93f7e5ece7",
+        "source": "derivative",
+        "original": "somelettersofsai00bernuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "somelettersofsai00bernuoft",
+        "title": "Some letters of Saint Bernard",
+        "creator": [
+          "Bernard, of Clairvaux, Saint, 1090 or 91-1153",
+          "Eales, Samuel J. (Samuel John)",
+          "Gasquet, Francis Aidan, 1846-1929"
+        ],
+        "date": "1906",
+        "publisher": "New York : Benziger",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xvi, 309 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "340"
+      },
+      "source_bytes": 15848276,
+      "source_sha1": "efb2215b4f2a20e8f0cd89425f182cfb4b4a68cd",
+      "source_md5": "f0b6310bb82270ed145d5a93f7e5ece7",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "somelettersofsai00bernuoft.pdf",
+        "format": "Text PDF",
+        "size": "15848276",
+        "sha1": "efb2215b4f2a20e8f0cd89425f182cfb4b4a68cd",
+        "md5": "f0b6310bb82270ed145d5a93f7e5ece7"
+      },
+      "verified_at": "2026-12-28T07:55:35Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. PDF336 of340 source images; Letter LXVI concludes THE END on PDF329 printed p309, followed by old advertisements and accession.",
+      "file": "files/ia-somelettersofsai00bernuoft.pdf",
+      "bytes": 15848276,
+      "sha256": "46d669460ab0369eb11b96e35ac58deb1973c18f052714381583010eb8b1163c",
+      "source_validation": {
+        "pages": 336,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes.",
+      "pdf_pages": 336,
+      "catalogue_title": "Some letters of Saint Bernard",
+      "catalogue_author": "Bernard, of Clairvaux, Saint, 1090 or 91-1153; Eales, Samuel J. (Samuel John); Gasquet, Francis Aidan, 1846-1929",
+      "translator_editor": "Samuel J. Eales translation; Francis Aidan Gasquet, O.S.B., selection and preface",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-a9e87e63e481f1cb"
+      ],
+      "catalogue_subjects": []
     }
   ],
   "summary": {
-    "file_count": 40,
-    "edition_count": 40,
-    "bytes": 77066472,
-    "txt_count": 39,
-    "pdf_count": 1
+    "approved_count": 99,
+    "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
   "count": 80
 }
