@@ -175,11 +175,12 @@ class Archive:
             return True
         except (OSError,ValueError):return False
 
-    def pdf_records(self):
+    def pdf_records(self,only=None):
         if not self.approved:return {}
         approved=self.approved_sources()
         originals={}
         for eid,r in self.records().items():
+            if only is not None and eid!=only:continue
             trusted=approved.get(eid)
             if not trusted or any(r.get(k)!=trusted.get(k) for k in ("sha256","bytes","format","file","source_item","source_download","title","publication_year","rights","related_catalogue_ids")):continue
             if self.checked(r):originals[eid]=r
@@ -220,7 +221,7 @@ class Archive:
 
     def pdf_record(self,eid):
         if not isinstance(eid,str) or not ID.fullmatch(eid):return None
-        return self.pdf_records().get(eid)
+        return self.pdf_records(only=eid).get(eid)
 
     def opened_pdf(self,eid):
         """Open the exact validated immutable file; range serving reads only requested bytes."""

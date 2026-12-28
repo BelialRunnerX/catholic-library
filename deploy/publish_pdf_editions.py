@@ -6,7 +6,7 @@ Install dependencies: reportlab, fonttools, pymupdf; Debian fonts-dejavu-core fo
 Never fetches network content; validates original manifest and preserves each source.
 """
 import argparse, collections, concurrent.futures, contextlib, fcntl, functools
-import hashlib, html, json, os, pathlib, re, shutil, sys, tempfile, time, unicodedata
+import hashlib, html, json, os, pathlib, re, shutil, sys, tempfile, time, unicodedata, resource
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor
 from reportlab.pdfbase import pdfmetrics
@@ -219,6 +219,10 @@ def atomic_json(path,data):
         os.replace(tmp,path)
     finally:
         if os.path.exists(tmp):os.unlink(tmp)
+def limit_worker_output():
+    # Prevent even a malformed OCR layout from writing an unbounded PDF.
+    resource.setrlimit(resource.RLIMIT_FSIZE,(MAX_PDF,MAX_PDF))
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument("--archive",required=True,type=pathlib.Path);ap.add_argument("--manifest",type=pathlib.Path);ap.add_argument("--jobs",type=int,default=2);ap.add_argument("--rebuild",action="store_true")
     args=ap.parse_args(); root=args.archive.resolve()
@@ -229,44 +233,79 @@ def main():
     if pdf_dir.resolve()!=pdf_dir:raise ValueError("PDF directory must not be symlink")
     with open(root/".pdf-publish.lock","a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
-        # Reject duplicate edition IDs and invalid inputs up front.
-        ids=set()
+        # Unique reviewed IDs are mandatory. Invalid individual sources do
+        # not prevent publication of complete verified siblings.
+        ids=set();valid=[];failed=[]
         for r in rows:
-            validate_source(root,r)
-            if r["edition_id"] in ids:raise ValueError(f"Duplicate edition ID {r['edition_id']}")
-            ids.add(r["edition_id"])
-            if r["format"] not in ("txt","pdf"):raise ValueError("Unsupported source format")
+            eid=r.get("edition_id")
+            if eid in ids:raise ValueError(f"Duplicate edition ID {eid}")
+            ids.add(eid)
+            try:
+                validate_source(root,r)
+                if r["format"] not in ("txt","pdf"):raise ValueError("Unsupported source format")
+                valid.append(r)
+            except (OSError,ValueError,UnicodeError,KeyError,TypeError) as exc:
+                failed.append([eid,str(exc)]);print(eid,"SOURCE FAILED",str(exc),flush=True)
         old={}
         pm=root/"pdf-manifest.json"
         if pm.is_file() and not args.rebuild:
             try:old={r["edition_id"]:r for r in json.loads(pm.read_text())["records"]}
             except Exception:old={}
-        free=shutil.disk_usage(root).free
-        requested=sum(r["bytes"] for r in rows if r["format"]=="txt")
-        if free<max(50_000_000,requested*3):raise OSError(f"Insufficient bounded scratch storage ({free} available)")
         result={};todo=[]
-        for r in rows:
+        for r in valid:
             eid=r["edition_id"]
-            if r["format"]=="pdf":result[eid]=original_pdf(root,r);continue
-            prev=old.get(eid)
-            if prev and prev.get("kind")=="typeset-historical-text" and prev.get("renderer_revision")==REVISION and prev.get("source_sha256")==r["sha256"] and prev.get("file")==f"pdfs/{eid}.pdf":
-                path=safe_child(root,prev["file"],"pdfs")
-                if path.is_file() and path.stat().st_size==prev["bytes"] and sha(path)==prev["sha256"] and pdf_pages(path)==prev["pages"]:
-                    result[eid]=prev;continue
-            todo.append(r)
-        start=time.monotonic()
+            try:
+                if r["format"]=="pdf":result[eid]=original_pdf(root,r);continue
+                prev=old.get(eid)
+                if prev and prev.get("kind")=="typeset-historical-text" and prev.get("renderer_revision")==REVISION and prev.get("source_sha256")==r["sha256"] and prev.get("file")==f"pdfs/{eid}.pdf":
+                    path=safe_child(root,prev["file"],"pdfs")
+                    if path.is_file() and path.stat().st_size==prev["bytes"] and sha(path)==prev["sha256"] and pdf_pages(path)==prev["pages"]:
+                        result[eid]=prev;continue
+                todo.append(r)
+            except (OSError,ValueError,UnicodeError,KeyError,TypeError) as exc:
+                failed.append([eid,str(exc)]);print(eid,"PDF SOURCE FAILED",str(exc),flush=True)
+        usage=shutil.disk_usage(root)
+        reserve=max(2*1024*1024*1024,usage.total//5)  # user: keep 20% free, minimum 2 GiB
+        requested=sum(r["bytes"] for r in todo)
+        workers=max(1,min(args.jobs,6))
+        if todo and usage.free < reserve+max(workers*MAX_PDF,requested*3):
+            failed.extend([[r["edition_id"],"Capacity reserve; deferred"] for r in todo])
+            todo=[]
+        start=time.monotonic();generated=[]
         with tempfile.TemporaryDirectory(prefix=".publish-",dir=pdf_dir) as stage_str:
             stage=pathlib.Path(stage_str)
-            with concurrent.futures.ProcessPoolExecutor(max_workers=max(1,min(args.jobs,6))) as pool:
-                fs={pool.submit(convert_text,root,r,stage):r for r in todo}
-                for future in concurrent.futures.as_completed(fs):
-                    rec=future.result();result[rec["edition_id"]]=rec
-                    print(f"{rec['edition_id']}: {rec['pages']} pages, {rec['bytes']} bytes, {rec['extraction_integrity']}",flush=True)
-            # Commit complete set after every derivative passes validation. 
-            for r in todo:
-                eid=r["edition_id"];os.chmod(stage/(eid+".pdf"),0o644);os.replace(stage/(eid+".pdf"),pdf_dir/(eid+".pdf"))
-            records=[result[r["edition_id"]] for r in rows]
-            if len(records)!=len(rows):raise RuntimeError("Incomplete result set")
+            with concurrent.futures.ProcessPoolExecutor(max_workers=workers,initializer=limit_worker_output) as pool:
+                pending={};queue=iter(todo)
+                def enqueue():
+                    try:r=next(queue)
+                    except StopIteration:return False
+                    if shutil.disk_usage(root).free < reserve+workers*MAX_PDF+2*r["bytes"]:
+                        failed.append([r["edition_id"],"Capacity reserve; deferred"])
+                        failed.extend([[x["edition_id"],"Capacity reserve; deferred"] for x in queue])
+                        return False
+                    pending[pool.submit(convert_text,root,r,stage)]=r
+                    return True
+                for _ in range(workers):
+                    if not enqueue():break
+                while pending:
+                    finished,_=concurrent.futures.wait(pending,return_when=concurrent.futures.FIRST_COMPLETED)
+                    for future in finished:
+                        eid=pending.pop(future)["edition_id"]
+                        try:
+                            rec=future.result();result[eid]=rec;generated.append(eid)
+                            print(f"{eid}: {rec['pages']} pages, {rec['bytes']} bytes, {rec['extraction_integrity']}",flush=True)
+                        except Exception as exc:
+                            failed.append([eid,str(exc)]);print(eid,"PDF CONVERSION FAILED",str(exc),flush=True)
+                    for _ in range(workers-len(pending)):
+                        if not enqueue():break
+            # Publish only derivatives that completed whole-text extraction
+            # verification. Existing valid derivative files remain untouched.
+            for eid in generated:
+                os.chmod(stage/(eid+".pdf"),0o644);os.replace(stage/(eid+".pdf"),pdf_dir/(eid+".pdf"))
+            records=[result[r["edition_id"]] for r in rows if r["edition_id"] in result]
+            if not records:raise RuntimeError("No verified PDF editions; prior manifest left untouched")
             atomic_json(pm,{"schema":1,"records":records})
-        print(json.dumps({"files":len(records),"generated":len(todo),"bytes":sum(r["bytes"] for r in records),"pages":sum(r["pages"] for r in records),"duration_seconds":round(time.monotonic()-start,2)}))
+        usage=shutil.disk_usage(root)
+        print(json.dumps({"files":len(records),"expected":len(rows),"generated":len(generated),"bytes":sum(r["bytes"] for r in records),"pages":sum(r["pages"] for r in records),"failures":failed,"disk_free_bytes":usage.free,"disk_total_bytes":usage.total,"reserved_free_bytes":reserve,"duration_seconds":round(time.monotonic()-start,2)}))
+
 if __name__=="__main__":main()

@@ -1,0 +1,35 @@
+{
+  "base": 2892,
+  "added": 350,
+  "sources": {
+    "Church Fathers": 29,
+    "Institute of Catholic Culture": 60,
+    "Vatican": 52,
+    "Tertullian Project": 35,
+    "Internet Archive": 174
+  },
+  "kind": {
+    "Topical reference": 29,
+    "Course": 8,
+    "Lecture / series": 52,
+    "Theological study": 32,
+    "Commission document": 20,
+    "Historical text": 35,
+    "Book": 174
+  },
+  "categories": {
+    "Fathers": 109,
+    "Doctors & theology": 175,
+    "Scripture": 26,
+    "Spirituality": 38,
+    "Councils": 2
+  },
+  "verification": {
+    "Live publisher index confirmed; destination not checked": 116,
+    "Publisher page title and URL confirmed in public search index; direct destination access not checked": 60,
+    "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked": 174
+  },
+  "duplicate_rejections": {
+    "duplicate": 807
+  }
+}

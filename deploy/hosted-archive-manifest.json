@@ -2209,6 +2209,3021 @@
         "Missionaries -- Northwest, Old Biography",
         "Bishops -- Northwest, Old Biography"
       ]
+    },
+    {
+      "edition_id": "ia-catechismsumma00peguuoft",
+      "catalogue_id": "ext-1b3e11330b9ad7c7",
+      "source_identifier": "catechismsumma00peguuoft",
+      "title": "Catechism of the Summa Theologica of Saint Thomas Aquinas",
+      "author": "Rev. Thomas Pègues, O.P.",
+      "publication_year": 1922,
+      "publication": "London : Benziger Brothers",
+      "volume": null,
+      "subjects": [
+        "Thomism",
+        "Aquinas",
+        "Catechism",
+        "Theology",
+        "Moral theology",
+        "Sacraments"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/catechismsumma00peguuoft",
+      "metadata_url": "https://archive.org/metadata/catechismsumma00peguuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1922, London : Benziger Brothers, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative catechismsumma00peguuoft_djvu.txt (627450 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Exact title, Rev. Thomas Pègues O.P., English adaptation by Ælred Whitacre O.P., Benziger Brothers New York/Cincinnati/Chicago 1922, 1922 nihil obstat and imprimatur.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/catechismsumma00peguuoft/catechismsumma00peguuoft_djvu.txt",
+      "source_file": {
+        "name": "catechismsumma00peguuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "627450",
+        "sha1": "a9800526542f1de04ddc9ba97aad61051169f906",
+        "md5": "a4ca56c451d15790aabad6940d908f6a",
+        "source": "derivative",
+        "original": "catechismsumma00peguuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "catechismsumma00peguuoft",
+        "title": "Catechism of the Summa theologica of Saint Thomas Aquinas : for the use of the faithful",
+        "creator": [
+          "Pègues, Thomas, 1866-1936",
+          "Whitacre, Ælred, 1882-"
+        ],
+        "date": "1922",
+        "publisher": "London : Benziger Brothers",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xvi, 314 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "348"
+      },
+      "source_bytes": 627450,
+      "source_sha1": "a9800526542f1de04ddc9ba97aad61051169f906",
+      "source_md5": "a4ca56c451d15790aabad6940d908f6a",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "catechismsumma00peguuoft.pdf",
+        "format": "Text PDF",
+        "size": "23083460",
+        "sha1": "4c5cfe911bf17dd4472dd01f06e2f340a653de40",
+        "md5": "2dabc44615373bd8b45426ec4b544801"
+      },
+      "verified_at": "2026-12-28T04:03:54Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Source extent xvi + 314 pp; 348 image scans. Entire canonical OCR includes concluding catechism questions on beatitude and final Epilogue Prayer to Our Lord Jesus Christ, Amen, followed by historical 1914 indulgence notice, Printed in England and library accession/title/date. Complete provider transfer; check current indulgence discipline separately.",
+      "file": "files/ia-catechismsumma00peguuoft.txt",
+      "bytes": 627450,
+      "sha256": "266126b284b994f51aa027048107dabe68b0eadf028eb880b9a5e0647310ecab",
+      "source_validation": {
+        "word_count": 97460,
+        "characters": 627028,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "Catechism of the Summa theologica of Saint Thomas Aquinas : for the use of the faithful",
+      "catalogue_author": "Pègues, Thomas, 1866-1936; Whitacre, Ælred, 1882-",
+      "translator_editor": "Ælred Whitacre, O.P., English adaptation and translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-1b3e11330b9ad7c7"
+      ],
+      "catalogue_subjects": [
+        "Thomas, Aquinas, Saint, 1225?-1274",
+        "Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-gloriesdivinegra00scheuoft",
+      "catalogue_id": "ext-0670c4e56aaca277",
+      "source_identifier": "gloriesdivinegra00scheuoft",
+      "title": "The Glories of Divine Grace",
+      "author": "Matthias Joseph Scheeben; based on Juan Eusebio Nieremberg, S.J.",
+      "publication_year": 1886,
+      "publication": "New York ; Cincinnti : Benziger Brothers ; London : R. Washbourne",
+      "volume": null,
+      "subjects": [
+        "Grace",
+        "Sanctification",
+        "Catholic theology",
+        "Spirituality"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/gloriesdivinegra00scheuoft",
+      "metadata_url": "https://archive.org/metadata/gloriesdivinegra00scheuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1886, New York ; Cincinnti : Benziger Brothers ; London : R. Washbourne, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative gloriesdivinegra00scheuoft_djvu.txt (1015006 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Actual institutional scan title leaf n6 and copyright leaf n7 viewed: The Glories of Divine Grace, Dr M. Jos. Scheeben, free rendering of P. Eusebius Nieremberg SJ, translated fourth revised German edition by Benedictine of St Meinrad Abbey, Benziger Brothers, 1886; copyright leaf explicitly Copyright 1886 by Benziger Brothers, 1885 episcopal approval.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/gloriesdivinegra00scheuoft/gloriesdivinegra00scheuoft_djvu.txt",
+      "source_file": {
+        "name": "gloriesdivinegra00scheuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1015006",
+        "sha1": "f94c1d861e0aab6c89166170aaa5dab298bcb132",
+        "md5": "1b608dc2f05af13053048d2da8e1d25a",
+        "source": "derivative",
+        "original": "gloriesdivinegra00scheuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "gloriesdivinegra00scheuoft",
+        "title": "The glories of divine grace : a free rendering of the original treatise of P. Eusebius Nieremberg, S. J",
+        "creator": [
+          "Scheeben, Matthias Joseph, 1835-1888",
+          "Nieremberg, Juan Eusebio, 1595-1658. Aprecio y estima de la divina gracia",
+          "Luebbermann, Boniface, father, 1852-1910"
+        ],
+        "date": "1886",
+        "publisher": "New York ; Cincinnti : Benziger Brothers ; London : R. Washbourne",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "452 p. ; 20 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "472"
+      },
+      "source_bytes": 1015006,
+      "source_sha1": "f94c1d861e0aab6c89166170aaa5dab298bcb132",
+      "source_md5": "1b608dc2f05af13053048d2da8e1d25a",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "gloriesdivinegra00scheuoft.pdf",
+        "format": "Text PDF",
+        "size": "30015589",
+        "sha1": "39f3ef5294d71efa57fac32ba4eabccf6cb1f3db",
+        "md5": "fbcf4f100e71415251bf5fa14149de68"
+      },
+      "verified_at": "2026-12-28T04:04:13Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 452 printed pp; 472 scan images. Complete canonical OCR through final concluding discussion near p450 and historic publisher ads and spine. Original scan title/copyright separately visually confirmed. No truncation indicator.",
+      "file": "files/ia-gloriesdivinegra00scheuoft.txt",
+      "bytes": 1015006,
+      "sha256": "4eb5d6b407e5db69ceb7f5ec4de114d8f7b93fd902b4870435ccfb751b9e9a01",
+      "source_validation": {
+        "word_count": 158835,
+        "characters": 1014844,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "The glories of divine grace : a free rendering of the original treatise of P. Eusebius Nieremberg, S. J",
+      "catalogue_author": "Scheeben, Matthias Joseph, 1835-1888; Nieremberg, Juan Eusebio, 1595-1658. Aprecio y estima de la divina gracia; Luebbermann, Boniface, father, 1852-1910",
+      "translator_editor": "Anonymous Benedictine monk, St Meinrad Abbey, Indiana (title page)",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-0670c4e56aaca277"
+      ],
+      "catalogue_subjects": [
+        "Grace (Theology)"
+      ]
+    },
+    {
+      "edition_id": "ia-literaryhistoryo01crut",
+      "catalogue_id": "ext-44b9f530677940dc",
+      "source_identifier": "literaryhistoryo01crut",
+      "title": "A Literary History of Early Christianity — Volume I",
+      "author": "Rev. Charles Thomas Cruttwell",
+      "publication_year": 1893,
+      "publication": "London : C. Griffin",
+      "volume": "1",
+      "subjects": [
+        "Patristics",
+        "Early Christian literature",
+        "Church history",
+        "Apologetics"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/literaryhistoryo01crut",
+      "metadata_url": "https://archive.org/metadata/literaryhistoryo01crut",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1893, London : C. Griffin, Princeton Theological Seminary Library, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative literaryhistoryo01crut_djvu.txt (816852 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: C.T. Cruttwell M.A., volume I of two, London Charles Griffin and Company, Limited, 1893; title-page and front dedication actual OCR.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/literaryhistoryo01crut/literaryhistoryo01crut_djvu.txt",
+      "source_file": {
+        "name": "literaryhistoryo01crut_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "816852",
+        "sha1": "2d675bacaa713876ef6b50505aa4573f778306a7",
+        "md5": "c836704df89539d83998784b52ff441f",
+        "source": "derivative",
+        "original": "literaryhistoryo01crut_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "literaryhistoryo01crut",
+        "title": "A literary history of early Christianity : including the fathers and the chief heretical writers of the ante-Nicene period. For the use of students and general readers",
+        "creator": "Cruttwell, Charles Thomas, 1847-1911",
+        "date": "1893",
+        "publisher": "London : C. Griffin",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Introduction.--Book I. The apostolic fathers.--Book II. The heretical sects.--Book III. The apologists (A.D. 130-250)--Book IV. The Alexandrian school of theology (A.D. 175-300)--Book V. Latin Christianity",
+        "volume": "1",
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "356"
+      },
+      "source_bytes": 816852,
+      "source_sha1": "2d675bacaa713876ef6b50505aa4573f778306a7",
+      "source_md5": "c836704df89539d83998784b52ff441f",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "literaryhistoryo01crut.pdf",
+        "format": "Text PDF",
+        "size": "23425374",
+        "sha1": "4a8f5d16f903495ff2f9e902dbbc4af83e43058f",
+        "md5": "9e5cc9c452ca822299b50abbdf769624"
+      },
+      "verified_at": "2026-12-28T04:04:20Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 356 scan images. Institutional multi-volume description broader than this volume; actual volume I closes with Theophilus of Antioch in Book III, the Apologists, complete ending paragraph and Princeton Theological Seminary barcode. Whole canonical provider OCR.",
+      "file": "files/ia-literaryhistoryo01crut.txt",
+      "bytes": 816852,
+      "sha256": "bd2f88f094f8b7a8b277ebad0560b5878a305db2d56afaed89e53c2674395390",
+      "source_validation": {
+        "word_count": 118604,
+        "characters": 815271,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "A literary history of early Christianity : including the fathers and the chief heretical writers of the ante-Nicene period. For the use of students and general readers",
+      "catalogue_author": "Cruttwell, Charles Thomas, 1847-1911",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-44b9f530677940dc"
+      ],
+      "catalogue_subjects": [
+        "Fathers of the church",
+        "Christian literature, Early -- History and criticism"
+      ]
+    },
+    {
+      "edition_id": "ia-jubileevolume18400unknuoft",
+      "catalogue_id": "ext-4cdff5339a57ecc8",
+      "source_identifier": "jubileevolume18400unknuoft",
+      "title": "Jubilee Volume, 1842–1892: The Archdiocese of Toronto and Archbishop Walsh",
+      "author": "Archdiocesan Jubilee Committee; edited and contributed by J. R. Teefy and others",
+      "publication_year": 1892,
+      "publication": "Toronto : G.T. Dixon",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "Catholic biography",
+        "Canada",
+        "Archdiocese of Toronto",
+        "Bishops"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/jubileevolume18400unknuoft",
+      "metadata_url": "https://archive.org/metadata/jubileevolume18400unknuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1892, Toronto : G.T. Dixon, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative jubileevolume18400unknuoft_djvu.txt (1087491 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Archdiocese of Toronto Jubilee Volume, Geo. T. Dixon publisher, Toronto 1892; memorial dedication to John Walsh and editor’s notice on silver episcopal jubilee.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/jubileevolume18400unknuoft/jubileevolume18400unknuoft_djvu.txt",
+      "source_file": {
+        "name": "jubileevolume18400unknuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1087491",
+        "sha1": "f4a581dafeb94184caa7299b662c4663a7ab2a96",
+        "md5": "5ee19b881a48ffabd0fbb01b3321c573",
+        "source": "derivative",
+        "original": "jubileevolume18400unknuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "jubileevolume18400unknuoft",
+        "title": "Jubilee volume, 1842-1892 : The Archdiocese of Toronto and Archbishop Walsh",
+        "creator": [
+          "Harris, William Richard, 1847-1923",
+          "Anglin, Timothy Warren, 1822-1896",
+          "McIntosh, H. F. (Hugh Fraser), 1862-1928",
+          "Teefy, John R. (John Read), 1848-1911",
+          "O'Sullivan, D. A. (Dennis Ambrose), 1848-1892",
+          "White, James F., 1858-"
+        ],
+        "date": "1892",
+        "publisher": "Toronto : G.T. Dixon",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xxx, 366 p. [17] leaves of plates : 29 cm",
+          "The life of the Most Rev. John Walsh / J.R. Teefy -- Indian missions in Western Canada / W.R. Harris -- Early history of the Church in Upper Canada / D.A. Sullivan -- Life and time of Bishop Macdonell / H.F. McIntosh -- Life and times of Bishop Power / H.F. McIntosh -- Life and time of Bishop de Charbonnel / J.R. Teefy -- Life and time of Archbishop John Joseph Lynch / T.W. Anglin -- The religious communities [and charitable organizations] / J.R. Teefy -- Separate school law and separate schools of the Archdiocese / J.F. White -- The Deanery of Toronto / J.R. Teefy, ed. -- The Deanery of St. Catharines / J.R. Teefy, ed. -- The Deanery of Barrie. In Memoriam / J.R. Teefy, ed"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "464"
+      },
+      "source_bytes": 1087491,
+      "source_sha1": "f4a581dafeb94184caa7299b662c4663a7ab2a96",
+      "source_md5": "5ee19b881a48ffabd0fbb01b3321c573",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "jubileevolume18400unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "34239062",
+        "sha1": "3b225df53ef1a76fc4293f5cbf8932f0c5ca2d0b",
+        "md5": "76ab6546fdd9d28754809e9c84d768e5"
+      },
+      "verified_at": "2026-12-28T04:04:34Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent xxx+366 pp, 17 leaves of plates, 464 images. Last In Memoriam chapter ends with memorial on D.A. O’Sullivan and matching 1892 accession label. Whole provider OCR; drawings/plates not reproduced in typeset edition; consult original image scan.",
+      "file": "files/ia-jubileevolume18400unknuoft.txt",
+      "bytes": 1087491,
+      "sha256": "298b4aa83d08b4e0202eb85d026ad415da8a1d6d17d3fede4c72af1038df65b6",
+      "source_validation": {
+        "word_count": 157411,
+        "characters": 1086487,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "Jubilee volume, 1842-1892 : The Archdiocese of Toronto and Archbishop Walsh",
+      "catalogue_author": "Harris, William Richard, 1847-1923; Anglin, Timothy Warren, 1822-1896; McIntosh, H. F. (Hugh Fraser), 1862-1928; Teefy, John R. (John Read), 1848-1911; O'Sullivan, D. A. (Dennis Ambrose), 1848-1892; White, James F., 1858-",
+      "translator_editor": "Illustrated 1892 commemorative edition",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-4cdff5339a57ecc8"
+      ],
+      "catalogue_subjects": [
+        "Walsh, John, 1830-1898",
+        "Catholic Church",
+        "Catholic Church. Archdiocese of Toronto",
+        "Ontario -- Ecclesiastical history",
+        "Toronto (Ont.) -- Ecclesiastical history"
+      ]
+    },
+    {
+      "edition_id": "ia-liturgicalprayer00cabruoft",
+      "catalogue_id": "ext-ae4b09b7add730a2",
+      "source_identifier": "liturgicalprayer00cabruoft",
+      "title": "Liturgical Prayer: Its History and Spirit",
+      "author": "Dom Fernand Cabrol, O.S.B.",
+      "publication_year": 1922,
+      "publication": "New York : P. J. Kenedy",
+      "volume": null,
+      "subjects": [
+        "Liturgy",
+        "Mass",
+        "Prayer",
+        "Eucharist",
+        "Divine Office",
+        "Liturgical history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/liturgicalprayer00cabruoft",
+      "metadata_url": "https://archive.org/metadata/liturgicalprayer00cabruoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1922, New York : P. J. Kenedy, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative liturgicalprayer00cabruoft_djvu.txt (1133130 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Abbot Fernand Cabrol O.S.B., Liturgical Prayer Its History & Spirit, translated by Benedictine of Stanbrook, P.J. Kenedy & Sons, New York, MCMXXII (1922), 1921 imprimatur.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/liturgicalprayer00cabruoft/liturgicalprayer00cabruoft_djvu.txt",
+      "source_file": {
+        "name": "liturgicalprayer00cabruoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1133130",
+        "sha1": "9e44a36ad2e818887dc69e04d3d177e6375b9162",
+        "md5": "ba2bb36937d0049277471ae118294dc4",
+        "source": "derivative",
+        "original": "liturgicalprayer00cabruoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "liturgicalprayer00cabruoft",
+        "title": "Liturgical prayer : its history & spirit",
+        "creator": "Cabrol, Fernand, 1855-1937",
+        "date": "1922",
+        "publisher": "New York : P. J. Kenedy",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xiv, 382 p. 22 cm",
+          "Translation of: le livre de la priere antique",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "412"
+      },
+      "source_bytes": 1133130,
+      "source_sha1": "9e44a36ad2e818887dc69e04d3d177e6375b9162",
+      "source_md5": "ba2bb36937d0049277471ae118294dc4",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "liturgicalprayer00cabruoft.pdf",
+        "format": "Text PDF",
+        "size": "32984815",
+        "sha1": "b975004e3bf5954ead37fd112688ce854590c036",
+        "md5": "670ff2c06d334e5b928fc4eaa6100ae0"
+      },
+      "verified_at": "2026-12-28T04:04:43Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Extent xiv+382 pp, 412 scan images. Source contains contents and terminal alphabetical index through W subjects and Printed in England plus matching library title. Whole provider OCR checksum confirmed.",
+      "file": "files/ia-liturgicalprayer00cabruoft.txt",
+      "bytes": 1133130,
+      "sha256": "6a13e530df67e7b94f411dc77eb4ffbbd41126dc8eae547ad0b078ac2c0d8b99",
+      "source_validation": {
+        "word_count": 170363,
+        "characters": 1132204,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "Liturgical prayer : its history & spirit",
+      "catalogue_author": "Cabrol, Fernand, 1855-1937",
+      "translator_editor": "Benedictine of Stanbrook, English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-adb45e2ad2e74aa1"
+      ],
+      "catalogue_subjects": [
+        "Prayer",
+        "Catholic Church",
+        "Catholic Church -- Liturgy"
+      ]
+    },
+    {
+      "edition_id": "ia-anintroductionto00bethuoft",
+      "catalogue_id": "ext-b11cc6e648b4c5b4",
+      "source_identifier": "anintroductionto00bethuoft",
+      "title": "An Introduction to the Early History of Christian Doctrine to the Time of the Council of Chalcedon",
+      "author": "J. F. Bethune-Baker",
+      "publication_year": 1903,
+      "publication": "London : Methuen",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Councils",
+        "Chalcedon",
+        "Christology",
+        "Trinity",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/anintroductionto00bethuoft",
+      "metadata_url": "https://archive.org/metadata/anintroductionto00bethuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1903, London : Methuen, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative anintroductionto00bethuoft_djvu.txt (1422816 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Title and J.F. Bethune-Baker BD, Pembroke College Cambridge, Methuen & Co., London, 1903, as in earlier bounded title review.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/anintroductionto00bethuoft/anintroductionto00bethuoft_djvu.txt",
+      "source_file": {
+        "name": "anintroductionto00bethuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1422816",
+        "sha1": "0effa5465829c974b4da5ee2591e8cc57ceb6202",
+        "md5": "eeaae5e5105d0c41f06a8513773fc81e",
+        "source": "derivative",
+        "original": "anintroductionto00bethuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "anintroductionto00bethuoft",
+        "title": "An introduction to the early history of Christian doctrine to the time of the Council of Chalcedon",
+        "creator": "Bethune-Baker, J. F. (James Franklin), b. 1861",
+        "date": "1903",
+        "publisher": "London : Methuen",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xxii, 436 p. ; 23 cm",
+          "Includes bibliographical references and index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "476"
+      },
+      "source_bytes": 1422816,
+      "source_sha1": "0effa5465829c974b4da5ee2591e8cc57ceb6202",
+      "source_md5": "eeaae5e5105d0c41f06a8513773fc81e",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "anintroductionto00bethuoft.pdf",
+        "format": "Text PDF",
+        "size": "40103470",
+        "sha1": "e9a1efdf8a298a965424ec9578c24f5ba31b96c6",
+        "md5": "63aeb53cb45a6c6106f08e0ff8730b57"
+      },
+      "verified_at": "2026-12-28T04:04:54Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent xxii+436 pp, 476 scans; full text contains end alphabetic V/W entries and terminal index, no truncation evident in verified whole provider OCR.",
+      "file": "files/ia-anintroductionto00bethuoft.txt",
+      "bytes": 1422816,
+      "sha256": "97d3b285920627aca8e19c8adde69353b8f3b36e8fab31a73cabdd67aea5c085",
+      "source_validation": {
+        "word_count": 215704,
+        "characters": 1419661,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "An introduction to the early history of Christian doctrine to the time of the Council of Chalcedon",
+      "catalogue_author": "Bethune-Baker, J. F. (James Franklin), b. 1861",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-07184d9ebc9066cc"
+      ],
+      "catalogue_subjects": [
+        "Theology, Doctrinal -- History Early church, ca. 30-600",
+        "Fathers of the church -- History and criticism"
+      ]
+    },
+    {
+      "edition_id": "ia-defensiofidei01bulluoft",
+      "catalogue_id": "ext-69f9ccbc552cb909",
+      "source_identifier": "defensiofidei01bulluoft",
+      "title": "A Defence of the Nicene Creed — Volume I",
+      "author": "George Bull, Bishop of St David’s",
+      "publication_year": 1851,
+      "publication": "Oxford : J.H. Parker",
+      "volume": "1",
+      "subjects": [
+        "Nicene Creed",
+        "Trinity",
+        "Patristics",
+        "Christology",
+        "Apologetics"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/defensiofidei01bulluoft",
+      "metadata_url": "https://archive.org/metadata/defensiofidei01bulluoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1851-1852, Oxford : J.H. Parker, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative defensiofidei01bulluoft_djvu.txt (1140193 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Defensio Fidei Nicænae, George Bull DD of English Church, New Translation, John Henry Parker Oxford, MDCCC LI (1851).  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/defensiofidei01bulluoft/defensiofidei01bulluoft_djvu.txt",
+      "source_file": {
+        "name": "defensiofidei01bulluoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1140193",
+        "sha1": "3b1e7b2c8d66dfe2199adc029e970375c4f12929",
+        "md5": "c96c83bb97f2e04c00d699d8db98a7ba",
+        "source": "derivative",
+        "original": "defensiofidei01bulluoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "defensiofidei01bulluoft",
+        "title": "Defensio fidei Nicaenae = a defence of the Nicene Creed : out of the extant writings of the Catholick doctors, who flourishsed during the three first centuries of the Christian Church",
+        "creator": [
+          "Bull, George, 1634-1710",
+          "Burton, Edward, 1794-1836",
+          "Grabe, Joannes Ernestus, 1666-1711"
+        ],
+        "date": "1851-1852",
+        "publisher": "Oxford : J.H. Parker",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Vol. 1",
+        "volume": "1",
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "500",
+        "imagecount": "400"
+      },
+      "source_bytes": 1140193,
+      "source_sha1": "3b1e7b2c8d66dfe2199adc029e970375c4f12929",
+      "source_md5": "c96c83bb97f2e04c00d699d8db98a7ba",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "defensiofidei01bulluoft.pdf",
+        "format": "Text PDF",
+        "size": "36075442",
+        "sha1": "2a27a8df109c1ebc90795fdfef0fcf6a2b55d17c",
+        "md5": "4892788a44b311a3ce65933b719d4896"
+      },
+      "verified_at": "2026-12-28T04:04:57Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Volume I ends Book II on printed p470 with continuation explicitly directed to following books; Oxford printer colophon and library label 1851 vol I follow. Whole canonical OCR complete for actual vol I, not entire multi-volume work.",
+      "file": "files/ia-defensiofidei01bulluoft.txt",
+      "bytes": 1140193,
+      "sha256": "337b5813f58e3fdaf3785e4dc0712304ee72b9ab688358f09d8b714b765456e3",
+      "source_validation": {
+        "word_count": 181577,
+        "characters": 1046714,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Entire unmodified institutional whole-book OCR source; searchable typeset text edition, not facsimile. OCR errors retained; consult original scan for images, printed pagination and tables.",
+      "catalogue_title": "Defensio fidei Nicaenae = a defence of the Nicene Creed : out of the extant writings of the Catholick doctors, who flourishsed during the three first centuries of the Christian Church",
+      "catalogue_author": "Bull, George, 1634-1710; Burton, Edward, 1794-1836; Grabe, Joannes Ernestus, 1666-1711",
+      "translator_editor": "New English translation, with Edward Burton and J.E. Grabe annotations",
+      "catalogue_language": [
+        "eng",
+        "grc"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-69f9ccbc552cb909"
+      ],
+      "catalogue_subjects": [
+        "Jesus Christ",
+        "Nicene Creed",
+        "Fathers of the church -- History and criticism",
+        "Christian literature, Early -- History and criticism"
+      ]
+    },
+    {
+      "edition_id": "ia-homilystgregory00greguoft",
+      "catalogue_id": "ext-ec7b06ffa02a9760",
+      "source_identifier": "homilystgregory00greguoft",
+      "title": "A Homily of Saint Gregory the Great on the Pastoral Office",
+      "author": "Pope St Gregory the Great",
+      "publication_year": 1908,
+      "publication": "Dublin : M.H. Gill ; New York : Benziger",
+      "volume": null,
+      "subjects": [
+        "Pastoral theology",
+        "Priesthood",
+        "Patristics",
+        "Gregory the Great",
+        "Homilies"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/homilystgregory00greguoft",
+      "metadata_url": "https://archive.org/metadata/homilystgregory00greguoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1908, Dublin : M.H. Gill ; New York : Benziger, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative homilystgregory00greguoft.pdf (2639270 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original PDF physical p5: St Gregory, Pastoral Office, translated Patrick Boyle C.M., Second Thousand, M.H. Gill & Son Dublin and Benziger Brothers New York, 1908; 1907 approval p6.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/homilystgregory00greguoft/homilystgregory00greguoft.pdf",
+      "source_file": {
+        "name": "homilystgregory00greguoft.pdf",
+        "format": "Text PDF",
+        "size": "2639270",
+        "sha1": "d847800d0ce6389af0e0f2283ae7768c0753607f",
+        "md5": "79b44b779957e9489b1fdee2d86f0dac",
+        "source": "derivative",
+        "original": "homilystgregory00greguoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "homilystgregory00greguoft",
+        "title": "A homily of Saint Gregory the Great on the pastoral office",
+        "creator": [
+          "Gregory I, Pope, ca. 540-604",
+          "Boyle, Patrick"
+        ],
+        "date": "1908",
+        "publisher": "Dublin : M.H. Gill ; New York : Benziger",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "viii, 24 p. ; 19 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "44"
+      },
+      "source_bytes": 2639270,
+      "source_sha1": "d847800d0ce6389af0e0f2283ae7768c0753607f",
+      "source_md5": "79b44b779957e9489b1fdee2d86f0dac",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "homilystgregory00greguoft.pdf",
+        "format": "Text PDF",
+        "size": "2639270",
+        "sha1": "d847800d0ce6389af0e0f2283ae7768c0753607f",
+        "md5": "79b44b779957e9489b1fdee2d86f0dac"
+      },
+      "verified_at": "2026-12-28T04:04:58Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 40 actual PDF pages vs 44 source scan images (excluded blank physical scan leaves); institutional extent viii+24 printed pages, PDF physical p35 printed p23 and p36 printed p24 close with final pastoral prayer. Last physical title/spine and advertisements match. Exact original scan retained.",
+      "file": "files/ia-homilystgregory00greguoft.pdf",
+      "bytes": 2639270,
+      "sha256": "6ee345954c8083688185904dc3d3d6d75f13980e9d0d75b5164b7a1cba8b9097",
+      "source_validation": {
+        "pages": 40,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 40,
+      "catalogue_title": "A homily of Saint Gregory the Great on the pastoral office",
+      "catalogue_author": "Gregory I, Pope, ca. 540-604; Boyle, Patrick",
+      "translator_editor": "Rev. Patrick Boyle, C.M., English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-6bb9e4859d5fac9c"
+      ],
+      "catalogue_subjects": [
+        "Pastoral theology -- Catholic Church Early works to 1900"
+      ]
+    },
+    {
+      "edition_id": "ia-influenceofplato00sheauoft",
+      "catalogue_id": "ext-c8053dc55b5633e8",
+      "source_identifier": "influenceofplato00sheauoft",
+      "title": "The Influence of Plato on Saint Basil",
+      "author": "Theodore Leslie Shear",
+      "publication_year": 1906,
+      "publication": "Baltimore : Furst",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Basil the Great",
+        "Platonism",
+        "Philosophy",
+        "Theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/influenceofplato00sheauoft",
+      "metadata_url": "https://archive.org/metadata/influenceofplato00sheauoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1906, Baltimore : Furst, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative influenceofplato00sheauoft.pdf (4459394 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original PDF physical p5 title page Theodore Leslie Shear, Johns Hopkins dissertation, J.H. Furst Company Baltimore 1906.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/influenceofplato00sheauoft/influenceofplato00sheauoft.pdf",
+      "source_file": {
+        "name": "influenceofplato00sheauoft.pdf",
+        "format": "Text PDF",
+        "size": "4459394",
+        "sha1": "3c87fc3343eda58f3fc7338fe03b97cb51ff32dc",
+        "md5": "d9c57e8fa7fee3eae1c6c1702935e772",
+        "source": "derivative",
+        "original": "influenceofplato00sheauoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "influenceofplato00sheauoft",
+        "title": "The influence of Plato on Saint Basil",
+        "creator": "Shear, Theodore Leslie, 1880-1945",
+        "date": "1906",
+        "publisher": "Baltimore : Furst",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "27 31",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "80"
+      },
+      "source_bytes": 4459394,
+      "source_sha1": "3c87fc3343eda58f3fc7338fe03b97cb51ff32dc",
+      "source_md5": "d9c57e8fa7fee3eae1c6c1702935e772",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "influenceofplato00sheauoft.pdf",
+        "format": "Text PDF",
+        "size": "4459394",
+        "sha1": "3c87fc3343eda58f3fc7338fe03b97cb51ff32dc",
+        "md5": "d9c57e8fa7fee3eae1c6c1702935e772"
+      },
+      "verified_at": "2026-12-28T04:05:21Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 76 PDF physical pages vs 80 scan images (blank scan wrappers omitted); late physical p71 ends author vita and acknowledgments dated May 1904; final wrapping/library pages. Scholarly original scan intact, not doctrinal statement.",
+      "file": "files/ia-influenceofplato00sheauoft.pdf",
+      "bytes": 4459394,
+      "sha256": "ae29892c686b2aea5104a6927332a0c198071741eb2f459439b119af9b0651ca",
+      "source_validation": {
+        "pages": 76,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 76,
+      "catalogue_title": "The influence of Plato on Saint Basil",
+      "catalogue_author": "Shear, Theodore Leslie, 1880-1945",
+      "translator_editor": "Johns Hopkins University dissertation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-ee9bacb115e8df5a"
+      ],
+      "catalogue_subjects": [
+        "Plato",
+        "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+        "Christian literature, Early -- Greek authors History and criticism",
+        "Fathers of the church, Greek"
+      ]
+    },
+    {
+      "edition_id": "ia-essaysonchurchin00osuluoft",
+      "catalogue_id": "ext-c96610f86b408e42",
+      "source_identifier": "essaysonchurchin00osuluoft",
+      "title": "Essays on the Church in Canada",
+      "author": "Dennis Ambrose O’Sullivan, Q.C., LL.D.",
+      "publication_year": 1890,
+      "publication": "Toronto : Catholic Truth Society",
+      "volume": null,
+      "subjects": [
+        "Catholic history",
+        "Canada",
+        "Church and state",
+        "Canon law",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/essaysonchurchin00osuluoft",
+      "metadata_url": "https://archive.org/metadata/essaysonchurchin00osuluoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1890, Toronto : Catholic Truth Society, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative essaysonchurchin00osuluoft.pdf (5895936 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Actual original PDF physical p7: Essays on the Church in Canada, D.A. O’Sullivan, Catholic Truth Society, Toronto 1890; introduction Archbishop of Toronto.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/essaysonchurchin00osuluoft/essaysonchurchin00osuluoft.pdf",
+      "source_file": {
+        "name": "essaysonchurchin00osuluoft.pdf",
+        "format": "Text PDF",
+        "size": "5895936",
+        "sha1": "8548c5d255700bda98bbc20561da400efb6df62d",
+        "md5": "d8130233819cda26fb805009a6c0a646",
+        "source": "derivative",
+        "original": "essaysonchurchin00osuluoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "essaysonchurchin00osuluoft",
+        "title": "Essays on the church in Canada ...",
+        "creator": "O'Sullivan, D. A. (Dennis Ambrose), 1848-1892",
+        "date": "1890",
+        "publisher": "Toronto : Catholic Truth Society",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Reprinted from: the American Catholic Quarterly Review",
+          "Includes bibliographical references",
+          "26 28 30 31"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "154"
+      },
+      "source_bytes": 5895936,
+      "source_sha1": "8548c5d255700bda98bbc20561da400efb6df62d",
+      "source_md5": "d8130233819cda26fb805009a6c0a646",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "essaysonchurchin00osuluoft.pdf",
+        "format": "Text PDF",
+        "size": "5895936",
+        "sha1": "8548c5d255700bda98bbc20561da400efb6df62d",
+        "md5": "d8130233819cda26fb805009a6c0a646"
+      },
+      "verified_at": "2026-12-28T04:05:42Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 150 PDF pages vs 154 source images. Final body discusses bishops and Ontario ecclesiastical history (p145–146), historical Leo XIII approbation and Catholic Truth Society information, library pocket final. Original scan intact.",
+      "file": "files/ia-essaysonchurchin00osuluoft.pdf",
+      "bytes": 5895936,
+      "sha256": "171477af4eec3b13048cd1b156b4add15320e8d753124f6cc49f5b9d419d1ba5",
+      "source_validation": {
+        "pages": 150,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 150,
+      "catalogue_title": "Essays on the church in Canada ...",
+      "catalogue_author": "O'Sullivan, D. A. (Dennis Ambrose), 1848-1892",
+      "translator_editor": "Introduction by the Archbishop of Toronto",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-c96610f86b408e42"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Canada -- Church history"
+      ]
+    },
+    {
+      "edition_id": "ia-natalesanctigreg00aelfuoft",
+      "catalogue_id": "ext-32c4b67885b6e25f",
+      "source_identifier": "natalesanctigreg00aelfuoft",
+      "title": "Natale Sancti Gregorii Papae — Ælfric’s Anglo-Saxon Homily on the Birthday of St. Gregory",
+      "author": "Ælfric of Eynsham",
+      "publication_year": 1849,
+      "publication": "New York : Putnam",
+      "volume": null,
+      "subjects": [
+        "Gregory the Great",
+        "Anglo-Saxon Christianity",
+        "Bede",
+        "Church history",
+        "Homilies"
+      ],
+      "language": "en-ang",
+      "source_item": "https://archive.org/details/natalesanctigreg00aelfuoft",
+      "metadata_url": "https://archive.org/metadata/natalesanctigreg00aelfuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1849, New York : Putnam, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative natalesanctigreg00aelfuoft.pdf (5015204 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original PDF physical p3 title, Louis F. Klipstein, New York George P. Putnam, London American Agency, Roman 1849; p4 US copyright registration explicitly 1849.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/natalesanctigreg00aelfuoft/natalesanctigreg00aelfuoft.pdf",
+      "source_file": {
+        "name": "natalesanctigreg00aelfuoft.pdf",
+        "format": "Text PDF",
+        "size": "5015204",
+        "sha1": "d8b1fe764476fc3b540c8853d78834dc4e1a9e7b",
+        "md5": "40068f93367bee56c40706a70b2db61d",
+        "source": "derivative",
+        "original": "natalesanctigreg00aelfuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "natalesanctigreg00aelfuoft",
+        "title": "Natale Sancti Gregorii papae = Aelfric's Anglo-Saxon homily on the birthday of St. Gregory and collateral extracts from King Alfred's version of Bede's ecclesiastical history and from the Saxon chronicle, with a full rendering into English, notes critical and explanatory and an index of stems and forms",
+        "creator": [
+          "Aelfric, Abbot of Eynsham",
+          "Klipstein, Louis F",
+          "Bede, the Venerable, Saint, 673-735"
+        ],
+        "date": "1849",
+        "publisher": "New York : Putnam",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "106"
+      },
+      "source_bytes": 5015204,
+      "source_sha1": "d8b1fe764476fc3b540c8853d78834dc4e1a9e7b",
+      "source_md5": "40068f93367bee56c40706a70b2db61d",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "natalesanctigreg00aelfuoft.pdf",
+        "format": "Text PDF",
+        "size": "5015204",
+        "sha1": "d8b1fe764476fc3b540c8853d78834dc4e1a9e7b",
+        "md5": "40068f93367bee56c40706a70b2db61d"
+      },
+      "verified_at": "2026-12-28T04:05:48Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 102 physical pages vs 106 source images. Contains homily, Alfred/Bede and Saxon Chronicle extracts, English rendering, index and final appendix; p96 concludes THE END, p101 library pocket. Exact original facsimile.",
+      "file": "files/ia-natalesanctigreg00aelfuoft.pdf",
+      "bytes": 5015204,
+      "sha256": "6ded2a2cae67e3cf1d107e42f0dfacbd2f17d1f7eead06adc40110d414367b0a",
+      "source_validation": {
+        "pages": 102,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 102,
+      "catalogue_title": "Natale Sancti Gregorii papae = Aelfric's Anglo-Saxon homily on the birthday of St. Gregory and collateral extracts from King Alfred's version of Bede's ecclesiastical history and from the Saxon chronicle, with a full rendering into English, notes critical and explanatory and an index of stems and forms",
+      "catalogue_author": "Aelfric, Abbot of Eynsham; Klipstein, Louis F; Bede, the Venerable, Saint, 673-735",
+      "translator_editor": "Louis F. Klipstein, English translation, notes and additional historical extracts",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-32c4b67885b6e25f"
+      ],
+      "catalogue_subjects": [
+        "Gregory I, Pope, ca. 540-604",
+        "Great Britain -- Church history 449-1066"
+      ]
+    },
+    {
+      "edition_id": "ia-saintthomasaquin00conwuoft",
+      "catalogue_id": "ext-3ea5321a8ab239bb",
+      "source_identifier": "saintthomasaquin00conwuoft",
+      "title": "Saint Thomas Aquinas of the Order of Preachers: A Biographical Study of the Angelic Doctor",
+      "author": "Fr. Placid Conway, O.P.",
+      "publication_year": 1911,
+      "publication": "London : Longmans, Green",
+      "volume": null,
+      "subjects": [
+        "Thomas Aquinas",
+        "Dominicans",
+        "Saints",
+        "Biography",
+        "Thomism"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/saintthomasaquin00conwuoft",
+      "metadata_url": "https://archive.org/metadata/saintthomasaquin00conwuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-spirituality",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1911, London : Longmans, Green, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative saintthomasaquin00conwuoft.pdf (6614780 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original physical p9 title page Fr. Placid Conway, O.P., Longmans Green & Co., London/New York/Bombay/Calcutta 1911; illustrations.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/saintthomasaquin00conwuoft/saintthomasaquin00conwuoft.pdf",
+      "source_file": {
+        "name": "saintthomasaquin00conwuoft.pdf",
+        "format": "Text PDF",
+        "size": "6614780",
+        "sha1": "b3765faa0be6f728998003514e660cd698a3af69",
+        "md5": "822140cc3d8eebccc2175a97ffb26858",
+        "source": "derivative",
+        "original": "saintthomasaquin00conwuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "saintthomasaquin00conwuoft",
+        "title": "Saint Thomas Aquinas :",
+        "creator": "Conway, John Placid, 1855-1913",
+        "date": "1911",
+        "publisher": "London : Longmans, Green",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references (p. 118-119)",
+          "31"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "152"
+      },
+      "source_bytes": 6614780,
+      "source_sha1": "b3765faa0be6f728998003514e660cd698a3af69",
+      "source_md5": "822140cc3d8eebccc2175a97ffb26858",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "saintthomasaquin00conwuoft.pdf",
+        "format": "Text PDF",
+        "size": "6614780",
+        "sha1": "b3765faa0be6f728998003514e660cd698a3af69",
+        "md5": "822140cc3d8eebccc2175a97ffb26858"
+      },
+      "verified_at": "2026-12-28T04:06:05Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 148 physical pages vs 152 source scan images; epilogue ends printed p117, bibliography physical pp142–143 (printed 118–119), and final Catholic approvals p144. Complete original scan.",
+      "file": "files/ia-saintthomasaquin00conwuoft.pdf",
+      "bytes": 6614780,
+      "sha256": "1dadd0fae01475b808461b6a801310f007d7dd4417d12ece70b7b96c058b1da7",
+      "source_validation": {
+        "pages": 148,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 148,
+      "catalogue_title": "Saint Thomas Aquinas :",
+      "catalogue_author": "Conway, John Placid, 1855-1913",
+      "translator_editor": "Illustrated Friar Saints series",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-3ea5321a8ab239bb"
+      ],
+      "catalogue_subjects": [
+        "Thomas, Aquinas, Saint, 1225?-1274",
+        "Christian saints",
+        "Philosophers, Medieval"
+      ]
+    },
+    {
+      "edition_id": "ia-sayingsascribedt00dodd",
+      "catalogue_id": "ext-23c7fdf0a70bb67c",
+      "source_identifier": "sayingsascribedt00dodd",
+      "title": "Sayings Ascribed to Our Lord by the Fathers and Other Primitive Writers",
+      "author": "John Theodore Dodd",
+      "publication_year": 1874,
+      "publication": "Oxford : J. Parker",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Scripture",
+        "Extra-canonical traditions",
+        "Early Christian literature",
+        "Liturgical history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/sayingsascribedt00dodd",
+      "metadata_url": "https://archive.org/metadata/sayingsascribedt00dodd",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1874, Oxford : J. Parker, Princeton Theological Seminary Library, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative sayingsascribedt00dodd.pdf (6887153 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original physical p7 John Theodore Dodd BA, Oxford & London James Parker and Co., 1874.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/sayingsascribedt00dodd/sayingsascribedt00dodd.pdf",
+      "source_file": {
+        "name": "sayingsascribedt00dodd.pdf",
+        "format": "Text PDF",
+        "size": "6887153",
+        "sha1": "0e66f7c2108550d4168288c932b9531a3bae08d3",
+        "md5": "af62c9ffabaa18ec9674e150a37525e0",
+        "source": "derivative",
+        "original": "sayingsascribedt00dodd_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "sayingsascribedt00dodd",
+        "title": "Sayings ascribed to our Lord by the Fathers and other primitive writers, and incidents in His life narrated by them, otherwise than found in Scripture",
+        "creator": "Dodd, J. Theodore (John Theodore), 1848-1934",
+        "date": "1874",
+        "publisher": "Oxford : J. Parker",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "Internet Archive",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Bibliography: p. [v]-vii",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "156"
+      },
+      "source_bytes": 6887153,
+      "source_sha1": "0e66f7c2108550d4168288c932b9531a3bae08d3",
+      "source_md5": "af62c9ffabaa18ec9674e150a37525e0",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "sayingsascribedt00dodd.pdf",
+        "format": "Text PDF",
+        "size": "6887153",
+        "sha1": "0e66f7c2108550d4168288c932b9531a3bae08d3",
+        "md5": "af62c9ffabaa18ec9674e150a37525e0"
+      },
+      "verified_at": "2026-12-28T04:06:28Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 152 PDF pages vs 156 source images; body p107 ends additions made by liturgies, appendix pp108–109, chronological table pp110–111, followed by 1874 publisher catalogue. Original scan retained. Historical attributed sayings/noncanonical documents, not Sacred Scripture.",
+      "file": "files/ia-sayingsascribedt00dodd.pdf",
+      "bytes": 6887153,
+      "sha256": "695289c4a1a934b1fe63547381a5098c140956c761a6339ad9b44ccaed7048ff",
+      "source_validation": {
+        "pages": 152,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 152,
+      "catalogue_title": "Sayings ascribed to our Lord by the Fathers and other primitive writers, and incidents in His life narrated by them, otherwise than found in Scripture",
+      "catalogue_author": "Dodd, J. Theodore (John Theodore), 1848-1934",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-3b8c0da526aa383f"
+      ],
+      "catalogue_subjects": [
+        "Jesus Christ",
+        "Fathers of the church"
+      ]
+    },
+    {
+      "edition_id": "ia-catechismonmoder00lemiuoft",
+      "catalogue_id": "ext-6532189f582c1782",
+      "source_identifier": "catechismonmoder00lemiuoft",
+      "title": "Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis of Pius X",
+      "author": "Fr. Jean-Baptiste Lemius, O.M.I.",
+      "publication_year": 1908,
+      "publication": "London : R. & T. Washbourne",
+      "volume": null,
+      "subjects": [
+        "Modernism",
+        "Pius X",
+        "Apologetics",
+        "Magisterium",
+        "Catholic theology",
+        "Encyclicals"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/catechismonmoder00lemiuoft",
+      "metadata_url": "https://archive.org/metadata/catechismonmoder00lemiuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1908, London : R. & T. Washbourne, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative catechismonmoder00lemiuoft.pdf (7862178 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p7 Catechism on Modernism, French Fr J.B. Lemius, English Fr John Fitzpatrick, authorized translation, R&T Washbourne London/Glasgow & Benziger Bros USA, 1908; 1908 imprimatur p6.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/catechismonmoder00lemiuoft/catechismonmoder00lemiuoft.pdf",
+      "source_file": {
+        "name": "catechismonmoder00lemiuoft.pdf",
+        "format": "Text PDF",
+        "size": "7862178",
+        "sha1": "1d0c90723abaa5d48a4f8cff99908831a6fcc2e0",
+        "md5": "85e9f760fe906efb9738be2f615349f6",
+        "source": "derivative",
+        "original": "catechismonmoder00lemiuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "catechismonmoder00lemiuoft",
+        "title": "Catechism on Modernism according to the encyclical 'Pascendi dominici gregis' of his Holiness Pius X",
+        "creator": [
+          "Lemius, Jean Baptiste, 1851-1938",
+          "Fitzpatrick, John, 1859-1929"
+        ],
+        "date": "1908",
+        "publisher": "London : R. & T. Washbourne",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xii, 135 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "162"
+      },
+      "source_bytes": 7862178,
+      "source_sha1": "1d0c90723abaa5d48a4f8cff99908831a6fcc2e0",
+      "source_md5": "85e9f760fe906efb9738be2f615349f6",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "catechismonmoder00lemiuoft.pdf",
+        "format": "Text PDF",
+        "size": "7862178",
+        "sha1": "1d0c90723abaa5d48a4f8cff99908831a6fcc2e0",
+        "md5": "85e9f760fe906efb9738be2f615349f6"
+      },
+      "verified_at": "2026-12-28T04:06:51Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 158 PDF pages vs 162 scan images. Institutional extent xii+135 pp; physical p152–153 printed 134–135 concludes Church and Scientific Progress and signature Pius X, then publisher ads and library label. Complete original scan.",
+      "file": "files/ia-catechismonmoder00lemiuoft.pdf",
+      "bytes": 7862178,
+      "sha256": "c1558412330c71b584b6001ea864d038decd0060b542aee9f0297b620c4e4764",
+      "source_validation": {
+        "pages": 158,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 158,
+      "catalogue_title": "Catechism on Modernism according to the encyclical 'Pascendi dominici gregis' of his Holiness Pius X",
+      "catalogue_author": "Lemius, Jean Baptiste, 1851-1938; Fitzpatrick, John, 1859-1929",
+      "translator_editor": "Fr. John Fitzpatrick, O.M.I., authorized English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-6532189f582c1782"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church. Pope (1903-1914 : Pius X)",
+        "Modernism -- Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-origensdochristi00ferruoft",
+      "catalogue_id": "ext-345993cc1d7d9bab",
+      "source_identifier": "origensdochristi00ferruoft",
+      "title": "Origens do Christianismo na Península Hispânica: A Villa de Rates, sua Igreja e seu Mosteiro",
+      "author": "Mons. José Augusto Ferreira",
+      "publication_year": 1912,
+      "publication": "Póvoa de Varzim : Livraria Povoense de José Pereira de Castro",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "Portugal",
+        "Iberian Christianity",
+        "Monasticism",
+        "Diocese of Braga"
+      ],
+      "language": "pt",
+      "source_item": "https://archive.org/details/origensdochristi00ferruoft",
+      "metadata_url": "https://archive.org/metadata/origensdochristi00ferruoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1912, Póvoa de Varzim : Livraria Povoense de José Pereira de Castro, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative origensdochristi00ferruoft.pdf (6826017 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical pp5,7,9 title Monsenhor Ferreira, prior de Villa do Conde, Origens… Póvoa de Varzim Livraria Povoense, printer Porto 1912.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/origensdochristi00ferruoft/origensdochristi00ferruoft.pdf",
+      "source_file": {
+        "name": "origensdochristi00ferruoft.pdf",
+        "format": "Text PDF",
+        "size": "6826017",
+        "sha1": "ca82e0dc80c5dc1f5dd81d66d88da99200ad66c8",
+        "md5": "90608935e128027cb04450ae4e551ede",
+        "source": "derivative",
+        "original": "origensdochristi00ferruoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "origensdochristi00ferruoft",
+        "title": "Origens do christianismo na Peninsula Hispanica : a Villa de Rates, sua igreja e seu mosteiro",
+        "creator": "Ferreira, J. Augusto (José Augusto)",
+        "date": "1912",
+        "publisher": "Póvoa de Varzim : Livraria Povoense de José Pereira de Castro",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "University of Toronto",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "por",
+        "ppi": "400",
+        "imagecount": "128"
+      },
+      "source_bytes": 6826017,
+      "source_sha1": "ca82e0dc80c5dc1f5dd81d66d88da99200ad66c8",
+      "source_md5": "90608935e128027cb04450ae4e551ede",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "origensdochristi00ferruoft.pdf",
+        "format": "Text PDF",
+        "size": "6826017",
+        "sha1": "ca82e0dc80c5dc1f5dd81d66d88da99200ad66c8",
+        "md5": "90608935e128027cb04450ae4e551ede"
+      },
+      "verified_at": "2026-12-28T04:06:53Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 124 PDF physical pages vs 128 scan images. Documentary appendix concludes physical pp115–116, final acknowledgments, contents at p117, publisher notices and library pocket; exact original scan.",
+      "file": "files/ia-origensdochristi00ferruoft.pdf",
+      "bytes": 6826017,
+      "sha256": "20a4d3e071b5a4e451d3e5806d76030ec0ff6c87a606960c16b97a032c98c5c4",
+      "source_validation": {
+        "pages": 124,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 124,
+      "catalogue_title": "Origens do christianismo na Peninsula Hispanica : a Villa de Rates, sua igreja e seu mosteiro",
+      "catalogue_author": "Ferreira, J. Augusto (José Augusto)",
+      "translator_editor": "",
+      "catalogue_language": [
+        "por"
+      ],
+      "related_catalogue_ids": [
+        "ext-345993cc1d7d9bab"
+      ],
+      "catalogue_subjects": [
+        "Spain -- Church history",
+        "Portugal -- Church history",
+        "Rates (Portugal) -- Church history"
+      ]
+    },
+    {
+      "edition_id": "ia-stjustinmarty00martuoft",
+      "catalogue_id": "ext-16ada8266847c75c",
+      "source_identifier": "stjustinmarty00martuoft",
+      "title": "St. Justin the Martyr",
+      "author": "Cyril Charlie Martindale, S.J.",
+      "publication_year": 1921,
+      "publication": "London : Harding & More",
+      "volume": null,
+      "subjects": [
+        "Justin Martyr",
+        "Patristics",
+        "Apologetics",
+        "Saints",
+        "Early Christian theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/stjustinmarty00martuoft",
+      "metadata_url": "https://archive.org/metadata/stjustinmarty00martuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1921, London : Harding & More, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative stjustinmarty00martuoft.pdf (9081041 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original PDF physical p3 C.C. Martindale SJ, P.J. Kenedy & Sons New York 1921. Imprimatur OCR falsely read 1931; physical p4 image visually confirms 18 August 1921.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/stjustinmarty00martuoft/stjustinmarty00martuoft.pdf",
+      "source_file": {
+        "name": "stjustinmarty00martuoft.pdf",
+        "format": "Text PDF",
+        "size": "9081041",
+        "sha1": "410c1cbbc740d9f3f3a90a16f9fad1d7671c8fb5",
+        "md5": "a724295dcc56f48cbcab237368eb1496",
+        "source": "derivative",
+        "original": "stjustinmarty00martuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "stjustinmarty00martuoft",
+        "title": "St. Justin the Martyr",
+        "creator": "Martindale, C. C. (Cyril Charlie), 1879-1963",
+        "date": "1921",
+        "publisher": "London : Harding & More",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "27 28 31",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "168"
+      },
+      "source_bytes": 9081041,
+      "source_sha1": "410c1cbbc740d9f3f3a90a16f9fad1d7671c8fb5",
+      "source_md5": "a724295dcc56f48cbcab237368eb1496",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "stjustinmarty00martuoft.pdf",
+        "format": "Text PDF",
+        "size": "9081041",
+        "sha1": "410c1cbbc740d9f3f3a90a16f9fad1d7671c8fb5",
+        "md5": "a724295dcc56f48cbcab237368eb1496"
+      },
+      "verified_at": "2026-12-28T04:07:17Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 164 actual pages vs 168 scan images. Final author discussion physical p155, alphabetic index pp156–157, publisher series ads pp158–160, accession label p163. Complete original scan.",
+      "file": "files/ia-stjustinmarty00martuoft.pdf",
+      "bytes": 9081041,
+      "sha256": "589c1426f08d01ba8d33074833385b7db574e5da82410c7dc23b542d28a9b8e6",
+      "source_validation": {
+        "pages": 164,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 164,
+      "catalogue_author": "Martindale, C. C. (Cyril Charlie), 1879-1963",
+      "translator_editor": "Catholic Thought and Thinkers series",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-399efdda123fcb76"
+      ],
+      "catalogue_subjects": [
+        "Justin, Martyr, Saint",
+        "Apologetics",
+        "Theology -- Early works to 1800",
+        "Christian literature, Early"
+      ]
+    },
+    {
+      "edition_id": "ia-basilsrule00moriuoft",
+      "catalogue_id": "ext-e1da6d2a220b2ace",
+      "source_identifier": "basilsrule00moriuoft",
+      "title": "St. Basil and His Rule: A Study in Early Monasticism",
+      "author": "Ernest Frederick Morison",
+      "publication_year": 1912,
+      "publication": "London : H. Frowde",
+      "volume": null,
+      "subjects": [
+        "Basil the Great",
+        "Monasticism",
+        "Patristics",
+        "Spirituality",
+        "Asceticism"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/basilsrule00moriuoft",
+      "metadata_url": "https://archive.org/metadata/basilsrule00moriuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1912, London : H. Frowde, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative basilsrule00moriuoft.pdf (11054217 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p5 E.F. Morison BD, Henry Frowde Oxford University Press, 1912, St Deiniol series III.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/basilsrule00moriuoft/basilsrule00moriuoft.pdf",
+      "source_file": {
+        "name": "basilsrule00moriuoft.pdf",
+        "format": "Text PDF",
+        "size": "11054217",
+        "sha1": "8585af8767b61a7050577e022816e27e7ff41236",
+        "md5": "4e679a10217ca9ec6f73d5495e6d603b",
+        "source": "derivative",
+        "original": "basilsrule00moriuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "basilsrule00moriuoft",
+        "title": "St. Basil and his rule : a study in early monasticism",
+        "creator": "Morison, E. F. (Ernest Frederick)",
+        "date": "1912",
+        "publisher": "London : H. Frowde",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "150 p. ; 21 cm",
+          "Includes bibliographical references (p. [xi]-xii) and index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "176"
+      },
+      "source_bytes": 11054217,
+      "source_sha1": "8585af8767b61a7050577e022816e27e7ff41236",
+      "source_md5": "4e679a10217ca9ec6f73d5495e6d603b",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "basilsrule00moriuoft.pdf",
+        "format": "Text PDF",
+        "size": "11054217",
+        "sha1": "8585af8767b61a7050577e022816e27e7ff41236",
+        "md5": "4e679a10217ca9ec6f73d5495e6d603b"
+      },
+      "verified_at": "2026-12-28T04:07:55Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 172 PDF physical pages vs 176 source images; institutional extent 150 pp, final alphabetic index physical p163–164 with complete W–V terminal entries; library label p171. Original scan unchanged.",
+      "file": "files/ia-basilsrule00moriuoft.pdf",
+      "bytes": 11054217,
+      "sha256": "5b9ace7de88704b35506bb26d1c8af554f14661494a9befefab547ebf12a2a2d",
+      "source_validation": {
+        "pages": 172,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 172,
+      "catalogue_title": "St. Basil and his rule : a study in early monasticism",
+      "catalogue_author": "Morison, E. F. (Ernest Frederick)",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-dc13a6adb83ab8ca"
+      ],
+      "catalogue_subjects": [
+        "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+        "Fathers of the church, Greek",
+        "Christian literature, Early -- Greek authors",
+        "Monasticism and religious orders -- History Early church, ca. 30-600",
+        "Monastic and religious life -- History Early church, ca. 30-600"
+      ]
+    },
+    {
+      "edition_id": "ia-myselfandgod00scotuoft",
+      "catalogue_id": "ext-119f529731c10e68",
+      "source_identifier": "myselfandgod00scotuoft",
+      "title": "God and Myself: An Inquiry into the True Religion",
+      "author": "Fr. Martin J. Scott, S.J.",
+      "publication_year": 1917,
+      "publication": "New York : P. J. Kenedy",
+      "volume": null,
+      "subjects": [
+        "Apologetics",
+        "Catholic faith",
+        "God",
+        "Religion",
+        "Church",
+        "Sacraments"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/myselfandgod00scotuoft",
+      "metadata_url": "https://archive.org/metadata/myselfandgod00scotuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1917, New York : P. J. Kenedy, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative myselfandgod00scotuoft.pdf (10164670 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical title p5 Martin J. Scott SJ, P.J. Kenedy & Sons New York, One hundred and fiftieth thousand; verso p6 1917 imprimatur and copyright, printed USA. Exact title identified by cover/library and source metadata.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/myselfandgod00scotuoft/myselfandgod00scotuoft.pdf",
+      "source_file": {
+        "name": "myselfandgod00scotuoft.pdf",
+        "format": "Text PDF",
+        "size": "10164670",
+        "sha1": "a24f98a3cf6471c45335a800bc44a719e09d94d1",
+        "md5": "a489a6f2c44cab64ea1c9a1c28263052",
+        "source": "derivative",
+        "original": "myselfandgod00scotuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "myselfandgod00scotuoft",
+        "title": "God and myself : an inquiry into the true religion",
+        "creator": "Scott, Martin Jerome, 1865-1964",
+        "date": "1917",
+        "publisher": "New York : P. J. Kenedy",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "x, 181 p. ; 20 cm",
+          "Bibliography: p. [182]"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "204"
+      },
+      "source_bytes": 10164670,
+      "source_sha1": "a24f98a3cf6471c45335a800bc44a719e09d94d1",
+      "source_md5": "a489a6f2c44cab64ea1c9a1c28263052",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "myselfandgod00scotuoft.pdf",
+        "format": "Text PDF",
+        "size": "10164670",
+        "sha1": "a24f98a3cf6471c45335a800bc44a719e09d94d1",
+        "md5": "a489a6f2c44cab64ea1c9a1c28263052"
+      },
+      "verified_at": "2026-12-28T04:08:10Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 200 PDF pages vs 204 scan images; institutional extent x+181 pp with bibliography 182; physical p195 conclusion prayer, p196 reading bibliography/ads, p199 matching 1917 title label. Original scanned edition intact.",
+      "file": "files/ia-myselfandgod00scotuoft.pdf",
+      "bytes": 10164670,
+      "sha256": "371e09c62c833ce8cd57a52c5b08728ea02b2aee176cfa9cc1ab1886f1a76cb8",
+      "source_validation": {
+        "pages": 200,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 200,
+      "catalogue_title": "God and myself : an inquiry into the true religion",
+      "catalogue_author": "Scott, Martin Jerome, 1865-1964",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-119f529731c10e68"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-sacramentoffrien00schuuoft",
+      "catalogue_id": "ext-5d00c1cb9a2f5716",
+      "source_identifier": "sacramentoffrien00schuuoft",
+      "title": "The Sacrament of Friendship",
+      "author": "Rev. Henry Clement Schuyler",
+      "publication_year": 1916,
+      "publication": "Philadelphia : Peter Reilly, Publisher",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Eucharist",
+        "Jesus Christ",
+        "Friendship",
+        "Prayer"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/sacramentoffrien00schuuoft",
+      "metadata_url": "https://archive.org/metadata/sacramentoffrien00schuuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1916, Philadelphia : Peter Reilly, Publisher, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative sacramentoffrien00schuuoft.pdf (11250518 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p13 exact title Henry C. Schuyler STL, Peter Reilly Philadelphia, 1916, Hirschfeld Brothers London; p14 US copyright 1916.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/sacramentoffrien00schuuoft/sacramentoffrien00schuuoft.pdf",
+      "source_file": {
+        "name": "sacramentoffrien00schuuoft.pdf",
+        "format": "Text PDF",
+        "size": "11250518",
+        "sha1": "81765f2a29632482f30f551cda7bad2df6daee7f",
+        "md5": "e7d7b4656fd154c057fd548b93e38a36",
+        "source": "derivative",
+        "original": "sacramentoffrien00schuuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "sacramentoffrien00schuuoft",
+        "title": "The sacrament of friendship",
+        "creator": "Schuyler, Henry Clement, 1876-1962",
+        "date": "1916",
+        "publisher": "Philadelphia : Peter Reilly, Publisher",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "218 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "250"
+      },
+      "source_bytes": 11250518,
+      "source_sha1": "81765f2a29632482f30f551cda7bad2df6daee7f",
+      "source_md5": "e7d7b4656fd154c057fd548b93e38a36",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "sacramentoffrien00schuuoft.pdf",
+        "format": "Text PDF",
+        "size": "11250518",
+        "sha1": "81765f2a29632482f30f551cda7bad2df6daee7f",
+        "md5": "e7d7b4656fd154c057fd548b93e38a36"
+      },
+      "verified_at": "2026-12-28T04:08:25Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 246 actual PDF pages vs 250 scan images, institutional extent 218 pp. Physical p237–240 printed pp215–218 reaches final prayer/poetic passage. Library title/date label p245. Complete original scan.",
+      "file": "files/ia-sacramentoffrien00schuuoft.pdf",
+      "bytes": 11250518,
+      "sha256": "e60de8e03b1177e0ab0c221e425f3cddad0dc764392ffd41ceaf9e6ab63e1867",
+      "source_validation": {
+        "pages": 246,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 246,
+      "catalogue_title": "The sacrament of friendship",
+      "catalogue_author": "Schuyler, Henry Clement, 1876-1962",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-a568b85c9ed29708"
+      ],
+      "catalogue_subjects": [
+        "Mass",
+        "Spiritual life -- Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-augustineofcante00cuttuoft",
+      "catalogue_id": "ext-b2bacd3c7542d306",
+      "source_identifier": "augustineofcante00cuttuoft",
+      "title": "Augustine of Canterbury",
+      "author": "Edward L. Cutts",
+      "publication_year": 1895,
+      "publication": "Boston : Houghton, Mifflin",
+      "volume": null,
+      "subjects": [
+        "Augustine of Canterbury",
+        "Gregory the Great",
+        "Church history",
+        "England",
+        "Missionaries"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/augustineofcante00cuttuoft",
+      "metadata_url": "https://archive.org/metadata/augustineofcante00cuttuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1895, Boston : Houghton, Mifflin, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative augustineofcante00cuttuoft.pdf (11272062 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p5 Edward L. Cutts DD, Houghton Mifflin and Company Boston/New York, 1895.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/augustineofcante00cuttuoft/augustineofcante00cuttuoft.pdf",
+      "source_file": {
+        "name": "augustineofcante00cuttuoft.pdf",
+        "format": "Text PDF",
+        "size": "11272062",
+        "sha1": "674565fcbf6c022da6a83b4d4ec36b4cc374eb21",
+        "md5": "168012a9f34148299b36e0ba34b4eefc",
+        "source": "derivative",
+        "original": "augustineofcante00cuttuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "augustineofcante00cuttuoft",
+        "title": "Augustine of Canterbury",
+        "creator": "Cutts, Edward Lewes, 1824-1901",
+        "date": "1895",
+        "publisher": "Boston : Houghton, Mifflin",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xii, 207 p. :",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "228"
+      },
+      "source_bytes": 11272062,
+      "source_sha1": "674565fcbf6c022da6a83b4d4ec36b4cc374eb21",
+      "source_md5": "168012a9f34148299b36e0ba34b4eefc",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "augustineofcante00cuttuoft.pdf",
+        "format": "Text PDF",
+        "size": "11272062",
+        "sha1": "674565fcbf6c022da6a83b4d4ec36b4cc374eb21",
+        "md5": "168012a9f34148299b36e0ba34b4eefc"
+      },
+      "verified_at": "2026-12-28T04:08:40Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 224 actual pages vs 228 scan images. Extent xii+207. Final history physical p217, alphabetic index physical pp219–221 ends York Minster; original scan preserved.",
+      "file": "files/ia-augustineofcante00cuttuoft.pdf",
+      "bytes": 11272062,
+      "sha256": "835a8ed32eafafe726c0dd1680dca8d7f3b6cde6f0c0e40b2eb8c14f47dc4b9e",
+      "source_validation": {
+        "pages": 224,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 224,
+      "catalogue_author": "Cutts, Edward Lewes, 1824-1901",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-b2bacd3c7542d306"
+      ],
+      "catalogue_subjects": [
+        "Augustine, Saint, Archbishop of Canterbury, d. 604?",
+        "Great Britain -- Church history 449-1066"
+      ]
+    },
+    {
+      "edition_id": "ia-lecatholicismede00batiuoft",
+      "catalogue_id": "ext-783b02aceeaf4319",
+      "source_identifier": "lecatholicismede00batiuoft",
+      "title": "Le Catholicisme de Saint Augustin — Tome I, Deuxième édition",
+      "author": "Pierre Batiffol",
+      "publication_year": 1920,
+      "publication": "Paris V. Lecoffre",
+      "volume": null,
+      "subjects": [
+        "St Augustine",
+        "Catholic theology",
+        "Ecclesiology",
+        "Patristics",
+        "Church history",
+        "Papacy"
+      ],
+      "language": "fr",
+      "source_item": "https://archive.org/details/lecatholicismede00batiuoft",
+      "metadata_url": "https://archive.org/metadata/lecatholicismede00batiuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1920, Paris V. Lecoffre, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative lecatholicismede00batiuoft.pdf (12921344 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p7 Pierre Batiffol, deuxième édition, Librairie Victor Lecoffre / J. Gabalda Paris, 1920.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/lecatholicismede00batiuoft/lecatholicismede00batiuoft.pdf",
+      "source_file": {
+        "name": "lecatholicismede00batiuoft.pdf",
+        "format": "Text PDF",
+        "size": "12921344",
+        "sha1": "bae555cd23269e251cb1bdff0e16fcfe566d5213",
+        "md5": "8a35af8a56d96fb1352f45fb6bf0f8a7",
+        "source": "derivative",
+        "original": "lecatholicismede00batiuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "lecatholicismede00batiuoft",
+        "title": "Le catholicisme de Saint-Augustin",
+        "creator": "Batiffol, Pierre, 1861-1929",
+        "date": "1920",
+        "publisher": "Paris V. Lecoffre",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Bibliographical footnotes",
+          "26"
+        ],
+        "volume": null,
+        "language": "fre",
+        "ppi": "400",
+        "imagecount": "296"
+      },
+      "source_bytes": 12921344,
+      "source_sha1": "bae555cd23269e251cb1bdff0e16fcfe566d5213",
+      "source_md5": "8a35af8a56d96fb1352f45fb6bf0f8a7",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "lecatholicismede00batiuoft.pdf",
+        "format": "Text PDF",
+        "size": "12921344",
+        "sha1": "bae555cd23269e251cb1bdff0e16fcfe566d5213",
+        "md5": "8a35af8a56d96fb1352f45fb6bf0f8a7"
+      },
+      "verified_at": "2026-12-28T04:08:51Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 292 PDF pages vs 296 source images. Actual final p288 explicitly FIN DU TOME PREMIER; matching library pocket p291 confirms volume I and 1920 second edition. Complete original volume scan.",
+      "file": "files/ia-lecatholicismede00batiuoft.pdf",
+      "bytes": 12921344,
+      "sha256": "c425ba3dd5658993ccbf624fd7889f88f7f40012704bd898b9f20d1792ae64c5",
+      "source_validation": {
+        "pages": 292,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 292,
+      "catalogue_title": "Le catholicisme de Saint-Augustin",
+      "catalogue_author": "Batiffol, Pierre, 1861-1929",
+      "translator_editor": "",
+      "catalogue_language": [
+        "fre"
+      ],
+      "related_catalogue_ids": [
+        "ext-783b02aceeaf4319"
+      ],
+      "catalogue_subjects": [
+        "Augustine, Saint, Bishop of Hippo",
+        "Church history -- Primitive and early church, ca. 30-600"
+      ]
+    },
+    {
+      "edition_id": "ia-englishchristian00colluoft",
+      "catalogue_id": "ext-c721d4e2270a4306",
+      "source_identifier": "englishchristian00colluoft",
+      "title": "The Beginnings of English Christianity, with Special Reference to the Coming of St. Augustine",
+      "author": "William Edward Collins",
+      "publication_year": 1898,
+      "publication": "London Methuen",
+      "volume": null,
+      "subjects": [
+        "Early Christianity",
+        "Augustine of Canterbury",
+        "England",
+        "Church history",
+        "Patristics"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/englishchristian00colluoft",
+      "metadata_url": "https://archive.org/metadata/englishchristian00colluoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1898, London Methuen, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative englishchristian00colluoft.pdf (13823431 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p7 William Edward Collins MA, professor ecclesiastical history King’s College London, Methuen & Co London 1898.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/englishchristian00colluoft/englishchristian00colluoft.pdf",
+      "source_file": {
+        "name": "englishchristian00colluoft.pdf",
+        "format": "Text PDF",
+        "size": "13823431",
+        "sha1": "4198531a2660d85e620b9c7c50a76a63eac04c2b",
+        "md5": "76c2084f026bb898e2ea680662c2720d",
+        "source": "derivative",
+        "original": "englishchristian00colluoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "englishchristian00colluoft",
+        "title": "The beginnings of English Christianity; with special reference to the coming of St. Augustine",
+        "creator": "Collins, William Edward, 1867-1911",
+        "date": "1898",
+        "publisher": "London Methuen",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "209p",
+          "Bibliographical footnotes"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "266"
+      },
+      "source_bytes": 13823431,
+      "source_sha1": "4198531a2660d85e620b9c7c50a76a63eac04c2b",
+      "source_md5": "76c2084f026bb898e2ea680662c2720d",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "englishchristian00colluoft.pdf",
+        "format": "Text PDF",
+        "size": "13823431",
+        "sha1": "4198531a2660d85e620b9c7c50a76a63eac04c2b",
+        "md5": "76c2084f026bb898e2ea680662c2720d"
+      },
+      "verified_at": "2026-12-28T04:09:04Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 262 PDF pages vs 266 scan images. Institutional extent 209 pp; actual index starts printed p199 at physical p203, ends printed p209 physical p213, then printer colophon p214 and historical publisher ads/library pocket. Original scan preserved.",
+      "file": "files/ia-englishchristian00colluoft.pdf",
+      "bytes": 13823431,
+      "sha256": "4e5a03580aedfe7b87798f52bd3f1ca41a8a3c559658449f393ad57a48dbe770",
+      "source_validation": {
+        "pages": 262,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 262,
+      "catalogue_title": "The beginnings of English Christianity; with special reference to the coming of St. Augustine",
+      "catalogue_author": "Collins, William Edward, 1867-1911",
+      "translator_editor": "Edited series by J. H. Burn",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-c721d4e2270a4306"
+      ],
+      "catalogue_subjects": [
+        "Augustine, Saint, Archbishop of Canterbury, d. 604?",
+        "Great Britain -- Church history To 449"
+      ]
+    },
+    {
+      "edition_id": "ia-onprayercontempl00thomuoft",
+      "catalogue_id": "ext-44db30828f67c992",
+      "source_identifier": "onprayercontempl00thomuoft",
+      "title": "On Prayer and the Contemplative Life",
+      "author": "St Thomas Aquinas",
+      "publication_year": 1914,
+      "publication": "London : R. & T. Washbourne",
+      "volume": null,
+      "subjects": [
+        "Thomas Aquinas",
+        "Contemplative life",
+        "Prayer",
+        "Thomism",
+        "Spirituality",
+        "Moral theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/onprayercontempl00thomuoft",
+      "metadata_url": "https://archive.org/metadata/onprayercontempl00thomuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-spirituality",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1914, London : R. & T. Washbourne, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative onprayercontempl00thomuoft.pdf (14372285 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p9 original title St Thomas Aquinas, Very Rev. Hugh Pope OP, preface Vincent McNabb OP, R&T Washbourne London 1914; 1913 imprimatur p10, 1914 matching library label.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/onprayercontempl00thomuoft/onprayercontempl00thomuoft.pdf",
+      "source_file": {
+        "name": "onprayercontempl00thomuoft.pdf",
+        "format": "Text PDF",
+        "size": "14372285",
+        "sha1": "a632d18f8b721791eeefe9478f489a0248c172bc",
+        "md5": "c3c3997093e89ecd1af4a563e10650de",
+        "source": "derivative",
+        "original": "onprayercontempl00thomuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "onprayercontempl00thomuoft",
+        "title": "On prayer and the contemplative life",
+        "creator": [
+          "Thomas, Aquinas, Saint, 1225?-1274",
+          "McNabb, Vincent Joseph, 1868-1943",
+          "Pope, Hugh, 1869-1946"
+        ],
+        "date": "1914",
+        "publisher": "London : R. & T. Washbourne",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references and indexes",
+          "18 27 31"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "298"
+      },
+      "source_bytes": 14372285,
+      "source_sha1": "a632d18f8b721791eeefe9478f489a0248c172bc",
+      "source_md5": "c3c3997093e89ecd1af4a563e10650de",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "onprayercontempl00thomuoft.pdf",
+        "format": "Text PDF",
+        "size": "14372285",
+        "sha1": "a632d18f8b721791eeefe9478f489a0248c172bc",
+        "md5": "c3c3997093e89ecd1af4a563e10650de"
+      },
+      "verified_at": "2026-12-28T04:09:24Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 294 physical PDF pages vs 298 source scan images. Terminal topical index and Scripture index physical pp285–290, explicit THE END Printed in England at p290 and matching 1914 accession label. Original scan intact; distinct thematic edition, not claim of entire Summa.",
+      "file": "files/ia-onprayercontempl00thomuoft.pdf",
+      "bytes": 14372285,
+      "sha256": "46032cd43c2198bbfe6770cbadd904c3dcc4e86f7732a663e4d8e4dd567c6c42",
+      "source_validation": {
+        "pages": 294,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 294,
+      "catalogue_title": "On prayer and the contemplative life",
+      "catalogue_author": "Thomas, Aquinas, Saint, 1225?-1274; McNabb, Vincent Joseph, 1868-1943; Pope, Hugh, 1869-1946",
+      "translator_editor": "Very Rev. Hugh Pope, O.P., English presentation; Preface Very Rev. Vincent McNabb, O.P.",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-e7ed733a1dd0e94d"
+      ],
+      "catalogue_subjects": [
+        "Prayer",
+        "Monastic and religious life",
+        "Contemplative life"
+      ]
+    },
+    {
+      "edition_id": "ia-dogmaticcanonsan00unknuoft",
+      "catalogue_id": "ext-7447f256f92435d0",
+      "source_identifier": "dogmaticcanonsan00unknuoft",
+      "title": "Dogmatic Canons and Decrees: Trent, the Immaculate Conception, Syllabus of Pius IX, and Vatican I",
+      "author": "Catholic Church: Council of Trent, Pope Pius IX and First Vatican Council",
+      "publication_year": 1912,
+      "publication": "New York : Devin-Adair Co",
+      "volume": null,
+      "subjects": [
+        "Councils",
+        "Council of Trent",
+        "Vatican I",
+        "Papal Primacy",
+        "Papal infallibility",
+        "Immaculate Conception",
+        "Syllabus of Errors",
+        "Justification",
+        "Sacraments"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/dogmaticcanonsan00unknuoft",
+      "metadata_url": "https://archive.org/metadata/dogmaticcanonsan00unknuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1912, New York : Devin-Adair Co, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative dogmaticcanonsan00unknuoft.pdf (14431340 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p5 authorized translation compilation, Devin-Adair Company New York 1912; imprimatur John Cardinal Farley and US copyright 1912 p6. Preface p8 explicitly notes translations and sources.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/dogmaticcanonsan00unknuoft/dogmaticcanonsan00unknuoft.pdf",
+      "source_file": {
+        "name": "dogmaticcanonsan00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "14431340",
+        "sha1": "35e21eea4f1af16ca6ef527cdd94a6a4e683c749",
+        "md5": "b91d3b9c3ed436ee6b2253a1b009557e",
+        "source": "derivative",
+        "original": "dogmaticcanonsan00unknuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "dogmaticcanonsan00unknuoft",
+        "title": "Dogmatic canons and decrees : authorized translations of the dogmatic decrees of the Council of Trent, the decree on the Immaculate Conception, the Syllabus of Pope Pius IX, and the decrees of the Vatican Council",
+        "creator": [
+          "Catholic Church. Pope (1846-1878 : Pius IX)",
+          "Council of Trent (1545-1563). Canones et decreta. English. Selections",
+          "Vatican Council (1st : 1869-1870)"
+        ],
+        "date": "1912",
+        "publisher": "New York : Devin-Adair Co",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "257 p",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "280"
+      },
+      "source_bytes": 14431340,
+      "source_sha1": "35e21eea4f1af16ca6ef527cdd94a6a4e683c749",
+      "source_md5": "b91d3b9c3ed436ee6b2253a1b009557e",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "dogmaticcanonsan00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "14431340",
+        "sha1": "35e21eea4f1af16ca6ef527cdd94a6a4e683c749",
+        "md5": "b91d3b9c3ed436ee6b2253a1b009557e"
+      },
+      "verified_at": "2026-12-28T04:09:26Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 276 PDF pages vs 280 scan images. Institutional extent 257 pp + index. Printed p257 physical p267 closes Vatican Council secretary formula; index physical 269–271 covers Trent, Syllabus, Vatican I, then library spine. Distinct substantial four-document collected edition, includes selected Trent text already present separately; not counted as four works. Complete original scan.",
+      "file": "files/ia-dogmaticcanonsan00unknuoft.pdf",
+      "bytes": 14431340,
+      "sha256": "a580bfa30da834a5efd6d6c9167b5d16b239a49a5159e626a9d178a8dde026ea",
+      "source_validation": {
+        "pages": 276,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 276,
+      "catalogue_title": "Dogmatic canons and decrees : authorized translations of the dogmatic decrees of the Council of Trent, the decree on the Immaculate Conception, the Syllabus of Pope Pius IX, and the decrees of the Vatican Council",
+      "catalogue_author": "Catholic Church. Pope (1846-1878 : Pius IX); Council of Trent (1545-1563). Canones et decreta. English. Selections; Vatican Council (1st : 1869-1870)",
+      "translator_editor": "Authorized historical translations: Waterworth (Trent), Manning (Vatican I), McCabe-authorized Syllabus",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-f0de2f4ca50dccd6"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-cyrilleetmthod00legeuoft",
+      "catalogue_id": "ext-f4f84c18559a9ead",
+      "source_identifier": "cyrilleetmthod00legeuoft",
+      "title": "Cyrille et Méthode: Étude historique sur la conversion des Slaves au christianisme",
+      "author": "Louis Léger",
+      "publication_year": 1868,
+      "publication": "Paris : A. Franck",
+      "volume": null,
+      "subjects": [
+        "Cyril and Methodius",
+        "Slavic Christianity",
+        "Church history",
+        "Missionaries",
+        "Liturgy"
+      ],
+      "language": "fr",
+      "source_item": "https://archive.org/details/cyrilleetmthod00legeuoft",
+      "metadata_url": "https://archive.org/metadata/cyrilleetmthod00legeuoft",
+      "source_collection": [
+        "gerstein",
+        "toronto",
+        "medicalheritagelibrary",
+        "university_of_toronto",
+        "medicallibrary"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1868, Paris : A. Franck, Gerstein - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative cyrilleetmthod00legeuoft.pdf (16809526 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original physical p9 title visually checked: Louis Léger, Librairie A. Franck Paris, 1868 (OCR omitted numeral but image resolves). Dedication to Bishop Strossmayer.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/cyrilleetmthod00legeuoft/cyrilleetmthod00legeuoft.pdf",
+      "source_file": {
+        "name": "cyrilleetmthod00legeuoft.pdf",
+        "format": "Text PDF",
+        "size": "16809526",
+        "sha1": "a2978a9cee9627ccf672a802ff62a0a3508a38cb",
+        "md5": "d2b8d64259326a60ad0849e1dd0b5fe1",
+        "source": "derivative",
+        "original": "cyrilleetmthod00legeuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "cyrilleetmthod00legeuoft",
+        "title": "Cyrille et Méthode : étude historique sur la conversion des slaves au christianisme",
+        "creator": "Leger, Louis, 1843-1923",
+        "date": "1868",
+        "publisher": "Paris : A. Franck",
+        "contributor": "Gerstein - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Bibliographical footnotes",
+          "26"
+        ],
+        "volume": null,
+        "language": "fre",
+        "ppi": "500",
+        "imagecount": "284"
+      },
+      "source_bytes": 16809526,
+      "source_sha1": "a2978a9cee9627ccf672a802ff62a0a3508a38cb",
+      "source_md5": "d2b8d64259326a60ad0849e1dd0b5fe1",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "cyrilleetmthod00legeuoft.pdf",
+        "format": "Text PDF",
+        "size": "16809526",
+        "sha1": "a2978a9cee9627ccf672a802ff62a0a3508a38cb",
+        "md5": "d2b8d64259326a60ad0849e1dd0b5fe1"
+      },
+      "verified_at": "2026-12-28T04:10:08Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 280 physical PDF pages vs 284 source images. Actual terminal tables physical pp271–272 enumerate complete 13 chapters and conclusion p225; printer colophon and matching library pocket p279. Original scan intact.",
+      "file": "files/ia-cyrilleetmthod00legeuoft.pdf",
+      "bytes": 16809526,
+      "sha256": "b02082f859c89ef83a4262ee74110633cc8f42c4d967acee506d8bcee0838b84",
+      "source_validation": {
+        "pages": 280,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 280,
+      "catalogue_title": "Cyrille et Méthode : étude historique sur la conversion des slaves au christianisme",
+      "catalogue_author": "Leger, Louis, 1843-1923",
+      "translator_editor": "",
+      "catalogue_language": [
+        "fre"
+      ],
+      "related_catalogue_ids": [
+        "ext-f4f84c18559a9ead"
+      ],
+      "catalogue_subjects": [
+        "Cyril, Saint, Apostle of the Slavs, ca. 827-869",
+        "Methodius, Saint, Apostle of the Slavs, ca. 825-884 or 5",
+        "Orthodox Eastern Church -- History"
+      ]
+    },
+    {
+      "edition_id": "ia-thecatecheticalo00greguoft",
+      "catalogue_id": "ext-f1220ebf4d8b3775",
+      "source_identifier": "thecatecheticalo00greguoft",
+      "title": "The Catechetical Oration of Gregory of Nyssa",
+      "author": "St Gregory of Nyssa",
+      "publication_year": 1903,
+      "publication": "Cambridge [Eng.] : University Press",
+      "volume": null,
+      "subjects": [
+        "Gregory of Nyssa",
+        "Patristics",
+        "Catechesis",
+        "Theology",
+        "Christology",
+        "Greek Fathers"
+      ],
+      "language": "en-grc",
+      "source_item": "https://archive.org/details/thecatecheticalo00greguoft",
+      "metadata_url": "https://archive.org/metadata/thecatecheticalo00greguoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1903, Cambridge [Eng.] : University Press, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative thecatecheticalo00greguoft.pdf (18099280 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original physical p9 title The Catechetical Oration…, edited James Herbert Srawley MA, Cambridge University Press 1903; Greek critical text and English explanatory commentary.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thecatecheticalo00greguoft/thecatecheticalo00greguoft.pdf",
+      "source_file": {
+        "name": "thecatecheticalo00greguoft.pdf",
+        "format": "Text PDF",
+        "size": "18099280",
+        "sha1": "30b83fd310c32d7ba047aa021f58b1267554d496",
+        "md5": "c8be54a05b7607b8a51c10e89083a0b4",
+        "source": "derivative",
+        "original": "thecatecheticalo00greguoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "thecatecheticalo00greguoft",
+        "title": "The Catechetical oration of Gregory of Nyssa",
+        "creator": [
+          "Gregory, of Nyssa, Saint, ca. 335-ca. 394",
+          "Srawley, J. H. (James Herbert), 1868-"
+        ],
+        "date": "1903",
+        "publisher": "Cambridge [Eng.] : University Press",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "l, 181, [1] p",
+          "Includes bibliographical references"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "248"
+      },
+      "source_bytes": 18099280,
+      "source_sha1": "30b83fd310c32d7ba047aa021f58b1267554d496",
+      "source_md5": "c8be54a05b7607b8a51c10e89083a0b4",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "thecatecheticalo00greguoft.pdf",
+        "format": "Text PDF",
+        "size": "18099280",
+        "sha1": "30b83fd310c32d7ba047aa021f58b1267554d496",
+        "md5": "c8be54a05b7607b8a51c10e89083a0b4"
+      },
+      "verified_at": "2026-12-28T04:10:30Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 244 PDF physical pages vs 248 images. Institutional extent l+181 pp and one leaf. Greek index through physical pp235–237, final corrigenda and Cambridge printer colophon p238, library wrappers. Complete original edition.",
+      "file": "files/ia-thecatecheticalo00greguoft.pdf",
+      "bytes": 18099280,
+      "sha256": "ab9b2d0b39aded1b67217184ab0ac37d238e96e3f03cc04dac030bc5521e2947",
+      "source_validation": {
+        "pages": 244,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 244,
+      "catalogue_title": "The Catechetical oration of Gregory of Nyssa",
+      "catalogue_author": "Gregory, of Nyssa, Saint, ca. 335-ca. 394; Srawley, J. H. (James Herbert), 1868-",
+      "translator_editor": "James Herbert Srawley, editor; Cambridge Patristic Texts, Greek text with historical commentary",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-e3d73e2a43e4e69f"
+      ],
+      "catalogue_subjects": [
+        "Theology, Doctrinal"
+      ]
+    },
+    {
+      "edition_id": "ia-dominusvobiscuma00helluoft",
+      "catalogue_id": "ext-5c462b14b895eac6",
+      "source_identifier": "dominusvobiscuma00helluoft",
+      "title": "Dominus Vobiscum: A Book of Letters",
+      "author": "Rt. Rev. Francis Clement Kelley",
+      "publication_year": 1922,
+      "publication": "Chicago : Matre",
+      "volume": null,
+      "subjects": [
+        "Priesthood",
+        "Pastoral theology",
+        "Spirituality",
+        "Conversion",
+        "Catholic letters"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/dominusvobiscuma00helluoft",
+      "metadata_url": "https://archive.org/metadata/dominusvobiscuma00helluoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1922, Chicago : Matre, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative dominusvobiscuma00helluoft.pdf (18604309 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Original physical p10 A Book of Letters by Francis C. Kelley DD LLD, Preface F.A. Purcell, Matre & Company Chicago, 1922; p11 1922 US copyright and Mundelein imprimatur.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/dominusvobiscuma00helluoft/dominusvobiscuma00helluoft.pdf",
+      "source_file": {
+        "name": "dominusvobiscuma00helluoft.pdf",
+        "format": "Text PDF",
+        "size": "18604309",
+        "sha1": "f1a7727ff9095eea93eef1291e8c4667009847df",
+        "md5": "ec0e93279599075156d8782141194f27",
+        "source": "derivative",
+        "original": "dominusvobiscuma00helluoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "dominusvobiscuma00helluoft",
+        "title": "Dominus vobiscum : a book of letters",
+        "creator": "Kelley, Francis Clement, Bp., 1870-1948",
+        "date": "1922",
+        "publisher": "Chicago : Matre",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "274 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "301"
+      },
+      "source_bytes": 18604309,
+      "source_sha1": "f1a7727ff9095eea93eef1291e8c4667009847df",
+      "source_md5": "ec0e93279599075156d8782141194f27",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "dominusvobiscuma00helluoft.pdf",
+        "format": "Text PDF",
+        "size": "18604309",
+        "sha1": "f1a7727ff9095eea93eef1291e8c4667009847df",
+        "md5": "ec0e93279599075156d8782141194f27"
+      },
+      "verified_at": "2026-12-28T04:10:52Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 297 physical pages vs 301 images. Institutional extent 274 pp. Last Chapter XXIV On Conversions concludes at printed p274 physical p283; p284 printer, publisher ads and library label p296. Complete original scan.",
+      "file": "files/ia-dominusvobiscuma00helluoft.pdf",
+      "bytes": 18604309,
+      "sha256": "9a44697ad31ca69b0f6c09dbd3ce6502a284a411d0831acf4088460fa794ed99",
+      "source_validation": {
+        "pages": 297,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 297,
+      "catalogue_title": "Dominus vobiscum : a book of letters",
+      "catalogue_author": "Kelley, Francis Clement, Bp., 1870-1948",
+      "translator_editor": "Preface by Rt. Rev. F. A. Purcell",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-5c462b14b895eac6"
+      ],
+      "catalogue_subjects": [
+        "Seminarians -- Conduct of life",
+        "Pastoral theology"
+      ]
+    },
+    {
+      "edition_id": "ia-monthofourladyof00eymauoft",
+      "catalogue_id": "ext-60ece076832a110b",
+      "source_identifier": "monthofourladyof00eymauoft",
+      "title": "Month of Our Lady of the Blessed Sacrament",
+      "author": "St Peter Julian Eymard",
+      "publication_year": 1903,
+      "publication": "New York : Sentinel Press",
+      "volume": null,
+      "subjects": [
+        "Mary",
+        "Eucharist",
+        "Marian devotion",
+        "Blessed Sacrament",
+        "Prayer",
+        "Saint Peter Julian Eymard"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/monthofourladyof00eymauoft",
+      "metadata_url": "https://archive.org/metadata/monthofourladyof00eymauoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-spirituality",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1903, New York : Sentinel Press, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative monthofourladyof00eymauoft.pdf (14826649 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p5 Father Eymard Month of Our Lady of the Blessed Sacrament, sixth French edition translated by Baltimore Visitandine, Sentinel Press New York; p6 explicitly copyright 1903 by Fathers of the Blessed Sacrament, Cardinal Farley imprimatur.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/monthofourladyof00eymauoft/monthofourladyof00eymauoft.pdf",
+      "source_file": {
+        "name": "monthofourladyof00eymauoft.pdf",
+        "format": "Text PDF",
+        "size": "14826649",
+        "sha1": "18654b49bcc464da8a60585490e455225503bc39",
+        "md5": "0159b126822a9656c84edf56936f9a96",
+        "source": "derivative",
+        "original": "monthofourladyof00eymauoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "monthofourladyof00eymauoft",
+        "title": "Month of Our Lady of the Blessed Sacrament",
+        "creator": "Eymard, Pierre Julien, Saint, 1811-1868",
+        "date": "1903",
+        "publisher": "New York : Sentinel Press",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "320 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "332"
+      },
+      "source_bytes": 14826649,
+      "source_sha1": "18654b49bcc464da8a60585490e455225503bc39",
+      "source_md5": "0159b126822a9656c84edf56936f9a96",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "monthofourladyof00eymauoft.pdf",
+        "format": "Text PDF",
+        "size": "14826649",
+        "sha1": "18654b49bcc464da8a60585490e455225503bc39",
+        "md5": "0159b126822a9656c84edf56936f9a96"
+      },
+      "verified_at": "2026-12-28T04:10:54Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 328 actual pages vs 332 images. Institutional extent 320 pp; final devotional appendix and Latin/English quotations on p317–320 physical p321–324, matching library label p327. Historical indulgence notices require current norms separately. Original scan intact.",
+      "file": "files/ia-monthofourladyof00eymauoft.pdf",
+      "bytes": 14826649,
+      "sha256": "35c2fe64b6248105297b3fb549f9dbf39abc8efa2773d55fdf0fe352fc8d6b93",
+      "source_validation": {
+        "pages": 328,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 328,
+      "catalogue_author": "Eymard, Pierre Julien, Saint, 1811-1868",
+      "translator_editor": "Translated from sixth French edition by a Visitandine of Baltimore",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-60ece076832a110b"
+      ],
+      "catalogue_subjects": [
+        "Mary, Blessed Virgin, Saint",
+        "Mass -- Prayer-books and devotions English"
+      ]
+    },
+    {
+      "edition_id": "ia-lawsofspirituall00matuuoft",
+      "catalogue_id": "ext-e1e53f6e207e64eb",
+      "source_identifier": "lawsofspirituall00matuuoft",
+      "title": "Laws of the Spiritual Life",
+      "author": "Basil William Maturin",
+      "publication_year": 1908,
+      "publication": "London : Longmans",
+      "volume": null,
+      "subjects": [
+        "Spirituality",
+        "Beatitudes",
+        "Virtues",
+        "Prayer",
+        "Asceticism"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/lawsofspirituall00matuuoft",
+      "metadata_url": "https://archive.org/metadata/lawsofspirituall00matuuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1908, London : Longmans, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative lawsofspirituall00matuuoft.pdf (19594146 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p9 B.W. Maturin formerly of Cowley St John Oxford, new impression Longmans Green & Co London/New York/Bombay/Calcutta 1908; imprimatur 1907 physical p10.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/lawsofspirituall00matuuoft/lawsofspirituall00matuuoft.pdf",
+      "source_file": {
+        "name": "lawsofspirituall00matuuoft.pdf",
+        "format": "Text PDF",
+        "size": "19594146",
+        "sha1": "2e49fd83cde7179355c66f8384bc49073ad73b21",
+        "md5": "0f9ada255c55df35044965defc22257d",
+        "source": "derivative",
+        "original": "lawsofspirituall00matuuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "lawsofspirituall00matuuoft",
+        "title": "Laws of the spiritual life",
+        "creator": "Maturin, B. W. (Basil William), 1847-1915",
+        "date": "1908",
+        "publisher": "London : Longmans",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "281 p. ; 20 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "316"
+      },
+      "source_bytes": 19594146,
+      "source_sha1": "2e49fd83cde7179355c66f8384bc49073ad73b21",
+      "source_md5": "0f9ada255c55df35044965defc22257d",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "lawsofspirituall00matuuoft.pdf",
+        "format": "Text PDF",
+        "size": "19594146",
+        "sha1": "2e49fd83cde7179355c66f8384bc49073ad73b21",
+        "md5": "0f9ada255c55df35044965defc22257d"
+      },
+      "verified_at": "2026-12-28T04:11:13Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 312 actual PDF pages vs 316 source images. Institutional extent 281 pp. Printed pages276–281 on physical p288–293 close ninth chapter on persecution, printer colophon, then 1908 Catholic publisher catalogue and binding. Original scan intact.",
+      "file": "files/ia-lawsofspirituall00matuuoft.pdf",
+      "bytes": 19594146,
+      "sha256": "8ad7f4a945ce3e2941fc2f2abe05120e507933efcd28f3a8fce2032baaa04484",
+      "source_validation": {
+        "pages": 312,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 312,
+      "catalogue_title": "Laws of the spiritual life",
+      "catalogue_author": "Maturin, B. W. (Basil William), 1847-1915",
+      "translator_editor": "1908 new impression",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-759b3ee71002dcef"
+      ],
+      "catalogue_subjects": [
+        "Beatitudes",
+        "Spiritual life -- Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-manualofpatrolog00schmuoft",
+      "catalogue_id": "ext-624c44f2e2661060",
+      "source_identifier": "manualofpatrolog00schmuoft",
+      "title": "Manual of Patrology",
+      "author": "Rev. Bernard Schmid, O.S.B.",
+      "publication_year": 1899,
+      "publication": "St. Louis, Mo. : B. Herder",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Patrology",
+        "Church Fathers",
+        "Early Christian literature",
+        "Catholic theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/manualofpatrolog00schmuoft",
+      "metadata_url": "https://archive.org/metadata/manualofpatrolog00schmuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1899, St. Louis, Mo. : B. Herder, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical PDF derivative manualofpatrolog00schmuoft.pdf (20537079 bytes). Operator review: Historical printed edition before 1931 in the United States; actual title and end observed, institution metadata NOT_IN_COPYRIGHT, exact provider bytes and SHA1/MD5 matched, local SHA256 verified, no modern copyrighted supplements identified. US hosting scope only. Title-page evidence: Physical p5 actual title image visually inspected, Manual of Patrology Rev Bernard Schmid OSB, fifth German edition translation and English notes by Schobel, preface Bishop Hedley; B. Herder St Louis 1899; 1898 imprimatur/1899 copyright physical p6.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/manualofpatrolog00schmuoft/manualofpatrolog00schmuoft.pdf",
+      "source_file": {
+        "name": "manualofpatrolog00schmuoft.pdf",
+        "format": "Text PDF",
+        "size": "20537079",
+        "sha1": "bf808240ccb06c09415f4c98b42d125395dc3df0",
+        "md5": "2b77ef6a5ee8008931ecc7dfc31e54ec",
+        "source": "derivative",
+        "original": "manualofpatrolog00schmuoft_page_numbers.json"
+      },
+      "source_facts": {
+        "identifier": "manualofpatrolog00schmuoft",
+        "title": "Manual of patrology",
+        "creator": [
+          "Schmid, Bernard, 1828-1912",
+          "Schobel, Victor J. (Victor Januarius), 1848-1915"
+        ],
+        "date": "1899",
+        "publisher": "St. Louis, Mo. : B. Herder",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "351 p. ; 20 cm",
+          "Includes bibliographical references and index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "364"
+      },
+      "source_bytes": 20537079,
+      "source_sha1": "bf808240ccb06c09415f4c98b42d125395dc3df0",
+      "source_md5": "2b77ef6a5ee8008931ecc7dfc31e54ec",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "manualofpatrolog00schmuoft.pdf",
+        "format": "Text PDF",
+        "size": "20537079",
+        "sha1": "bf808240ccb06c09415f4c98b42d125395dc3df0",
+        "md5": "2b77ef6a5ee8008931ecc7dfc31e54ec"
+      },
+      "verified_at": "2026-12-28T04:11:15Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 360 physical pages vs 364 images, institutional extent 351 pp. Final historical references physical p351 and alphabetical index from printed348 at p352 through p355 with terminal Vincent of Lerins etc., followed by blank/binding wrapper. Complete original scan. German edition not duplicated.",
+      "file": "files/ia-manualofpatrolog00schmuoft.pdf",
+      "bytes": 20537079,
+      "sha256": "4663783064487cdf7148da95727b78baafe7c393e3d945204cd423e2b324411d",
+      "source_validation": {
+        "pages": 360,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "reading_note": "Unchanged original historical institutional PDF scan; original printed pagination retained.",
+      "pdf_pages": 360,
+      "catalogue_title": "Manual of patrology",
+      "catalogue_author": "Schmid, Bernard, 1828-1912; Schobel, Victor J. (Victor Januarius), 1848-1915",
+      "translator_editor": "Freely translated from fifth German edition by a Benedictine; revised by Rt. Rev. Mgr. V. J. Schobel, D.D.; preface Rt. Rev. J. A. Hedley, O.S.B.",
+      "catalogue_language": [
+        "eng"
+      ],
+      "related_catalogue_ids": [
+        "ext-fec47edff2a11728"
+      ],
+      "catalogue_subjects": [
+        "Fathers of the church"
+      ]
     }
   ],
   "summary": {
@@ -2218,5 +5233,5 @@
     "txt_count": 39,
     "pdf_count": 1
   },
-  "count": 50
+  "count": 80
 }

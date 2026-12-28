@@ -6,6 +6,8 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
+import urllib.error
 import sys
 import tempfile
 import time
@@ -67,6 +69,9 @@ def download(r,root,opener=None):
     if dest.exists() or dest.is_symlink():
         if check_bytes(dest,r):return "existing verified"
         raise ValueError("Existing file mismatch; left untouched for review.")
+    usage=shutil.disk_usage(root)
+    reserve=max(2*1024*1024*1024,usage.total//5)  # user: keep 20% free, minimum 2 GiB
+    if usage.free < reserve+2*r["bytes"]:raise OSError("Archive capacity reserve would be exceeded; deferred")
     opener=opener or urllib.request.build_opener(SafeRedirect())
     req=urllib.request.Request(r["source_download"],headers={"User-Agent":"BenedictsCatholicLibrary archive transfer (historical public-domain preservation)","Accept-Encoding":"identity"})
     temp=None
@@ -124,19 +129,31 @@ def main():
     if len(rows)!=len(APPROVED_IDS) or {r["edition_id"] for r in rows}!=APPROVED_IDS:raise SystemExit("Reviewed manifest IDs do not match code allowlist")
     for r in rows:validate_record(r)
     require_safe_dir(root);require_safe_dir(root/"files")
-    passed=0;failed=[]
+    verified=[];failed=[]
     for r in rows:
         for attempt in range(2):
             try:
-                print(r["edition_id"],download(r,root),flush=True);passed+=1;break
+                outcome=download(r,root);print(r["edition_id"],outcome,flush=True)
+                verified.append(r)
+                if outcome=="downloaded verified":time.sleep(3.0)
+                break
             except (OSError,ValueError,UnicodeError) as ex:
-                if attempt==0:time.sleep(4)
-                else:failed.append((r["edition_id"],str(ex)));print(r["edition_id"],"FAILED",str(ex),flush=True)
-        time.sleep(1.0)
-    # Missing or damaged bytes are filtered independently by reader at request time.
-    publish_manifest(root,manifest)
+                # Provider denials/rate limits and capacity guards are not
+                # retried immediately. A later reviewed run may retry.
+                stop=isinstance(ex,urllib.error.HTTPError) and ex.code in (403,429,503)
+                stop=stop or "capacity reserve" in str(ex)
+                if attempt==0 and not stop:time.sleep(4)
+                else:
+                    failed.append((r["edition_id"],str(ex)));print(r["edition_id"],"FAILED",str(ex),flush=True);break
+    # Only actual verified originals appear in the mounted source manifest;
+    # a partial network failure cannot block publication of successful files.
+    if not verified:
+        print(json.dumps({"verified":0,"available":0,"expected":len(rows),"failures":failed}))
+        return 1
+    publish_manifest(root,{**manifest,"records":verified,"count":len(verified)})
     available=len(Archive(root,True).list())
-    print(json.dumps({"verified":passed,"available":available,"expected":len(rows),"failures":failed}))
-    return 0 if available==len(rows) else 1
+    usage=shutil.disk_usage(root)
+    print(json.dumps({"verified":len(verified),"available":available,"expected":len(rows),"failures":failed,"disk_free_bytes":usage.free,"disk_total_bytes":usage.total,"reserved_free_bytes":max(2*1024*1024*1024,usage.total//5)}))
+    return 0 if available else 1
 
 if __name__=="__main__":sys.exit(main())
