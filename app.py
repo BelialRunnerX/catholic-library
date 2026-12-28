@@ -15,7 +15,7 @@ from typing import Any
 from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, JSONResponse, Response
+from fastapi.responses import FileResponse, JSONResponse, Response, StreamingResponse
 from reading_room import Archive, text_page
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -33,7 +33,7 @@ PUBLIC_FILES = {
     "/": "index.html", "/index.html": "index.html",
     "/support": "support.html", "/support.html": "support.html",
     "/reading-room": "reading-room.html", "/reading-room.html": "reading-room.html",
-    "/reading-room.js": "reading-room.js", "/reading-room.css": "reading-room.css",
+    "/reading-room.js": "reading-room.js", "/pdf-reader.mjs":"pdf-reader.mjs", "/reading-room.css": "reading-room.css",
     "/bookshelf": "bookshelf.html", "/bookshelf/": "bookshelf.html",
     "/bookshelf.html": "bookshelf.html", "/catalog.json": "catalog.json",
     "/catalogue-status.json": "catalogue-status.json",
@@ -403,7 +403,7 @@ async def read_json(request: Request):
         raise ApiError(400, "Expected a JSON object.")
     return obj
 
-def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive_dir=None, archive_approved=None):
+def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive_dir=None, archive_approved=None, archive_reviewed_manifest=None):
     if secure is None:
         secure = os.getenv("BCL_INSECURE_DEV", "0") != "1"
     if origins is None:
@@ -413,7 +413,7 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
     web = FastAPI(title="Benedict's Catholic Library", docs_url=None, redoc_url=None, openapi_url=None)
     web.state.library = library
     archive=Archive(archive_dir or os.getenv("BCL_ARCHIVE_DIR","/srv/bcl-archive"),
-                    archive_approved if archive_approved is not None else os.getenv("BCL_ARCHIVE_RIGHTS_APPROVED","0")=="1")
+                    archive_approved if archive_approved is not None else os.getenv("BCL_ARCHIVE_RIGHTS_APPROVED","0")=="1",archive_reviewed_manifest)
     hosts = [urlsplit(x).hostname for x in library.origins]
     web.add_middleware(TrustedHostMiddleware, allowed_hosts=hosts + ["127.0.0.1", "localhost"], www_redirect=False)
 
@@ -422,6 +422,10 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         response = await call_next(request)
         for key, value in SECURITY_HEADERS.items():
             response.headers[key] = value
+        if request.url.path in ("/reading-room","/reading-room.html") or request.url.path.startswith("/pdfjs/"):
+            response.headers["Content-Security-Policy"] = (
+                SECURITY_HEADERS["Content-Security-Policy"] + "; worker-src 'self'; frame-src 'self'"
+            ).replace("script-src 'self'","script-src 'self' 'wasm-unsafe-eval'")
         if request.url.path.startswith("/archive/pdf/") and response.headers.get("content-type")=="application/pdf":
             response.headers["X-Frame-Options"]="SAMEORIGIN"
             response.headers["Content-Security-Policy"]="default-src 'none'; frame-ancestors 'self'"
@@ -486,52 +490,68 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
 
     @web.get("/api/reading-room")
     def reading_list():
-        return private_json({"editions":archive.list()})
+        return private_json({"editions":archive.pdf_list()})
 
     @web.get("/api/reading-room/{edition}")
     def reading_metadata(edition: str):
-        result=archive.get(edition)
+        result=archive.pdf_record(edition)
         if not result:raise ApiError(404,"Edition unavailable.")
-        return private_json(archive.metadata(result[0]))
-
-    @web.get("/api/reading-room/{edition}/text")
-    def reading_text(edition: str,page: int=1):
-        result=archive.get(edition)
-        if not result or result[0]["format"]!="txt":raise ApiError(404,"Text unavailable.")
-        chunk=text_page(result[1],page)
-        if chunk is None:raise ApiError(404,"Page unavailable.")
-        return private_json(chunk)
+        return private_json(archive.metadata(result))
 
     def archive_response(edition,request,inline=False):
-        result=archive.get(edition)
-        if not result or (inline and result[0]["format"]!="pdf"):raise ApiError(404,"Edition unavailable.")
-        r,data=result
-        size=len(data)
-        filename=edition+"."+r["format"]
+        result=archive.opened_pdf(edition)
+        if not result:raise ApiError(404,"Edition unavailable.")
+        r,f=result
+        size=r["bytes"]
+        filename=edition+".pdf"
         hdr={"Content-Disposition":("inline" if inline else "attachment")+'; filename="'+filename+'"',
-             "Cache-Control":"no-cache","Accept-Ranges":"bytes"}
+             "Cache-Control":"no-cache","Accept-Ranges":"bytes","ETag":'"'+r["sha256"]+'"'}
         raw=request.headers.get("range")
-        status=200
+        status=200;start=0;end=size-1
         if raw:
             m=re.fullmatch(r"bytes=(\d{0,12})-(\d{0,12})",raw)
-            if not m or not (m[1] or m[2]):return Response(status_code=416,headers={"Content-Range":f"bytes */{size}"})
+            if not m or not (m[1] or m[2]):
+                f.close();return Response(status_code=416,headers={"Content-Range":f"bytes */{size}"})
             if m[1]:
                 start=int(m[1]);end=min(int(m[2]),size-1) if m[2] else size-1
             else:
                 start=max(0,size-int(m[2]));end=size-1
-            if start>=size or end<start:return Response(status_code=416,headers={"Content-Range":f"bytes */{size}"})
-            data=data[start:end+1]
+            if start>=size or end<start:
+                f.close();return Response(status_code=416,headers={"Content-Range":f"bytes */{size}"})
             hdr["Content-Range"]=f"bytes {start}-{end}/{size}"
             status=206
-        return Response(content=data,status_code=status,media_type=r["media_type"],headers=hdr)
+        length=end-start+1
+        hdr["Content-Length"]=str(length)
+        if request.method=="HEAD":
+            f.close()
+            return Response(status_code=status,media_type="application/pdf",headers=hdr)
+        def chunks():
+            try:
+                f.seek(start);remaining=length
+                while remaining:
+                    block=f.read(min(256*1024,remaining))
+                    if not block:break
+                    remaining-=len(block)
+                    yield block
+            finally:f.close()
+        return StreamingResponse(chunks(),status_code=status,media_type="application/pdf",headers=hdr)
 
-    @web.get("/archive/download/{edition}")
+    @web.api_route("/archive/download/{edition}",methods=["GET","HEAD"])
     def download_edition(edition: str,request: Request):
         return archive_response(edition,request)
 
-    @web.get("/archive/pdf/{edition}")
+    @web.api_route("/archive/pdf/{edition}",methods=["GET","HEAD"])
     def inline_pdf(edition: str,request: Request):
         return archive_response(edition,request,True)
+
+    @web.api_route("/pdfjs/{asset:path}",methods=["GET","HEAD"], include_in_schema=False)
+    def pdfjs_asset(asset: str):
+        allowed=re.fullmatch(r"(?:pdf\.min\.mjs|pdf\.worker\.min\.mjs|LICENSE|VERSION\.txt|(?:cmaps|standard_fonts|wasm|iccs)/[A-Za-z0-9_.-]{1,120})",asset)
+        p=library.public_dir/"pdfjs"/asset
+        if not allowed or p.is_symlink() or p.parent.is_symlink() or not p.is_file():
+            return private_json({"error":"Not found."},404)
+        typ="application/javascript" if asset.endswith(".mjs") else "application/wasm" if asset.endswith(".wasm") else None
+        return FileResponse(p,media_type=typ,headers={"Cache-Control":"public,max-age=86400"})
 
     @web.api_route("/{path:path}", methods=["GET","HEAD"], include_in_schema=False)
     def public_files(path: str):
@@ -542,7 +562,7 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         if not p.is_file():
             return private_json({"error":"Not found."},404)
         cache = "no-cache" if file.endswith((".html",".json")) else "public, max-age=300"
-        return FileResponse(p,headers={"Cache-Control": cache})
+        return FileResponse(p,media_type="application/javascript" if file.endswith(".mjs") else None,headers={"Cache-Control": cache})
     return web
 
 # Instantiate only when deployed/imported by ASGI server. Tests use create_app.

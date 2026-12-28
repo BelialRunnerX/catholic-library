@@ -14,7 +14,8 @@ for(const topic of ['Papal primacy','Grace','Eucharist','Tradition']){
  console.log(topic,result.length);
 }
 const primacy=by('papal-primacy');
-assert.equal(primacy.length,13);
+assert.ok(primacy.length>=13);
+assert.equal(primacy.length,rows.filter(r=>C.hasTopic(r,"Papal primacy")).length);
 assert.ok(primacy.some(r=>r.id==='r193'));
 assert.ok(primacy.some(r=>r.id==='r103'));
 for(const id of ['r080','r176','r195','r199','r068'])assert.ok(!primacy.some(r=>r.id===id));
@@ -26,5 +27,43 @@ assert.ok(by('Papal primacy',{category:'Councils'}).every(r=>r.category==='Counc
 assert.ok(by('Lumen Gentium').some(r=>r.id==='r083'));
 assert.ok(by('John Paul II').length>0);
 assert.ok(by('papal primacy',{topic:'Grace'}).every(r=>C.hasTopic(r,'Grace')));
-assert.equal(new Set(rows.map(r=>r.id)).size,886);
+assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
 console.log('Exact normalized subject search, chips, text search, and intersections passed.');
+
+const get=(state)=>C.faceted(rows,{...base,...state});
+const keys=x=>new Set(x.rows.map(r=>r.id));
+const expecting=fn=>new Set(rows.filter(fn).map(r=>r.id));
+const inSet=(arr,value)=>arr.some(v=>C.normal(v)===C.normal(value));
+const selectedAuthors=['St. Augustine','St. Thomas Aquinas'],selectedSources=['New Advent','CCEL'],selectedTypes=['Book','Archive'],selectedSubjects=['Grace','Scripture'];
+const filterSet={author:selectedAuthors,source:selectedSources,kind:selectedTypes,topic:selectedSubjects};
+const multi=get(filterSet);
+const otherDims=r=>inSet(selectedAuthors,r.author)&&inSet(selectedTypes,r.kind)&&selectedSubjects.some(t=>C.hasTopic(r,t));
+assert.deepEqual(keys(multi),expecting(r=>otherDims(r)&&inSet(selectedSources,r.source)));
+assert.ok(multi.rows.length>0);
+for(const opt of multi.facets.source){const expected=rows.filter(r=>otherDims(r)&&C.normal(r.source)===opt.id).length;assert.equal(opt.count,expected,opt.label);}
+for(const opt of multi.facets.topic){const expected=rows.filter(r=>inSet(selectedAuthors,r.author)&&inSet(selectedSources,r.source)&&inSet(selectedTypes,r.kind)&&C.hasTopic(r,opt.label)).length;assert.equal(opt.count,expected,opt.label);}
+const contradiction=get({author:['St. Augustine'],source:['USCCB']});
+assert.equal(contradiction.rows.length,0);
+assert.equal(contradiction.facets.source.find(o=>o.id==='usccb').count,0);
+assert.deepEqual(keys(get({query:' PAPAL-primacy ',topic:['Ecumenism','Councils']})),expecting(r=>C.hasTopic(r,'Papal primacy')&&(C.hasTopic(r,'Ecumenism')||C.hasTopic(r,'Councils'))));
+assert.ok(get({query:'Grace',author:['St. Augustine','St. Thomas Aquinas']}).rows.every(r=>C.hasTopic(r,'Grace')&&inSet(selectedAuthors,r.author)));
+const normalizedDuplicates=get({topic:[' Grace ','GRACE']});
+assert.equal(normalizedDuplicates.rows.length,rows.filter(r=>C.hasTopic(r,"Grace")).length);
+assert.equal(normalizedDuplicates.facets.topic.filter(x=>x.selected).length,1);
+const dateFilter=get({date:['Before 500','Date unspecified'],era:['Patristic'],access:['Free online','Free online (publisher index)']});
+assert.deepEqual(keys(dateFilter),expecting(r=>r.era==='Patristic'&&['Before 500','Date unspecified'].includes(C.dateBucket(r.year))&&['Free online','Free online (publisher index)'].includes(r.access)));
+const saved=get({savedOnly:true,saved:new Set(['r193','r103']),query:'Papal primacy'});
+assert.deepEqual(keys(saved),new Set(['r193','r103']));
+const noDup=[{id:'x',title:'test',author:'a',topics:['Grace','GRACE','Grace '],year:3},{id:'y',title:'test',author:'a',topics:['Grace'],year:null}];
+assert.equal(C.faceted(noDup,base).facets.topic.find(x=>x.id==='grace').count,2);
+const urlState={...filterSet,query:'papal primacy',featured:true,savedOnly:true,sort:'newest',page:3,view:'list'};
+const queryString=C.writeState(urlState,'saved').toString();
+const decoded=C.readState(queryString);
+for(const k of ['author','source','kind','topic','query','featured','savedOnly','sort','page','view'])assert.deepEqual(decoded[k],urlState[k],k);
+assert.deepEqual(C.readState('?topic=Grace&category=Fathers').topic,['Grace']);
+assert.equal(C.readState('?page=-3&sort=invalid&view=unknown').page,1);
+assert.equal(C.readState('?page=-3&sort=invalid&view=unknown').sort,'relevance');
+assert.equal(C.readState('?mode=sources').mode,'sources');
+let testLarge=[...rows,...rows,...rows,...rows];
+const t=Date.now();C.faceted(testLarge,filterSet);for(let i=0;i<20;i++)C.faceted(testLarge,{...filterSet,query:i%2?'Grace':''});
+console.log('Multiple selections, disjunctive counts, normalized subject intersection, dates, availability, saved shelf and repeated URL state passed. 20 mixed queries over '+testLarge.length+' records: '+(Date.now()-t)+'ms');

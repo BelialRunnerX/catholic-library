@@ -8,6 +8,7 @@ import stat
 from urllib.parse import urlsplit
 
 MAX_FILE=64*1024*1024
+MAX_PDF=128*1024*1024
 MAX_MANIFEST=2*1024*1024
 PAGE=12000
 ID=re.compile(r"[a-z0-9][a-z0-9_-]{0,79}\Z")
@@ -71,7 +72,7 @@ APPROVED_IDS={
 }
 PUBLIC_FIELDS=("edition_id","title","author","translator_editor","publication_year",
  "publication","subjects","language","format","bytes","sha256","source_item",
- "source_download","source_license","rights","rights_evidence","verified_at","reading_note","hosting_review")
+ "source_download","source_license","rights","rights_evidence","verified_at","reading_note","hosting_review","source_sha256","kind","pages")
 
 def https_url(value):
     try:
@@ -80,9 +81,11 @@ def https_url(value):
     except (TypeError,ValueError,AttributeError): return False
 
 class Archive:
-    def __init__(self,path,approved=False):
+    def __init__(self,path,approved=False,reviewed_manifest=None):
         self.path=Path(path)
         self.approved=approved
+        self.reviewed_manifest=Path(reviewed_manifest or Path(__file__).parent/"deploy/hosted-archive-manifest.json")
+        self._proofs={}
 
     def _read(self, name, limit):
         # File name never comes directly from HTTP; only known manifest and flat files.
@@ -139,6 +142,102 @@ class Archive:
                 if r["edition_id"].startswith("pg-") and ("PROJECT GUTENBERG" not in text.upper() or "LICENSE" not in text.upper()):return None
             return data
         except (OSError,ValueError,UnicodeError):return None
+
+    def approved_sources(self):
+        """Trust exactly the original editions approved and packaged with the app."""
+        try:
+            m=json.loads(self.reviewed_manifest.read_text("utf-8"))
+            return {r["edition_id"]:r for r in m["records"] if r["edition_id"] in APPROVED_IDS}
+        except (OSError,ValueError,KeyError,TypeError):return {}
+
+    def checked(self,r):
+        """Cache only verification proof on a read-only mount; never cache book bytes."""
+        try:
+            path=self.path/r["file"]
+            if path.is_symlink() or path.parent.is_symlink():return False
+            st=path.stat()
+            sig=(st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns,r["sha256"])
+            key=r["file"]
+            if self._proofs.get(key)==sig:return True
+            if self.verified(r) is None:return False
+            self._proofs[key]=sig
+            return True
+        except (OSError,ValueError):return False
+
+    def pdf_records(self):
+        if not self.approved:return {}
+        approved=self.approved_sources()
+        originals={}
+        for eid,r in self.records().items():
+            trusted=approved.get(eid)
+            if not trusted or any(r.get(k)!=trusted.get(k) for k in ("sha256","bytes","format","file","source_item","source_download","title","publication_year","rights")):continue
+            if self.checked(r):originals[eid]=r
+        candidates={}
+        try:
+            doc=json.loads(self._read("pdf-manifest.json",MAX_MANIFEST))
+            if doc.get("schema")==1 and isinstance(doc.get("records"),list):
+                for p in doc["records"]:
+                    if not isinstance(p,dict):continue
+                    eid=p.get("edition_id")
+                    if not isinstance(eid,str) or eid not in originals or eid in candidates:continue
+                    r=originals[eid]
+                    if p.get("format")!="pdf" or p.get("media_type")!="application/pdf" or p.get("source_sha256")!=r["sha256"]:continue
+                    kind=p.get("kind")
+                    if kind=="original-scan":
+                        if r["format"]!="pdf" or p.get("file")!=r["file"] or p.get("sha256")!=r["sha256"] or p.get("bytes")!=r["bytes"]:continue
+                    elif kind=="typeset-historical-text":
+                        if r["format"]!="txt" or p.get("file")!=f"pdfs/{eid}.pdf":continue
+                    else:continue
+                    n=p.get("bytes");h=p.get("sha256");pages=p.get("pages");note=p.get("reading_note")
+                    if type(n) is not int or not 0<n<=MAX_PDF or not isinstance(h,str) or not SHA.fullmatch(h):continue
+                    if type(pages) is not int or not 0<pages<=10000 or not isinstance(note,str) or not 0<len(note)<=1200:continue
+                    c={**r,"file":p["file"],"format":"pdf","media_type":"application/pdf","bytes":n,"sha256":h,
+                       "source_sha256":r["sha256"],"kind":kind,"pages":pages,
+                       "reading_note":note}
+                    if self.checked(c):candidates[eid]=c
+        except (OSError,ValueError,KeyError,TypeError,AttributeError):
+            pass
+        # Preserve actual vetted scans even when conversion manifest is missing.
+        for eid,r in originals.items():
+            if r["format"]=="pdf" and eid not in candidates:
+                candidates[eid]={**r,"source_sha256":r["sha256"],"kind":"original-scan","pages":None,
+                    "reading_note":"Original historical scan. Preserves source pages and print pagination."}
+        return candidates
+
+    def pdf_list(self):
+        return [self.metadata(r) for r in self.pdf_records().values()]
+
+    def pdf_record(self,eid):
+        if not isinstance(eid,str) or not ID.fullmatch(eid):return None
+        return self.pdf_records().get(eid)
+
+    def opened_pdf(self,eid):
+        """Open the exact validated immutable file; range serving reads only requested bytes."""
+        r=self.pdf_record(eid)
+        if not r:return None
+        p=self.path/r["file"]
+        fd=None
+        try:
+            if self.path.is_symlink() or p.parent.is_symlink() or p.is_symlink():return None
+            fd=os.open(p,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK)
+            st=os.fstat(fd)
+            sig=(st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns,r["sha256"])
+            if not stat.S_ISREG(st.st_mode) or st.st_size!=r["bytes"] or self._proofs.get(r["file"])!=sig:
+                return None
+            f=os.fdopen(fd,"rb")
+            fd=None
+            return r,f
+        except OSError:return None
+        finally:
+            if fd is not None:os.close(fd)
+
+    def pdf_get(self,eid):
+        if not isinstance(eid,str) or not ID.fullmatch(eid):return None
+        r=self.pdf_record(eid)
+        if not r:return None
+        data=self.verified(r)
+        if data is None:return None
+        return r,data
 
     def metadata(self,r):
         out={k:r.get(k) for k in PUBLIC_FIELDS}

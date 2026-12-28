@@ -7,3 +7,7 @@ __pycache__/
 *.sqlite3-shm
 .venv/
 *.tgz
+
+# Generated from checked-in pinned vendor bundle
+/public/pdfjs/
+/deploy/fonts/
