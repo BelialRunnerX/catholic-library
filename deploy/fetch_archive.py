@@ -18,7 +18,8 @@ from reading_room import APPROVED_IDS, ID, SHA, MIMES, MAX_FILE, Archive
 
 MANIFEST=Path(__file__).with_name("hosted-archive-manifest.json")
 HOSTS={"gutenberg.pglaf.org","www.gutenberg.org","gutenberg.org","archive.org","www.archive.org"}
-IA_CDN=re.compile(r"ia\d{4,8}(?:\.[a-z]{2,5})?\.archive\.org\Z")
+# Internet Archive redirects reviewed items to both iaNNNN and dnNNNN storage hosts.
+IA_CDN=re.compile(r"(?:ia|dn)\d{4,8}(?:\.[a-z]{2,5})?\.archive\.org\Z")
 
 def validate_url(url):
     p=urlsplit(url)
