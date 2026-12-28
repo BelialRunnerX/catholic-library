@@ -7116,11 +7116,707 @@
         "ext-a9e87e63e481f1cb"
       ],
       "catalogue_subjects": []
+    },
+    {
+      "edition_id": "ia-genuineepistlesofshe00wake",
+      "catalogue_id": "ext-16182de210a8b065",
+      "source_identifier": "genuineepistlesofshe00wake",
+      "title": "The Genuine Epistles of the Apostolical Fathers — 1799 Manchester Edition",
+      "author": "Apostolic Fathers (historical collection)",
+      "publication_year": 1799,
+      "publication": "Manchester : Printed at the Office of W. Shelmerdine",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apostolic Fathers",
+        "Clement of Rome",
+        "Ignatius of Antioch",
+        "Polycarp"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/genuineepistlesofshe00wake",
+      "metadata_url": "https://archive.org/metadata/genuineepistlesofshe00wake",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1799, Manchester : Printed at the Office of W. Shelmerdine, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF genuineepistlesofshe00wake.pdf (27283540 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title p3 identifies collected Apostolic Fathers, William Wake, Manchester W. Shelmerdine 1799; contents pp10–11 and historic Anglican editorial preface.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/genuineepistlesofshe00wake/genuineepistlesofshe00wake.pdf",
+      "source_file": {
+        "name": "genuineepistlesofshe00wake.pdf",
+        "format": "Text PDF",
+        "size": "27283540",
+        "sha1": "fb5c3b0003196a70a8385145ca06f0c797eca8e2",
+        "md5": "f17ef0e564aaa163f1e1e0aa1e43dc31"
+      },
+      "source_facts": {
+        "identifier": "genuineepistlesofshe00wake",
+        "title": "The genuine epistles of the Apostical Fathers, St. Barnabas, St. Ignatius, St. Clement, St. Polycarp, the Shepherd of Hermas, and the martyrdoms of St. Ignatius and St. Polycarp : Written by those who were present at their sufferings ...",
+        "creator": "Wake, William, 1657-1737",
+        "date": "1799",
+        "publisher": "Manchester : Printed at the Office of W. Shelmerdine",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "253 p. ; 22 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "356"
+      },
+      "source_bytes": 27283540,
+      "source_sha1": "fb5c3b0003196a70a8385145ca06f0c797eca8e2",
+      "source_md5": "f17ef0e564aaa163f1e1e0aa1e43dc31",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "genuineepistlesofshe00wake.pdf",
+        "format": "Text PDF",
+        "size": "27283540",
+        "sha1": "fb5c3b0003196a70a8385145ca06f0c797eca8e2",
+        "md5": "f17ef0e564aaa163f1e1e0aa1e43dc31"
+      },
+      "verified_at": "2026-12-28T14:00:00Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF347 printed p253 concludes FINIS; 352 pages vs356 source images. Historical attribution and editorial perspective as printed.",
+      "translator_editor": "William Wake, Archbishop of Canterbury, English translation and introductory discourse",
+      "file": "files/ia-genuineepistlesofshe00wake.pdf",
+      "bytes": 27283540,
+      "sha256": "705f75d0c135e6c71a38050cff278c64c2d3f82d476686d31feb9211df9a2f2c",
+      "source_validation": {
+        "pages": 352,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 352,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-16182de210a8b065"
+      ]
+    },
+    {
+      "edition_id": "ia-stbasilgreatstud00claruoft",
+      "catalogue_id": "ext-a949e9a7c28d7557",
+      "source_identifier": "stbasilgreatstud00claruoft",
+      "title": "St. Basil the Great: A Study in Monasticism",
+      "author": "W. K. Lowther Clarke",
+      "publication_year": 1913,
+      "publication": "Cambridge : Cambridge University Press",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Basil the Great",
+        "Monasticism",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/stbasilgreatstud00claruoft",
+      "metadata_url": "https://archive.org/metadata/stbasilgreatstud00claruoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1913, Cambridge : Cambridge University Press, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF stbasilgreatstud00claruoft.pdf (13144049 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title p7 names W. K. Lowther Clarke, rector of Cavendish, Cambridge University Press 1913.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/stbasilgreatstud00claruoft/stbasilgreatstud00claruoft.pdf",
+      "source_file": {
+        "name": "stbasilgreatstud00claruoft.pdf",
+        "format": "Text PDF",
+        "size": "13144049",
+        "sha1": "1d85bd09dc58158816ee9d1d3cb1f2c6e48e9d2a",
+        "md5": "aabaeb6c24a0f1c80354c59f1195c24f"
+      },
+      "source_facts": {
+        "identifier": "stbasilgreatstud00claruoft",
+        "title": "St. Basil the Great : a study in monasticism",
+        "creator": "Clarke, W. K. Lowther (William Kemp Lowther), b. 1879",
+        "date": "1913",
+        "publisher": "Cambridge : Cambridge University Press",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references (p. 169-170) and indexes",
+          "26 27 28 31"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "200"
+      },
+      "source_bytes": 13144049,
+      "source_sha1": "1d85bd09dc58158816ee9d1d3cb1f2c6e48e9d2a",
+      "source_md5": "aabaeb6c24a0f1c80354c59f1195c24f",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "stbasilgreatstud00claruoft.pdf",
+        "format": "Text PDF",
+        "size": "13144049",
+        "sha1": "1d85bd09dc58158816ee9d1d3cb1f2c6e48e9d2a",
+        "md5": "aabaeb6c24a0f1c80354c59f1195c24f"
+      },
+      "verified_at": "2026-12-28T14:00:01Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF192 printed p176 ends index of ancient authors and Cambridge printer colophon; 196 pages vs200 source images.",
+      "translator_editor": "Author; English historical study by an Anglican clergyman",
+      "file": "files/ia-stbasilgreatstud00claruoft.pdf",
+      "bytes": 13144049,
+      "sha256": "a461e50d579c6ca5b5b3838f694cd3d7cdd2a16fd68daf0836ac23b273d79e60",
+      "source_validation": {
+        "pages": 196,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 196,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-a949e9a7c28d7557"
+      ]
+    },
+    {
+      "edition_id": "ia-earlychristianbo00ferruoft",
+      "catalogue_id": "ext-a0d538eac663d0ac",
+      "source_identifier": "earlychristianbo00ferruoft",
+      "title": "The Early Christian Books: A Short Introduction to Christian Literature to the Middle of the Second Century",
+      "author": "William John Ferrar",
+      "publication_year": 1919,
+      "publication": "London, S.P.C.K.",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Early Christianity",
+        "Christian literature",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/earlychristianbo00ferruoft",
+      "metadata_url": "https://archive.org/metadata/earlychristianbo00ferruoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1919, London, S.P.C.K., Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF earlychristianbo00ferruoft.pdf (7989257 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title p7 names William John Ferrar, Anglican vicar, SPCK London and Macmillan New York, 1919.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/earlychristianbo00ferruoft/earlychristianbo00ferruoft.pdf",
+      "source_file": {
+        "name": "earlychristianbo00ferruoft.pdf",
+        "format": "Text PDF",
+        "size": "7989257",
+        "sha1": "68c7631c6b0beab408a9f5e482523e101ef5773b",
+        "md5": "6220ee3212a3bcb013c611d637f7be0f"
+      },
+      "source_facts": {
+        "identifier": "earlychristianbo00ferruoft",
+        "title": "The early Christian books, a short introduction to Christian literature to the middle of the Second Century",
+        "creator": "Ferrar, William John, b. 1868",
+        "date": "1919",
+        "publisher": "London, S.P.C.K.",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "156"
+      },
+      "source_bytes": 7989257,
+      "source_sha1": "68c7631c6b0beab408a9f5e482523e101ef5773b",
+      "source_md5": "6220ee3212a3bcb013c611d637f7be0f",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "earlychristianbo00ferruoft.pdf",
+        "format": "Text PDF",
+        "size": "7989257",
+        "sha1": "68c7631c6b0beab408a9f5e482523e101ef5773b",
+        "md5": "6220ee3212a3bcb013c611d637f7be0f"
+      },
+      "verified_at": "2026-12-28T14:00:01Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF132 printed p108 ends alphabetical index and Aberdeen printer colophon; historical publisher advertisements follow; 152 pages vs156 source images.",
+      "translator_editor": "Author; foreword by the Bishop of London",
+      "file": "files/ia-earlychristianbo00ferruoft.pdf",
+      "bytes": 7989257,
+      "sha256": "df6286686694f73233f56496af8faf27612fe2cbf68822f138361ef8f69d0bc2",
+      "source_validation": {
+        "pages": 152,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 152,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-a0d538eac663d0ac"
+      ]
+    },
+    {
+      "edition_id": "ia-firstsuccessorso00unknuoft",
+      "catalogue_id": "ext-57d09d210eaa41dc",
+      "source_identifier": "firstsuccessorso00unknuoft",
+      "title": "First Successors of the Holy Apostles in the Christian Church: Memorials and Writings",
+      "author": "G. M. H. (compiler)",
+      "publication_year": 1885,
+      "publication": "London : W. Smith (late Mozley & Smith)",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apostolic Fathers",
+        "Church history",
+        "Didache"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/firstsuccessorso00unknuoft",
+      "metadata_url": "https://archive.org/metadata/firstsuccessorso00unknuoft",
+      "source_collection": [
+        "trinitycollege",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1885, London : W. Smith (late Mozley & Smith), Trinity College - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF firstsuccessorso00unknuoft.pdf (11166743 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title p7 names G. M. H. as compiler, Walter Smith London 1885. Contents p11–12 distinguishes memoirs and excerpts, not complete original texts.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/firstsuccessorso00unknuoft/firstsuccessorso00unknuoft.pdf",
+      "source_file": {
+        "name": "firstsuccessorso00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "11166743",
+        "sha1": "7fed89dc6558f7cb45c2a924f239a16550062815",
+        "md5": "0ea17ffc41d1313a644113aff8506dd9"
+      },
+      "source_facts": {
+        "identifier": "firstsuccessorso00unknuoft",
+        "title": "First successors of the holy apostles in the Christian church : memorials and writings",
+        "creator": "G.M.H",
+        "date": "1885",
+        "publisher": "London : W. Smith (late Mozley & Smith)",
+        "contributor": "Trinity College - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "viii, 256 p",
+          "\"A series of sketches of the lives of the Fathers of the early Christian Church, with extracts form their writings.\" - Cf. Introd",
+          "\"Errata\" slip tipped in at p. [1]"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "278"
+      },
+      "source_bytes": 11166743,
+      "source_sha1": "7fed89dc6558f7cb45c2a924f239a16550062815",
+      "source_md5": "0ea17ffc41d1313a644113aff8506dd9",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "firstsuccessorso00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "11166743",
+        "sha1": "7fed89dc6558f7cb45c2a924f239a16550062815",
+        "md5": "0ea17ffc41d1313a644113aff8506dd9"
+      },
+      "verified_at": "2026-12-28T14:00:02Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF270 printed p256 concludes Didache XVI and printer colophon; 274 pages vs278 source images. Historical anthology, not critical edition.",
+      "translator_editor": "Historical English anthology, compiler initials as printed",
+      "file": "files/ia-firstsuccessorso00unknuoft.pdf",
+      "bytes": 11166743,
+      "sha256": "f7fd97bfba8e229f3a3259605abaa78540a845836cc60291f63ec8af412bda9c",
+      "source_validation": {
+        "pages": 274,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 274,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-57d09d210eaa41dc"
+      ]
+    },
+    {
+      "edition_id": "ia-eusebiuspamphilu00euseuoft",
+      "catalogue_id": "ext-b0d35f21f2dfd6eb",
+      "source_identifier": "eusebiuspamphilu00euseuoft",
+      "title": "The Ecclesiastical History of Eusebius Pamphilus — Ninth Edition",
+      "author": "Eusebius of Caesarea",
+      "publication_year": 1850,
+      "publication": "New York : Stanford & Swords",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Nicaea"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/eusebiuspamphilu00euseuoft",
+      "metadata_url": "https://archive.org/metadata/eusebiuspamphilu00euseuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1850, New York : Stanford & Swords, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF eusebiuspamphilu00euseuoft.pdf (44789028 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Visual title p9 identifies ninth edition, Cruse translation, Boyle's appended account of Nicaea, Stanford & Swords New York 1850; p10 copyright 1833.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/eusebiuspamphilu00euseuoft/eusebiuspamphilu00euseuoft.pdf",
+      "source_file": {
+        "name": "eusebiuspamphilu00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "44789028",
+        "sha1": "c2f3474a3a09f19870df49edfea1716087bf5a32",
+        "md5": "4b163e67028dcff3ea2712631f441f6a"
+      },
+      "source_facts": {
+        "identifier": "eusebiuspamphilu00euseuoft",
+        "title": "The ecclesiastical history of Eusebius Pamphilus, Bishop of Cesarea in Palestine",
+        "creator": "Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340",
+        "date": "1850",
+        "publisher": "New York : Stanford & Swords",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xxxviii, 480, 59 p",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "566"
+      },
+      "source_bytes": 44789028,
+      "source_sha1": "c2f3474a3a09f19870df49edfea1716087bf5a32",
+      "source_md5": "4b163e67028dcff3ea2712631f441f6a",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "eusebiuspamphilu00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "44789028",
+        "sha1": "c2f3474a3a09f19870df49edfea1716087bf5a32",
+        "md5": "4b163e67028dcff3ea2712631f441f6a"
+      },
+      "verified_at": "2026-12-28T14:00:03Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF555 printed p59 finishes Boyle's historical view of the Council of Nicaea; 562 pages vs566 source images, complete appended account and library end matter.",
+      "translator_editor": "Christian Frederick Cruse, D.D., English translation and introduction; Isaac Boyle, D.D., historical view of the Council of Nicaea",
+      "file": "files/ia-eusebiuspamphilu00euseuoft.pdf",
+      "bytes": 44789028,
+      "sha256": "f8c14feb2ac3aff9a02bd1bb036761ddb1dbaeac301fc0ae70bf052bd1585596",
+      "source_validation": {
+        "pages": 562,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 562,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-b0d35f21f2dfd6eb"
+      ]
+    },
+    {
+      "edition_id": "ia-homiliesofsjacts01johnuoft",
+      "catalogue_id": "ext-0bd884b8742ede91",
+      "source_identifier": "homiliesofsjacts01johnuoft",
+      "title": "Homilies of St. John Chrysostom on the Acts of the Apostles — Parts I and II, 1851–1852",
+      "author": "St. John Chrysostom",
+      "publication_year": 1851,
+      "publication": "Oxford : J. H. Parker",
+      "volume": "1",
+      "subjects": [
+        "Patristics",
+        "Acts of the Apostles",
+        "Scripture commentary",
+        "Homilies"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/homiliesofsjacts01johnuoft",
+      "metadata_url": "https://archive.org/metadata/homiliesofsjacts01johnuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1851, Oxford : J. H. Parker, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF homiliesofsjacts01johnuoft.pdf (32880486 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Visual p11 actual part I homilies I–XXVIII, Oxford John Henry Parker 1851; visual p423 part II homilies XXIX–LV, 1852. Two parts in one PDF; source item metadata lists 1851.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/homiliesofsjacts01johnuoft/homiliesofsjacts01johnuoft.pdf",
+      "source_file": {
+        "name": "homiliesofsjacts01johnuoft.pdf",
+        "format": "Text PDF",
+        "size": "32880486",
+        "sha1": "c78351b1a9a61c9d5635ccaeaec04b75d9a52a3c",
+        "md5": "4d2008b42bdd526ffbbececa29b97f9d"
+      },
+      "source_facts": {
+        "identifier": "homiliesofsjacts01johnuoft",
+        "title": "The homilies of S. John Chrysostom on the Acts of the Apostles",
+        "creator": "John Chrysostom, Saint, d. 407",
+        "date": "1851-1852",
+        "publisher": "Oxford : J. H. Parker",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "28 31",
+        "volume": "1",
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "300",
+        "imagecount": "794"
+      },
+      "source_bytes": 32880486,
+      "source_sha1": "c78351b1a9a61c9d5635ccaeaec04b75d9a52a3c",
+      "source_md5": "4d2008b42bdd526ffbbececa29b97f9d",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "homiliesofsjacts01johnuoft.pdf",
+        "format": "Text PDF",
+        "size": "32880486",
+        "sha1": "c78351b1a9a61c9d5635ccaeaec04b75d9a52a3c",
+        "md5": "4d2008b42bdd526ffbbececa29b97f9d"
+      },
+      "verified_at": "2026-12-28T14:00:04Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF784 printed p740 ends alphabetical index at Z, THE END, Baxter Oxford colophon; 790 pages vs794 source images. Both parts included, not just part I as source item volume field implies.",
+      "translator_editor": "Library of the Fathers, translated by members of the English Church; notes and indices",
+      "file": "files/ia-homiliesofsjacts01johnuoft.pdf",
+      "bytes": 32880486,
+      "sha256": "95c0a048573d8d121341f2424ee7c92496b5af9b165ac6aee809b34628ea7df2",
+      "source_validation": {
+        "pages": 790,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 790,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-0bd884b8742ede91"
+      ]
+    },
+    {
+      "edition_id": "ia-illustrativechur00gwatuoft",
+      "catalogue_id": "ext-7e106548880d5b83",
+      "source_identifier": "illustrativechur00gwatuoft",
+      "title": "Selections from Early Writers Illustrative of Church History to the Time of Constantine",
+      "author": "Henry Melvill Gwatkin",
+      "publication_year": 1897,
+      "publication": "London : Macmillan",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Early Christianity"
+      ],
+      "language": "grc-la-en",
+      "source_item": "https://archive.org/details/illustrativechur00gwatuoft",
+      "metadata_url": "https://archive.org/metadata/illustrativechur00gwatuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1897, London : Macmillan, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF illustrativechur00gwatuoft.pdf (16062594 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Visual p7 names Henry Melvill Gwatkin, Dixie Professor of Ecclesiastical History, Macmillan London/New York 1897; p9 second-edition preface.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/illustrativechur00gwatuoft/illustrativechur00gwatuoft.pdf",
+      "source_file": {
+        "name": "illustrativechur00gwatuoft.pdf",
+        "format": "Text PDF",
+        "size": "16062594",
+        "sha1": "a6be40c2a9a8c3eafc32f9cd16be329af6d99852",
+        "md5": "48d3db73f44f27950d22294f9a509ba5"
+      },
+      "source_facts": {
+        "identifier": "illustrativechur00gwatuoft",
+        "title": "Selections from early writers illustrative of church history to the time of Constantine",
+        "creator": "Gwatkin, Henry Melvill, 1844-1916",
+        "date": "1897",
+        "publisher": "London : Macmillan",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xx, 194 p",
+          "Greek and Latin with English translation on opposite pages",
+          "\"First edition, 1893, reprinted with additions and corrections, 1897, 1902.\""
+        ],
+        "volume": null,
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "500",
+        "imagecount": "228"
+      },
+      "source_bytes": 16062594,
+      "source_sha1": "a6be40c2a9a8c3eafc32f9cd16be329af6d99852",
+      "source_md5": "48d3db73f44f27950d22294f9a509ba5",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "illustrativechur00gwatuoft.pdf",
+        "format": "Text PDF",
+        "size": "16062594",
+        "sha1": "a6be40c2a9a8c3eafc32f9cd16be329af6d99852",
+        "md5": "48d3db73f44f27950d22294f9a509ba5"
+      },
+      "verified_at": "2026-12-28T14:00:05Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF218 printed p194 ends index, THE END and Oxford printer colophon; 224 pages vs228 source images. Original-language selections and translations, not complete individual works.",
+      "translator_editor": "Compiler and translator; Greek and Latin with facing English translations",
+      "file": "files/ia-illustrativechur00gwatuoft.pdf",
+      "bytes": 16062594,
+      "sha256": "1be4bb6d4bb4e07a6d27ba9d8932f831b56c0af27b51c8504b105a1c4551f170",
+      "source_validation": {
+        "pages": 224,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 224,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-7e106548880d5b83"
+      ]
+    },
+    {
+      "edition_id": "ia-postnicenegreekf00jack",
+      "catalogue_id": "ext-d9e9c2165a2b7a81",
+      "source_identifier": "postnicenegreekf00jack",
+      "title": "The Post-Nicene Greek Fathers",
+      "author": "George A. Jackson",
+      "publication_year": 1883,
+      "publication": "New York : D. Appleton and Co.",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Christian literature"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/postnicenegreekf00jack",
+      "metadata_url": "https://archive.org/metadata/postnicenegreekf00jack",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1883, New York : D. Appleton and Co., Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF postnicenegreekf00jack.pdf (10012411 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Visual p7 names Rev. George A. Jackson and editor George P. Fisher, D. Appleton New York 1883; p8 copyright 1883.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/postnicenegreekf00jack/postnicenegreekf00jack.pdf",
+      "source_file": {
+        "name": "postnicenegreekf00jack.pdf",
+        "format": "Text PDF",
+        "size": "10012411",
+        "sha1": "f4cb717730acf24158ff8250e60f34692d0b3d52",
+        "md5": "8c8c73a6b0006dc58674c2c0372fa376"
+      },
+      "source_facts": {
+        "identifier": "postnicenegreekf00jack",
+        "title": "The post-Nicene Greek fathers",
+        "creator": "Jackson, George Anson, 1846-1907",
+        "date": "1883",
+        "publisher": "New York : D. Appleton and Co.",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "224 p. ; 16 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "234"
+      },
+      "source_bytes": 10012411,
+      "source_sha1": "f4cb717730acf24158ff8250e60f34692d0b3d52",
+      "source_md5": "8c8c73a6b0006dc58674c2c0372fa376",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "postnicenegreekf00jack.pdf",
+        "format": "Text PDF",
+        "size": "10012411",
+        "sha1": "f4cb717730acf24158ff8250e60f34692d0b3d52",
+        "md5": "8c8c73a6b0006dc58674c2c0372fa376"
+      },
+      "verified_at": "2026-12-28T14:00:05Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF226 printed p224 ends hymn quotation and THE END; 230 pages vs234 source images. Historical primer and selected excerpts, not a collection of complete original texts.",
+      "translator_editor": "Author; Early Christian Literature Primers, edited by George P. Fisher",
+      "file": "files/ia-postnicenegreekf00jack.pdf",
+      "bytes": 10012411,
+      "sha256": "8f175b6ba21f6fba7b8b4fb517e17f8021695ed1555affa02f04250654419512",
+      "source_validation": {
+        "pages": 230,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 230,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-d9e9c2165a2b7a81"
+      ]
     }
   ],
   "summary": {
     "approved_count": 99,
     "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
-  "count": 80
+  "count": 107
 }
