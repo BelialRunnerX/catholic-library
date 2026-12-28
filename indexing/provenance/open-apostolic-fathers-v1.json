@@ -1,0 +1,167 @@
+[
+  {
+    "work": "001-i_clement",
+    "title": "The First Epistle of Clement",
+    "url": "https://jtauber.github.io/apostolic-fathers/001-i_clement.html",
+    "live_sha256": "d6b51a9fda16c9695c736aad3c8c6cd888d91ad145eba319be931ed5e362ea16",
+    "pinned_html_sha256": "7da3e2c959909cd02819cc675d24f1cb82b1b5fcb0ef14c119f1a2ff36654dfc",
+    "pinned_text_sha256": "2e3a191d7b90a76a5bd916826d1152ec7aa36c1057fec7b914bbcda9753a5b22",
+    "text_bytes": 126674,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "002-ii_clement",
+    "title": "The Second Epistle of Clement",
+    "url": "https://jtauber.github.io/apostolic-fathers/002-ii_clement.html",
+    "live_sha256": "61bffa33bcd83ff1fdcf5cc081136d551308d1777d59528675d1d8b0d5fcb769",
+    "pinned_html_sha256": "f2902dd397f91818734a19a100e4f734b03e6a107e8014dd44ff60c9750beaec",
+    "pinned_text_sha256": "8c053de290b7d1f65fd328cf95a8dd60645d8c49427b01ad82413052840dafaf",
+    "text_bytes": 37167,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "003-ignatius-ephesians",
+    "title": "Ignatius to the Ephesians",
+    "url": "https://jtauber.github.io/apostolic-fathers/003-ignatius-ephesians.html",
+    "live_sha256": "473199f15382cd8e29a9982b0979e58a4d72acd9aa4bdeab4cc79c2280b7666b",
+    "pinned_html_sha256": "97997ae8aedfada00d997e6bdf4fea1128ce8860ab7950dd00e5eec32ebcd728",
+    "pinned_text_sha256": "d2aaeaf80f25482605ce9be17ded2321dbbd9da2e32a74107062ee3ab46848f9",
+    "text_bytes": 21996,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "004-ignatius-magnesians",
+    "title": "Ignatius to the Magnesians",
+    "url": "https://jtauber.github.io/apostolic-fathers/004-ignatius-magnesians.html",
+    "live_sha256": "98791593812a0884ec62714bb0e710309bbf0bd2cc7238bc79c070668169d107",
+    "pinned_html_sha256": "e2ab0620e74d2cd271b2a61d125457e0f0ff9a4c43eef3ae6944bae98203bf38",
+    "pinned_text_sha256": "45b9a41645cd5915884d94ec64effbee7f2e2b09f15510f1848b67fa3702ffc9",
+    "text_bytes": 13204,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "005-ignatius-trallians",
+    "title": "Ignatius to the Trallians",
+    "url": "https://jtauber.github.io/apostolic-fathers/005-ignatius-trallians.html",
+    "live_sha256": "b53ca206c1a501c15d4b5283b5212ba3ea8bf33c2fc3abddd202046dc743a22e",
+    "pinned_html_sha256": "e86a97558f13b5e7857f1177b1cc1d8a65c9f446b4720998dda07021e98f45ec",
+    "pinned_text_sha256": "5061d64b52afd3f686aad803f6e5614af058d143ec3f88a1cc39517e1273335a",
+    "text_bytes": 11814,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "006-ignatius-romans",
+    "title": "Ignatius to the Romans",
+    "url": "https://jtauber.github.io/apostolic-fathers/006-ignatius-romans.html",
+    "live_sha256": "41bff7272b352ee141a00f3bc46e623388d1758d7cc59fb528e436575a8ddf6f",
+    "pinned_html_sha256": "478910ef166d8871bedc8a3d8145aff55661b7de823fc6b921020017fb0c1460",
+    "pinned_text_sha256": "3a239c567d79a7ece104b0c5161a8e4fe81c39ef472a51c36ad22b2d0faad567",
+    "text_bytes": 12754,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "007-ignatius-philadelphians",
+    "title": "Ignatius to the Philadelphians",
+    "url": "https://jtauber.github.io/apostolic-fathers/007-ignatius-philadelphians.html",
+    "live_sha256": "9d8c1e9362e399d92da96705b01c9a70d4be86633d7b4db11774d028491eb304",
+    "pinned_html_sha256": "b3e6ae29636f6aa572546eaf66dfab3bb49a7f25c3578c4290ffa2b4df3f5d72",
+    "pinned_text_sha256": "da6fec6e67c5b4ee9905bf435753dacbf654ff75bbee973837e9d32cea06847d",
+    "text_bytes": 12680,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "008-ignatius-smyrnaeans",
+    "title": "Ignatius to the Smyrnaeans",
+    "url": "https://jtauber.github.io/apostolic-fathers/008-ignatius-smyrnaeans.html",
+    "live_sha256": "25c7d47bdb98d5c581af669861c15da0a03ffc42408d6508978b58c15d6dbd80",
+    "pinned_html_sha256": "fae02a980ed026eaa1fbb55fbb7fc41022e35d6fc062b9e2dc0166567320ee33",
+    "pinned_text_sha256": "b7f902513a43aae27f9d87953ce38126c81e915fc3b5b857c38079382d28974b",
+    "text_bytes": 14278,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "009-ignatius-polycarp",
+    "title": "Ignatius to Polycarp",
+    "url": "https://jtauber.github.io/apostolic-fathers/009-ignatius-polycarp.html",
+    "live_sha256": "410286b50a85bd41f7f946650434af1bae7db939bc939db7f58e7d01aabc61be",
+    "pinned_html_sha256": "c14566cd8a2dec86cb3c12b33fbd79aef2083a573a1d9452ff81f26f06ad1a73",
+    "pinned_text_sha256": "20889fd56c3614385ec9dda28427a312df4e17dc230717ba32f7de4f84587cb8",
+    "text_bytes": 9983,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "010-polycarp-philippians",
+    "title": "Polycarp to the Philippians",
+    "url": "https://jtauber.github.io/apostolic-fathers/010-polycarp-philippians.html",
+    "live_sha256": "7938fdcd6c2c5aea87e075de3febd798882ba76a2397f6741a549eea0d501433",
+    "pinned_html_sha256": "9478a3815538e44b54e53a191b2a9392f046c884f32071d32487499ddf0761e9",
+    "pinned_text_sha256": "fc12a81d9fa541ecd79e447f30243c96023467c0fa9ab3a648ef0f72c1105a2e",
+    "text_bytes": 17683,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "011-didache",
+    "title": "The Didache",
+    "url": "https://jtauber.github.io/apostolic-fathers/011-didache.html",
+    "live_sha256": "b07e538952a2bb06e04da0195070ee5dd31ee446d696a261e507e569948c872f",
+    "pinned_html_sha256": "ab4da59a2f83d1e75a48a2f6dbe61f65458eca739611de0855d799d5d9836838",
+    "pinned_text_sha256": "f44febe3572b110197e24b9598facbacf4e3422fd529da263a3c145c6d0a51fe",
+    "text_bytes": 26975,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "012-barnabas",
+    "title": "The Epistle of Barnabas",
+    "url": "https://jtauber.github.io/apostolic-fathers/012-barnabas.html",
+    "live_sha256": "c3ae50b31cf22ff1823c58f62fe93261815e3197aa0ec6612bd18159fd205603",
+    "pinned_html_sha256": "ad4106293fbb49b697ab08bb93da787ea16c00d307eceb6d9a86299d8f1e0e38",
+    "pinned_text_sha256": "cca51c5f5ed600e72bb7d750aad96091c31224df33c3b63ae0c0d06ddf27e2d8",
+    "text_bytes": 82142,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "013-shepherd",
+    "title": "The Shepherd of Hermas",
+    "url": "https://jtauber.github.io/apostolic-fathers/013-shepherd.html",
+    "live_sha256": "04764abb8f601edb916af0739a12a31c912672a3909a77c279501ddb2e0130c4",
+    "pinned_html_sha256": "54baaf79d95661cfda568c9a5b379af5357080204b7a266a9e722b0f2a515806",
+    "pinned_text_sha256": "d4db4e12c35aeb62c77bd736f253898ebecf9f6bf7c6c1b7eb58c73501735424",
+    "text_bytes": 344492,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "014-martyrdom",
+    "title": "The Martyrdom of Polycarp",
+    "url": "https://jtauber.github.io/apostolic-fathers/014-martyrdom.html",
+    "live_sha256": "0a2ecd198203820b7682cf1fde7cd2d6812e965c85032b0c09c274301da913af",
+    "pinned_html_sha256": "7affd168da5e2173c5f5720eba30f7d1471eba7d53e86bd965bd41f567ea562f",
+    "pinned_text_sha256": "704d0e064a16896d87a300bc22dbcbf87870e69addf51ed4e288f45499501d63",
+    "text_bytes": 34060,
+    "matching_visible_text": false,
+    "matching_html": false
+  },
+  {
+    "work": "015-diognetus",
+    "title": "The Epistle to Diognetus",
+    "url": "https://jtauber.github.io/apostolic-fathers/015-diognetus.html",
+    "live_sha256": "987ab42fa00d78569cf55ea908a7dafeaf8142c4eb4c6d3f1f8640e2754d55a9",
+    "pinned_html_sha256": "6c0e7d925278d83ffaf416bfd2ababe5a319fe0569110e92e4fcf7f27bc1b037",
+    "pinned_text_sha256": "553124dac888a6aaf8bc0aeb6ccb7843e2b6176686460f71f3133a74482f2db1",
+    "text_bytes": 33597,
+    "matching_visible_text": false,
+    "matching_html": false
+  }
+]
