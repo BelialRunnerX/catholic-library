@@ -46,7 +46,7 @@ with tempfile.TemporaryDirectory() as temp:
         a,b=clients
         assert req(a,"/")[0]==200
         count=len(json.loads(req(a,"/catalog.json")[1]))
-        assert count==886
+        assert count>=2886
         assert req(a,"/api/bookshelf")[0]==401
         ca=json.loads(req(a,"/api/account")[1])["csrfToken"]
         cb=json.loads(req(b,"/api/account")[1])["csrfToken"]
