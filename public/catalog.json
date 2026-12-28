@@ -54032,39 +54032,35 @@
   },
   {
     "id": "ext-9eb6eec3f2b82fc6",
-    "title": "The homilies of S. John Chrysostom on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
-    "author": "John Chrysostom, Saint, d. 407",
-    "category": "Spirituality",
+    "title": "Homilies on the Epistles to Timothy, Titus, and Philemon (1843)",
+    "author": "John Chrysostom",
+    "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Patristic",
-    "authority": "Historical primary text",
-    "url": "https://archive.org/details/homiliesofsjohn14john",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/homiliesofsjohnc00johnuoft",
     "topics": [
+      "Patristics",
       "Scripture",
-      "Sermons"
+      "Exegesis",
+      "Sermons",
+      "Epistles"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1843); source metadata lists 594 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1843 historical edition. Library of the Fathers of the Holy Catholic Church, volume VII; English translation with notes and indices. English translation of the three Pauline epistle homily series; Greek words index ends Finis at printed page 383 (PDF 407).",
     "year": 1843,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28creator%3A%22Augustine%22+OR+creator%3A%22Aquinas%22+OR+creator%3A%22Chrysostom%22+OR+creator%3A%22Athanasius%22+OR+creator%3A%22Gregory+of+Nyssa%22+OR+creator%3A%22John+of+Damascus%22+OR+creator%3A%22Bonaventure%22+OR+creator%3A%22Anselm%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1843; Oxford : J.H. Parker",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
+    "source_index": "https://archive.org/metadata/homiliesofsjohnc00johnuoft",
+    "edition": "Oxford : J.H. Parker ; London : J.G.F. and J. Rivington, 1843; Library of the Fathers of the Holy Catholic Church, volume VII; English translation with notes and indices",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "homiliesofsjohnc00johnuoft",
     "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Bible"
-    ],
-    "archive_identifier": "homiliesofsjohn14john",
-    "archive_collection": [
-      "pimslibrary",
-      "toronto",
-      "university_of_toronto"
-    ],
-    "scan_image_count": 594,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "alternate_source_urls": [
+      "https://archive.org/details/homiliesofsjohn14john"
+    ]
   },
   {
     "id": "ext-27bcc6391f70e806",
@@ -59640,44 +59636,33 @@
   },
   {
     "id": "ext-fc38e22181e7386a",
-    "title": "Select anti-Pelagian treatises, and the Acts of the Second Council of Orange. With an introd. by William Bright",
-    "author": "Augustine, Saint, Bishop of Hippo",
-    "category": "Councils",
-    "kind": "Council collection",
+    "title": "Select Anti-Pelagian Treatises of St. Augustine and the Acts of the Second Council of Orange (1880)",
+    "author": "Augustine of Hippo; Second Council of Orange",
+    "category": "Fathers",
+    "kind": "Book",
     "source": "Internet Archive",
     "era": "Patristic",
-    "authority": "Historical primary text",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/selectantipelagi00auguuoft",
     "topics": [
-      "Councils",
-      "Theology",
-      "Doctrine"
+      "Patristics",
+      "Grace",
+      "Original sin",
+      "Pelagianism",
+      "Baptism",
+      "Councils"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1880); source metadata lists 522 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1880 historical edition. Introduction by William Bright. Latin text with English historical introduction and headings; final index and errata printed page 399 (PDF 473), followed by publisher advertisements. The conciliar act and Augustine's treatises are primary historical texts; introduction is Anglican historical scholarship.",
     "year": 1880,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
-    "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28creator%3A%22Augustine%22+OR+creator%3A%22Aquinas%22+OR+creator%3A%22Chrysostom%22+OR+creator%3A%22Athanasius%22+OR+creator%3A%22Gregory+of+Nyssa%22+OR+creator%3A%22John+of+Damascus%22+OR+creator%3A%22Bonaventure%22+OR+creator%3A%22Anselm%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1880; Oxford Clarendon Press",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Theology -- Collected works Early church"
-    ],
+    "access": "Free online",
+    "language": "Latin and English",
+    "source_index": "https://archive.org/metadata/selectantipelagi00auguuoft",
+    "edition": "Oxford Clarendon Press, 1880; Introduction by William Bright",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "selectantipelagi00auguuoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto",
-      "fav-alan_brodnax_jr",
-      "fav-lostokie",
-      "fav-plgo_org",
-      "fav-taycalloway"
-    ],
-    "scan_image_count": 522,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-6b40ec28d93f3c95",
@@ -81874,44 +81859,31 @@
   },
   {
     "id": "ext-74faa0de5c97430e",
-    "title": "The commentary of Origen on S. John's Gospel",
-    "author": "Origen",
+    "title": "The Commentary of Origen on St. John's Gospel — Volume II (1896)",
+    "author": "Origen of Alexandria",
     "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
-    "era": "Modern",
-    "authority": "Reference / scholarship",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/commentaryoforig02origuoft",
     "topics": [
       "Patristics",
-      "Church history",
-      "Scripture"
+      "Scripture",
+      "Exegesis",
+      "Gospels"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1896); source metadata lists 368 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1896 historical edition. A. E. Brooke, revised Greek text with critical introduction and indices. Volume II only; Greek text and English editorial material, with index ending printed page 346 (PDF 358). Historical edition, not a full English translation.",
     "year": 1896,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
-    "language": "Ancient Greek",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1896; Cambridge : University Press",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Bible",
-      "Fathers of the church"
-    ],
+    "access": "Free online",
+    "language": "Greek and English introduction",
+    "source_index": "https://archive.org/metadata/commentaryoforig02origuoft",
+    "edition": "Cambridge : University Press, 1896; A. E. Brooke, revised Greek text with critical introduction and indices",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "commentaryoforig02origuoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto",
-      "fav-gergandi",
-      "fav-lostokie",
-      "fav-roan_west"
-    ],
-    "scan_image_count": 368,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-a64b51e4ed55f97f",
@@ -104645,6 +104617,90 @@
     "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
     "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "lentensermons00unknuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-c85e5014e006c03d",
+    "title": "Ecclesiastical History: A History of the Church in Five Books (1843)",
+    "author": "Theodoret of Cyrrhus",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/ahistoryofthechu00theouoft",
+    "topics": [
+      "Patristics",
+      "Church history",
+      "Councils",
+      "Arianism"
+    ],
+    "summary": "1843 historical edition. New English translation, translator not named on title leaf. Five books in English with memoir, chronology and general index through printed page 359 (PDF 389), followed by publisher advertisements. Date range follows the printed edition rather than inconsistent library metadata.",
+    "year": 1843,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/ahistoryofthechu00theouoft",
+    "edition": "London : S. Bagster, 1843; New English translation, translator not named on title leaf",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "ahistoryofthechu00theouoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-59b6ffe5834da2ab",
+    "title": "Bruchstücke des ersten Clemensbriefes (Coptic fragments of First Clement, 1910)",
+    "author": "Clement of Rome",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/bruchstckedese00clemuoft",
+    "topics": [
+      "Patristics",
+      "Apostolic Fathers",
+      "Epistles",
+      "Textual criticism"
+    ],
+    "summary": "1910 historical edition. Friedrich Rösch, editor and translator. Coptic fragment edition with German translation and introductory scholarship, explicitly NOT a full First Clement text. Coptic and Greek word indices and names index end printed page 184 (PDF 216).",
+    "year": 1910,
+    "featured": false,
+    "access": "Free online",
+    "language": "Coptic, German and Greek references",
+    "source_index": "https://archive.org/metadata/bruchstckedese00clemuoft",
+    "edition": "Strassburg Schlesier & Schweikhardt, 1910; Friedrich Rösch, editor and translator",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "bruchstckedese00clemuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-f7fa158cf80d3fd7",
+    "title": "Select Treatises of St. Athanasius in Controversy with the Arians — Volume I, Fifth Edition (1890)",
+    "author": "Athanasius of Alexandria",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/5edselecttreatis01athauoft",
+    "topics": [
+      "Patristics",
+      "Arianism",
+      "Christology",
+      "Trinity"
+    ],
+    "summary": "1890 historical edition. John Henry Cardinal Newman, translator and appendix. Newman's English fifth-edition translation, volume I only, ends the discourses at printed page 428 (PDF 444) followed by publisher advertisements. Different edition from the previously hosted NPNF translation.",
+    "year": 1890,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/5edselecttreatis01athauoft",
+    "edition": "London Longmans, Green, 1890; John Henry Cardinal Newman, translator and appendix",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "5edselecttreatis01athauoft",
     "review_required": false
   }
 ]

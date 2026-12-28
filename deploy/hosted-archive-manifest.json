@@ -8857,11 +8857,554 @@
       "related_catalogue_ids": [
         "ext-cc4c431a48249205"
       ]
+    },
+    {
+      "edition_id": "ia-selectantipelagi00auguuoft",
+      "catalogue_id": "ext-fc38e22181e7386a",
+      "source_identifier": "selectantipelagi00auguuoft",
+      "title": "Select Anti-Pelagian Treatises of St. Augustine and the Acts of the Second Council of Orange (1880)",
+      "author": "Augustine of Hippo; Second Council of Orange",
+      "publication_year": 1880,
+      "publication": "Oxford Clarendon Press",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Grace",
+        "Original sin",
+        "Pelagianism",
+        "Baptism",
+        "Councils"
+      ],
+      "language": "la-en",
+      "source_item": "https://archive.org/details/selectantipelagi00auguuoft",
+      "metadata_url": "https://archive.org/metadata/selectantipelagi00auguuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1880, Oxford Clarendon Press, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF selectantipelagi00auguuoft.pdf (37604793 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 7 Oxford Clarendon Press 1880 title; contents Latin named treatises and Orange canons with English sectional headings",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/selectantipelagi00auguuoft/selectantipelagi00auguuoft.pdf",
+      "source_file": {
+        "name": "selectantipelagi00auguuoft.pdf",
+        "format": "Text PDF",
+        "size": "37604793",
+        "sha1": "a9e33bb37d33a7298c25a833fd253c9cbbc108eb",
+        "md5": "f5285bc250ce186e58f75a3fb782c415"
+      },
+      "source_facts": {
+        "identifier": "selectantipelagi00auguuoft",
+        "title": "Select anti-Pelagian treatises, and the Acts of the Second Council of Orange. With an introd. by William Bright",
+        "creator": [
+          "Augustine, Saint, Bishop of Hippo",
+          "Bright, William, 1824-1901"
+        ],
+        "date": "1880",
+        "publisher": "Oxford Clarendon Press",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "522"
+      },
+      "source_bytes": 37604793,
+      "source_sha1": "a9e33bb37d33a7298c25a833fd253c9cbbc108eb",
+      "source_md5": "f5285bc250ce186e58f75a3fb782c415",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "selectantipelagi00auguuoft.pdf",
+        "format": "Text PDF",
+        "size": "37604793",
+        "sha1": "a9e33bb37d33a7298c25a833fd253c9cbbc108eb",
+        "md5": "f5285bc250ce186e58f75a3fb782c415"
+      },
+      "verified_at": "2026-12-28T16:24:08Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Latin text with English historical introduction and headings; final index and errata printed page 399 (PDF 473), followed by publisher advertisements. The conciliar act and Augustine's treatises are primary historical texts; introduction is Anglican historical scholarship.",
+      "translator_editor": "Introduction by William Bright",
+      "file": "files/ia-selectantipelagi00auguuoft.pdf",
+      "bytes": 37604793,
+      "sha256": "284d7fdaf502db70a950b2f5ed553047f3ac97d02e17ce3d8db88f70fccf7b7f",
+      "source_validation": {
+        "pages": 518,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 518,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-fc38e22181e7386a"
+      ]
+    },
+    {
+      "edition_id": "ia-ahistoryofthechu00theouoft",
+      "catalogue_id": "ext-c85e5014e006c03d",
+      "source_identifier": "ahistoryofthechu00theouoft",
+      "title": "Ecclesiastical History: A History of the Church in Five Books (1843)",
+      "author": "Theodoret of Cyrrhus",
+      "publication_year": 1843,
+      "publication": "London : S. Bagster",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Councils",
+        "Arianism"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/ahistoryofthechu00theouoft",
+      "metadata_url": "https://archive.org/metadata/ahistoryofthechu00theouoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1843, London : S. Bagster, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF ahistoryofthechu00theouoft.pdf (30229256 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 9 physical title reads A.D. 322 to death of Theodore of Mopsuestia A.D. 427, London Samuel Bagster and Sons 1843",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/ahistoryofthechu00theouoft/ahistoryofthechu00theouoft.pdf",
+      "source_file": {
+        "name": "ahistoryofthechu00theouoft.pdf",
+        "format": "Text PDF",
+        "size": "30229256",
+        "sha1": "491206a2e65bbdf7b2b7d168ceb92c055f94e6b4",
+        "md5": "dbf17c8bcae316ad7272358f2c7cfa3e"
+      },
+      "source_facts": {
+        "identifier": "ahistoryofthechu00theouoft",
+        "title": "A history of the church in five books, from A.D.332 to the death of Theodore of Mopsuestia A.D.427",
+        "creator": "Theodoret, Bishop of Cyrrhus",
+        "date": "1843",
+        "publisher": "London : S. Bagster",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xxiv, 360 p. ; 23 cm. --",
+          "Includes index",
+          "At head of title: Ecclesiastical history"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "432"
+      },
+      "source_bytes": 30229256,
+      "source_sha1": "491206a2e65bbdf7b2b7d168ceb92c055f94e6b4",
+      "source_md5": "dbf17c8bcae316ad7272358f2c7cfa3e",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "ahistoryofthechu00theouoft.pdf",
+        "format": "Text PDF",
+        "size": "30229256",
+        "sha1": "491206a2e65bbdf7b2b7d168ceb92c055f94e6b4",
+        "md5": "dbf17c8bcae316ad7272358f2c7cfa3e"
+      },
+      "verified_at": "2026-12-28T16:24:09Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Five books in English with memoir, chronology and general index through printed page 359 (PDF 389), followed by publisher advertisements. Date range follows the printed edition rather than inconsistent library metadata.",
+      "translator_editor": "New English translation, translator not named on title leaf",
+      "file": "files/ia-ahistoryofthechu00theouoft.pdf",
+      "bytes": 30229256,
+      "sha256": "d8fc2448dbf7a571585f35deb0e0604d47a9cd3e517e679cc5d7eb9f37913b44",
+      "source_validation": {
+        "pages": 428,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 428,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-c85e5014e006c03d"
+      ]
+    },
+    {
+      "edition_id": "ia-homiliesofsjohnc00johnuoft",
+      "catalogue_id": "ext-9eb6eec3f2b82fc6",
+      "source_identifier": "homiliesofsjohnc00johnuoft",
+      "title": "Homilies on the Epistles to Timothy, Titus, and Philemon (1843)",
+      "author": "John Chrysostom",
+      "publication_year": 1843,
+      "publication": "Oxford : J.H. Parker ; London : J.G.F. and J. Rivington",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Scripture",
+        "Exegesis",
+        "Sermons",
+        "Epistles"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/homiliesofsjohnc00johnuoft",
+      "metadata_url": "https://archive.org/metadata/homiliesofsjohnc00johnuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1843, Oxford : J.H. Parker ; London : J.G.F. and J. Rivington, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF homiliesofsjohnc00johnuoft.pdf (23044093 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF pages 7 and 9 series and title Oxford John Henry Parker; London J.G.F. and J. Rivington 1843",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/homiliesofsjohnc00johnuoft/homiliesofsjohnc00johnuoft.pdf",
+      "source_file": {
+        "name": "homiliesofsjohnc00johnuoft.pdf",
+        "format": "Text PDF",
+        "size": "23044093",
+        "sha1": "f3a923b6e853403b69065efcd2eb1bdddd998318",
+        "md5": "08abc6e35d927ca6b5aad4210bc9692b"
+      },
+      "source_facts": {
+        "identifier": "homiliesofsjohnc00johnuoft",
+        "title": "The homilies of S. John Chrysostom, Archbishop of Constantinople, on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+        "creator": "John Chrysostom, Saint, d. 407",
+        "date": "1843",
+        "publisher": "Oxford : J.H. Parker ; London : J.G.F. and J. Rivington",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references and indexes",
+          "31 43"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "418"
+      },
+      "source_bytes": 23044093,
+      "source_sha1": "f3a923b6e853403b69065efcd2eb1bdddd998318",
+      "source_md5": "08abc6e35d927ca6b5aad4210bc9692b",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "homiliesofsjohnc00johnuoft.pdf",
+        "format": "Text PDF",
+        "size": "23044093",
+        "sha1": "f3a923b6e853403b69065efcd2eb1bdddd998318",
+        "md5": "08abc6e35d927ca6b5aad4210bc9692b"
+      },
+      "verified_at": "2026-12-28T16:24:10Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. English translation of the three Pauline epistle homily series; Greek words index ends Finis at printed page 383 (PDF 407).",
+      "translator_editor": "Library of the Fathers of the Holy Catholic Church, volume VII; English translation with notes and indices",
+      "file": "files/ia-homiliesofsjohnc00johnuoft.pdf",
+      "bytes": 23044093,
+      "sha256": "7f8877502d2a1bc77d9618078e8b3f99b19b924ca540c0f6323d98bb47cc41fe",
+      "source_validation": {
+        "pages": 414,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 414,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-9eb6eec3f2b82fc6"
+      ]
+    },
+    {
+      "edition_id": "ia-bruchstckedese00clemuoft",
+      "catalogue_id": "ext-59b6ffe5834da2ab",
+      "source_identifier": "bruchstckedese00clemuoft",
+      "title": "Bruchstücke des ersten Clemensbriefes (Coptic fragments of First Clement, 1910)",
+      "author": "Clement of Rome",
+      "publication_year": 1910,
+      "publication": "Strassburg Schlesier & Schweikhardt",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apostolic Fathers",
+        "Epistles",
+        "Textual criticism"
+      ],
+      "language": "cop-de-grc",
+      "source_item": "https://archive.org/details/bruchstckedese00clemuoft",
+      "metadata_url": "https://archive.org/metadata/bruchstckedese00clemuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1910, Strassburg Schlesier & Schweikhardt, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF bruchstckedese00clemuoft.pdf (9537325 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 7 Strasbourg Schlesier & Schweikhardt 1910; Achmimic papyrus of Strasbourg library with biblical texts",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/bruchstckedese00clemuoft/bruchstckedese00clemuoft.pdf",
+      "source_file": {
+        "name": "bruchstckedese00clemuoft.pdf",
+        "format": "Text PDF",
+        "size": "9537325",
+        "sha1": "a2f59c5e4ee1d4d199ccdd45d136f55f67bd54f6",
+        "md5": "80dd4c27aee8a7111175b59aac983d65"
+      },
+      "source_facts": {
+        "identifier": "bruchstckedese00clemuoft",
+        "title": "Bruchstücke des ersten Clemensbriefes; nach dem Achmimischen Papyrus der Strassburger Universitäts- und Landesbibliothek. Mit biblischen Texten derselben Handschrift. Hrsg. und übers. von Friedrich Rösch",
+        "creator": [
+          "Clement I, Pope",
+          "Strasbourg. Bibliotheque nationale et universitaire",
+          "Rösch, Friedrich"
+        ],
+        "date": "1910",
+        "publisher": "Strassburg Schlesier & Schweikhardt",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "msn",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Bibliographical footnotes",
+          "26"
+        ],
+        "volume": null,
+        "language": "ger",
+        "ppi": "300",
+        "imagecount": "224"
+      },
+      "source_bytes": 9537325,
+      "source_sha1": "a2f59c5e4ee1d4d199ccdd45d136f55f67bd54f6",
+      "source_md5": "80dd4c27aee8a7111175b59aac983d65",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "bruchstckedese00clemuoft.pdf",
+        "format": "Text PDF",
+        "size": "9537325",
+        "sha1": "a2f59c5e4ee1d4d199ccdd45d136f55f67bd54f6",
+        "md5": "80dd4c27aee8a7111175b59aac983d65"
+      },
+      "verified_at": "2026-12-28T16:24:10Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Coptic fragment edition with German translation and introductory scholarship, explicitly NOT a full First Clement text. Coptic and Greek word indices and names index end printed page 184 (PDF 216).",
+      "translator_editor": "Friedrich Rösch, editor and translator",
+      "file": "files/ia-bruchstckedese00clemuoft.pdf",
+      "bytes": 9537325,
+      "sha256": "03331ae88f7e71cc0168c09c89fc4193cf2e44b46c540f6ef7798208bfe5450a",
+      "source_validation": {
+        "pages": 220,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 220,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-59b6ffe5834da2ab"
+      ]
+    },
+    {
+      "edition_id": "ia-commentaryoforig02origuoft",
+      "catalogue_id": "ext-74faa0de5c97430e",
+      "source_identifier": "commentaryoforig02origuoft",
+      "title": "The Commentary of Origen on St. John's Gospel — Volume II (1896)",
+      "author": "Origen of Alexandria",
+      "publication_year": 1896,
+      "publication": "Cambridge : University Press",
+      "volume": "2",
+      "subjects": [
+        "Patristics",
+        "Scripture",
+        "Exegesis",
+        "Gospels"
+      ],
+      "language": "grc-en",
+      "source_item": "https://archive.org/details/commentaryoforig02origuoft",
+      "metadata_url": "https://archive.org/metadata/commentaryoforig02origuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1896, Cambridge : University Press, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF commentaryoforig02origuoft.pdf (23281414 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 7 Cambridge University Press 1896, revised text, volume II",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/commentaryoforig02origuoft/commentaryoforig02origuoft.pdf",
+      "source_file": {
+        "name": "commentaryoforig02origuoft.pdf",
+        "format": "Text PDF",
+        "size": "23281414",
+        "sha1": "dbbc502754f9fa181e1621768bc2751a7f952ef7",
+        "md5": "5a26ce035decae1d70551cc6dfd9ce13"
+      },
+      "source_facts": {
+        "identifier": "commentaryoforig02origuoft",
+        "title": "The commentary of Origen on S. John's Gospel",
+        "creator": [
+          "Origen",
+          "Brooke, Alan England, 1863-1939"
+        ],
+        "date": "1896",
+        "publisher": "Cambridge : University Press",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "University of Toronto",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "In Greek; introduction in English",
+          "Includes bibliographical references",
+          "43"
+        ],
+        "volume": "2",
+        "language": [
+          "grc",
+          "grc"
+        ],
+        "ppi": "400",
+        "imagecount": "368"
+      },
+      "source_bytes": 23281414,
+      "source_sha1": "dbbc502754f9fa181e1621768bc2751a7f952ef7",
+      "source_md5": "5a26ce035decae1d70551cc6dfd9ce13",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "commentaryoforig02origuoft.pdf",
+        "format": "Text PDF",
+        "size": "23281414",
+        "sha1": "dbbc502754f9fa181e1621768bc2751a7f952ef7",
+        "md5": "5a26ce035decae1d70551cc6dfd9ce13"
+      },
+      "verified_at": "2026-12-28T16:24:11Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Volume II only; Greek text and English editorial material, with index ending printed page 346 (PDF 358). Historical edition, not a full English translation.",
+      "translator_editor": "A. E. Brooke, revised Greek text with critical introduction and indices",
+      "file": "files/ia-commentaryoforig02origuoft.pdf",
+      "bytes": 23281414,
+      "sha256": "9481581b95702d0c886d1eed4317758018d1d65f191a9277e360f3069216f362",
+      "source_validation": {
+        "pages": 364,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 364,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-74faa0de5c97430e"
+      ]
+    },
+    {
+      "edition_id": "ia-5edselecttreatis01athauoft",
+      "catalogue_id": "ext-f7fa158cf80d3fd7",
+      "source_identifier": "5edselecttreatis01athauoft",
+      "title": "Select Treatises of St. Athanasius in Controversy with the Arians — Volume I, Fifth Edition (1890)",
+      "author": "Athanasius of Alexandria",
+      "publication_year": 1890,
+      "publication": "London Longmans, Green",
+      "volume": "1",
+      "subjects": [
+        "Patristics",
+        "Arianism",
+        "Christology",
+        "Trinity"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/5edselecttreatis01athauoft",
+      "metadata_url": "https://archive.org/metadata/5edselecttreatis01athauoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1890, London Longmans, Green, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF 5edselecttreatis01athauoft.pdf (24736724 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 7 London Longmans Green and Co., fifth edition, volume I, 1890, translated by John Henry Cardinal Newman",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/5edselecttreatis01athauoft/5edselecttreatis01athauoft.pdf",
+      "source_file": {
+        "name": "5edselecttreatis01athauoft.pdf",
+        "format": "Text PDF",
+        "size": "24736724",
+        "sha1": "6da27b8cebc10af6ef599140336792a0a81228b9",
+        "md5": "65a3be9a561a6b7c3a981a17a6470fb8"
+      },
+      "source_facts": {
+        "identifier": "5edselecttreatis01athauoft",
+        "title": "Select treatises of St. Athanasius in controversy with the Arians. Freely translated, with an appendix",
+        "creator": [
+          "Athanasius, Saint, Patriarch of Alexandria, d. 373",
+          "Newman, John Henry, 1801-1890"
+        ],
+        "date": "1890",
+        "publisher": "London Longmans, Green",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": "1",
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "454"
+      },
+      "source_bytes": 24736724,
+      "source_sha1": "6da27b8cebc10af6ef599140336792a0a81228b9",
+      "source_md5": "65a3be9a561a6b7c3a981a17a6470fb8",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "5edselecttreatis01athauoft.pdf",
+        "format": "Text PDF",
+        "size": "24736724",
+        "sha1": "6da27b8cebc10af6ef599140336792a0a81228b9",
+        "md5": "65a3be9a561a6b7c3a981a17a6470fb8"
+      },
+      "verified_at": "2026-12-28T16:24:11Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Newman's English fifth-edition translation, volume I only, ends the discourses at printed page 428 (PDF 444) followed by publisher advertisements. Different edition from the previously hosted NPNF translation.",
+      "translator_editor": "John Henry Cardinal Newman, translator and appendix",
+      "file": "files/ia-5edselecttreatis01athauoft.pdf",
+      "bytes": 24736724,
+      "sha256": "b81124a09754499550b928864281f469e88eebc83e0cd8e28f143949d91cb546",
+      "source_validation": {
+        "pages": 450,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 450,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-f7fa158cf80d3fd7"
+      ]
     }
   ],
   "summary": {
     "approved_count": 99,
     "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
-  "count": 119
+  "count": 125
 }
