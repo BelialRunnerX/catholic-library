@@ -20,3 +20,20 @@
 .pdf-stage:has(.rr-highlight-overlay.drawing){touch-action:none}
 
 .rr-citation-box{margin:0 0 1rem;padding:.7rem;border:1px solid #c6baa2;border-radius:6px}.rr-citation-box summary{cursor:pointer;font-weight:700;color:#26394b}
+
+/* Optional per-page text alternative, outside the scrollable facsimile. */
+.rr-page-text{background:#faf6ea;color:#211d17;padding:12px;border-top:1px solid #baa881;overflow-wrap:anywhere}
+.rr-page-text summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.rr-page-text p{font-size:.88rem;margin:.4rem 0;color:#554c3f}
+#rr-page-text-content{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;max-width:100%;font:inherit;line-height:1.65;margin:.6rem 0;padding:.7rem;background:#fffdf8;border:1px solid #b9a785;border-radius:5px;max-height:55vh;overflow:auto}
+#rr-page-text-content:empty{display:none}
+@media(max-width:850px){
+ .rr-main,.rr-text-search,.rr-book,.rr-meta,.pdf-viewer,.rr-filters,.rr-filters label{min-width:0}
+ .rr-filters label:first-child{min-width:min(240px,100%)}
+ .rr-filters select,.rr-filters input,.pdf-toolbar select,.pdf-toolbar button,.pdf-toolbar input,.pdf-find input,.pdf-find button,.rr-card-actions a,.rr-actions a,.rr-note-actions button,.rr-highlight-actions button{min-height:44px}
+ .rr-book h3,.rr-edition-heading h2,.rr-author,.rr-actions,.rr-card-actions{overflow-wrap:anywhere}
+ .rr-filters input,.pdf-toolbar input,.pdf-find input,.rr-text-search input,.rr-text-search select{font-size:16px}
+ .pdf-stage{min-height:240px;height:min(72dvh,900px)}
+ .pdf-toolbar .pdf-page-control{min-width:0}
+}
+@media(max-width:360px){.rr-main{padding:.65rem}.pdf-toolbar{gap:.25rem}.pdf-toolbar select{max-width:100%;min-width:0}.pdf-page-control{flex:1;justify-content:center}}
