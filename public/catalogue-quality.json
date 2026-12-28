@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "catalogue_sha256": "7a1fc70c438bdd38f2f5521e601586705602af4c116107944e47ac13c74d2a2d",
+  "record_count": 3456,
+  "approved_manifest_editions": 129,
+  "sources": 39,
+  "by_source": {
+    "Internet Archive": 1283,
+    "Vatican": 892,
+    "New Advent": 341,
+    "Newman Reader": 279,
+    "Tertullian Project": 124,
+    "Project Gutenberg": 98,
+    "CCEL": 82,
+    "USCCB": 77,
+    "Augustinus.it": 63,
+    "Institute of Catholic Culture": 60,
+    "Aquinas English Archive": 40,
+    "Church Fathers": 29,
+    "Early Christian Writings": 19,
+    "Fordham Internet History Sourcebooks": 16,
+    "Papal Encyclicals Online": 12,
+    "Katholikon Orthodox Library": 12,
+    "YouTube": 4,
+    "Syri.ac": 3,
+    "Thomistic Institute": 2,
+    "Corpus Thomisticum": 1,
+    "DCO": 1,
+    "CUA": 1,
+    "St. Thomas": 1,
+    "CBA": 1,
+    "Notre Dame": 1,
+    "Catholic Answers": 1,
+    "Vatican News": 1,
+    "Word on Fire": 1,
+    "Order of St. Benedict": 1,
+    "Hanover College": 1,
+    "IARCCUM": 1,
+    "Roman Missal": 1,
+    "Indulgences Library": 1,
+    "HistoricalChristian.Faith": 1,
+    "Catholic Culture": 1,
+    "FishEaters": 1,
+    "Patristic Text Archive": 1,
+    "Franciscan Tradition": 1,
+    "Pappas Patristic Institute": 1
+  },
+  "tag_count": 487,
+  "missing_metadata": {
+    "year": 1126,
+    "edition": 668,
+    "metadata_verification": 668
+  },
+  "invalid_url_records": 0,
+  "exact_url_duplicate_groups": 0,
+  "exact_url_duplicate_records": 0,
+  "similar_bibliographic_groups": 0,
+  "similar_bibliographic_records": 0,
+  "coverage_status": {
+    "index_confirmed_only": 2586,
+    "destination_checked": 114,
+    "source_file_verified": 89,
+    "pending_review": 389
+  },
+  "checked_at": "2026-12-28T20:14:01Z",
+  "link_sample": {
+    "sample_size": 12,
+    "outcomes": {
+      "reachable": 12
+    },
+    "sources": [
+      "CCEL",
+      "New Advent",
+      "Vatican"
+    ],
+    "limit": 12,
+    "note": "Bounded sample, not a full link audit; a one-time HTTP response is not proof of content, bad links or rights. No automated changes."
+  }
+}

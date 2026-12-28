@@ -43,6 +43,7 @@ PUBLIC_FILES = {
     "/bookshelf": "bookshelf.html", "/bookshelf/": "bookshelf.html",
     "/bookshelf.html": "bookshelf.html", "/catalog.json": "catalog.json",
     "/catalogue-status.json": "catalogue-status.json",
+    "/coverage":"coverage.html", "/coverage.html":"coverage.html", "/coverage.css":"coverage.css", "/coverage.js":"coverage.js", "/catalogue-quality.json":"catalogue-quality.json",
     "/style.css": "style.css", "/app.js": "app.js",
     "/catalog-utils.js": "catalog-utils.js", "/citation.js":"citation.js", "/bookshelf.css": "bookshelf.css",
     "/bookshelf.js": "bookshelf.js", "/assets/emblem.jpg": "assets/emblem.jpg",
