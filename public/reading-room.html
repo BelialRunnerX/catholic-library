@@ -15,6 +15,12 @@
     <button type="button" id="rr-fullscreen" hidden>Fullscreen</button>
   </div>
   <section class="rr-progress" aria-label="Private reading progress"><div><strong>My reading progress</strong><p id="rr-progress-status" role="status" aria-live="polite">Checking account…</p></div><a id="rr-progress-signin" href="/bookshelf.html" hidden>Sign in to save pages</a><button type="button" id="rr-progress-resume" hidden>Resume saved page</button><button type="button" id="rr-progress-save" hidden disabled>Save current page</button></section>
+  <section class="rr-page-notes" id="rr-page-notes" hidden aria-label="Private page notes">
+    <div><strong>My page note</strong><p id="rr-note-status" role="status" aria-live="polite"></p></div>
+    <label for="rr-note-text" id="rr-note-label">Note for current PDF page</label>
+    <textarea id="rr-note-text" maxlength="2000" rows="4" placeholder="Write your own private note…" disabled></textarea>
+    <div class="rr-note-actions"><button type="button" id="rr-note-save" disabled>Save note</button><button type="button" id="rr-note-delete" disabled>Delete note</button><a href="/bookshelf.html#page-notes-panel">All my page notes</a></div>
+  </section>
   <form class="pdf-find" id="rr-find-form"><label class="sr-only" for="rr-find">Search document text</label><input id="rr-find" type="search" placeholder="Find text in this PDF" maxlength="150"><button type="submit">Find</button><button type="button" id="rr-stop" hidden>Stop</button><span id="rr-find-status" role="status"></span></form>
   <div id="rr-find-results" class="pdf-find-results" hidden></div>
   <p id="rr-pdf-status" role="status" aria-live="polite">Opening the PDF…</p>

@@ -22,7 +22,24 @@ export async function startPdfReader(id,edition){
  const params=new URLSearchParams(location.search);let requested=Number(params.get('page'));const explicit=params.has('page')&&Number.isInteger(requested)&&requested>=1;
  if(explicit)page=clamp(requested,1,doc.numPages);
  const progressStatus=$('rr-progress-status'),save=$('rr-progress-save'),resume=$('rr-progress-resume'),signin=$('rr-progress-signin');
- let csrf='',savedPage=null,renderedPage=null,saving=false;
+ let csrf='',savedPage=null,renderedPage=null,saving=false,noteCsrf='',notesReady=false,noteBusy=false;
+ const noteSection=$('rr-page-notes'),noteInput=$('rr-note-text'),noteSave=$('rr-note-save'),noteDelete=$('rr-note-delete'),noteStatus=$('rr-note-status');
+ const pageNotes=new Map(),drafts=new Map();let notePage=null;
+ function noteControls(){
+  const valid=notesReady&&renderedPage===page&&!noteBusy;noteInput.disabled=!valid;noteSave.disabled=!valid||!noteInput.value.trim()||noteInput.value.trim()===(pageNotes.get(page)||'');noteDelete.disabled=!valid||!pageNotes.has(page);
+ }
+ function noteShow(n){
+  if(!notesReady)return;notePage=n;noteInput.value=drafts.get(n)??pageNotes.get(n)??'';$('rr-note-label').textContent='Note for PDF page '+n;noteStatus.textContent=drafts.has(n)&&drafts.get(n).trim()!==(pageNotes.get(n)||'')?'Unsaved draft for page '+n+'. Save to keep it in your account.':pageNotes.has(n)?'Private note saved for this exact page.':'Write a private note for this exact page.';noteControls();
+ }
+ noteInput.oninput=()=>{if(notePage!==null){drafts.set(notePage,noteInput.value);noteStatus.textContent='Unsaved draft for page '+notePage+'. Save to keep it in your account.';}noteControls();};
+ async function noteWrite(method){
+  if(!notesReady||!noteCsrf||noteBusy||notePage!==page||renderedPage!==page)return;
+  const n=page,value=noteInput.value.trim();if(method==='POST'&&!value)return;if(method==='DELETE'&&!confirm('Delete your private note for this page?'))return;noteBusy=true;noteControls();
+  try{await privateRequest('/api/page-notes',{method,headers:{'Content-Type':'application/json','X-CSRF-Token':noteCsrf},body:JSON.stringify({edition_id:id,pdf_sha:edition.sha256,page:n,note:value})});
+   if(method==='DELETE')pageNotes.delete(n);else pageNotes.set(n,value);drafts.delete(n);if(notePage===n&&page===n){noteShow(n);noteStatus.textContent=method==='DELETE'?'Note deleted.':'Private note saved.';}
+  }catch(e){if(notePage===n)noteStatus.textContent=e.message;}finally{noteBusy=false;noteControls();}
+ }
+ noteSave.onclick=()=>noteWrite('POST');noteDelete.onclick=()=>noteWrite('DELETE');
  function markerControls(){
   save.disabled=!csrf||saving||renderedPage!==page;resume.hidden=!csrf||!savedPage||savedPage===page;resume.textContent='Resume page '+(savedPage||'');
  }
@@ -32,6 +49,8 @@ export async function startPdfReader(id,edition){
   if(!account.signedIn){signin.hidden=false;progressStatus.textContent='Read freely. Sign in to save your place across devices.';}
   else if(!edition||!(/^[0-9a-f]{64}$/).test(edition.sha256)||edition.pages!==doc.numPages){progressStatus.textContent='Verified page metadata is unavailable for this edition; you can still read it.';}
   else {
+   noteCsrf=account.csrfToken||'';
+   if(noteCsrf){noteSection.hidden=false;try{const saved=await privateRequest('/api/page-notes?edition='+encodeURIComponent(id));for(const row of saved.items||[])if(row.available&&row.pdf_sha===edition.sha256&&Number.isInteger(row.page)&&row.page>=1&&row.page<=doc.numPages)pageNotes.set(row.page,String(row.note||''));notesReady=true;}catch{noteStatus.textContent='Page notes temporarily unavailable.';}}
    const marks=await privateRequest('/api/reading-progress?edition='+encodeURIComponent(id));
    const marker=(marks.items||[]).find(x=>x.available&&x.pdf_sha===edition.sha256&&Number.isInteger(x.page)&&x.page>=1&&x.page<=doc.numPages);
    csrf=account.csrfToken||'';savedPage=marker?.page||null;save.hidden=!csrf;if(savedPage&&!explicit)page=savedPage;markerStatus();
@@ -54,7 +73,7 @@ export async function startPdfReader(id,edition){
   $('rr-zoom').value=zoom;$('rr-zoom-out').disabled=zoom===levels[0];$('rr-zoom-in').disabled=zoom===levels[levels.length-1];
  }
  async function draw(n=page,scroll=true){
-  page=clamp(Number(n)||1,1,doc.numPages);renderedPage=null;controls();markerControls();
+  page=clamp(Number(n)||1,1,doc.numPages);renderedPage=null;controls();markerControls();noteControls();
   const t=++serial;if(renderTask)renderTask.cancel();
   $('rr-pdf-status').textContent='Rendering page '+page+' of '+doc.numPages+'…';
   try{
@@ -74,7 +93,7 @@ export async function startPdfReader(id,edition){
    holder.replaceChildren(canvas);renderTask=null;
    if(scroll)stage.scrollTo({top:0,left:0});
    $('rr-pdf-status').textContent='Page '+page+' of '+doc.numPages+' · '+Math.round(scale*100)+'%';
-   renderedPage=page;markerControls();
+   renderedPage=page;markerControls();noteShow(page);
   }catch(err){if(t!==serial||err?.name==='RenderingCancelledException')return;$('rr-pdf-status').textContent='Unable to render this page. Use Open PDF separately or Download PDF.';if(!holder.firstChild)throw err;}
  }
  function go(n){draw(n).catch(()=>{});}
