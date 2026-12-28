@@ -4,8 +4,8 @@ services:
     image: python:3.13-slim
     restart: "no"
     environment:
-      BCL_SOURCE_COMMIT: ccd26d39f6534ef8471987966eddfcc2350fc24f
-      BCL_SOURCE_SHA256: adb811705ea4284f938992624c88f2cd8b5dba6889fee7ef3229ea965ce8de7e
+      BCL_SOURCE_COMMIT: eeef8eb1cc8ee14c3dd85a963f21030540bb632f
+      BCL_SOURCE_SHA256: 58c6d9aa70bca1e53ec0ac803c1500b7b8f519dc6fb3be6e2f65d9731bfefcca
     volumes:
       - library_app:/app
       - library_db:/var/lib/bcl
@@ -16,7 +16,7 @@ services:
         chown 10001:10001 /var/lib/bcl
         chmod 700 /var/lib/bcl
         mkdir -p /app/releases
-        if [ ! -f /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/.ready ]; then
+        if [ ! -f /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/.ready ]; then
           python - <<'PY'
         import os, urllib.request, hashlib, tarfile, io, pathlib
         commit=os.environ['BCL_SOURCE_COMMIT']
@@ -29,8 +29,8 @@ services:
         with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as tar:
             tar.extractall(release,filter='data')
         PY
-          cd /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f
-          cd catholic-library-ccd26d39f6534ef8471987966eddfcc2350fc24f
+          cd /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f
+          cd catholic-library-eeef8eb1cc8ee14c3dd85a963f21030540bb632f
           python deploy/unpack_vendor_assets.py
           python deploy/reuse_dependencies.py
           touch ../.ready
@@ -46,10 +46,10 @@ services:
       BCL_ARCHIVE_RIGHTS_APPROVED: "1"
       BCL_ARCHIVE_DIR: /srv/bcl-archive
       FORWARDED_ALLOW_IPS: 172.30.78.2
-      PYTHONPATH: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/deps
+      PYTHONPATH: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/deps
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
-    working_dir: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/catholic-library-ccd26d39f6534ef8471987966eddfcc2350fc24f
+    working_dir: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/catholic-library-eeef8eb1cc8ee14c3dd85a963f21030540bb632f
     command: ["python", "-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--no-access-log"]
     volumes:
       - library_app:/app:ro
@@ -80,10 +80,10 @@ services:
     image: python:3.13-slim
     restart: "no"
     environment:
-      PYTHONPATH: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/deps
+      PYTHONPATH: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/deps
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
-    working_dir: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/catholic-library-ccd26d39f6534ef8471987966eddfcc2350fc24f
+    working_dir: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/catholic-library-eeef8eb1cc8ee14c3dd85a963f21030540bb632f
     command: ["python", "deploy/fetch_archive.py", "--archive-dir", "/srv/bcl-archive", "--confirm-us-hosting"]
     volumes:
       - library_app:/app:ro
@@ -103,10 +103,10 @@ services:
     image: python:3.13-slim
     restart: "no"
     environment:
-      PYTHONPATH: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/pdf-deps
+      PYTHONPATH: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/pdf-deps
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
-    working_dir: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/catholic-library-ccd26d39f6534ef8471987966eddfcc2350fc24f
+    working_dir: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/catholic-library-eeef8eb1cc8ee14c3dd85a963f21030540bb632f
     command: ["python", "deploy/publish_pdf_editions.py", "--archive", "/srv/bcl-archive", "--jobs", "2"]
     volumes:
       - library_app:/app:ro
@@ -129,10 +129,10 @@ services:
     image: python:3.13-slim
     restart: "no"
     environment:
-      PYTHONPATH: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/pdf-deps
+      PYTHONPATH: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/pdf-deps
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
-    working_dir: /app/releases/ccd26d39f6534ef8471987966eddfcc2350fc24f/catholic-library-ccd26d39f6534ef8471987966eddfcc2350fc24f
+    working_dir: /app/releases/eeef8eb1cc8ee14c3dd85a963f21030540bb632f/catholic-library-eeef8eb1cc8ee14c3dd85a963f21030540bb632f
     command: ["python", "deploy/build_text_index.py", "--archive", "/srv/bcl-archive"]
     volumes:
       - library_app:/app:ro
