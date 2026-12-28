@@ -81,7 +81,7 @@ class TestLibrary(unittest.TestCase):
         status=self.a.get("/catalogue-status.json").json()
         self.assertEqual(status["public_records"],len(rows))
         self.assertEqual(status["pending_review"],389)
-        self.assertGreaterEqual(status["index_confirmed_only"]+status["destination_checked"],2218)
+        self.assertGreaterEqual(status["index_confirmed_only"]+status["destination_checked"]+status.get("source_file_verified",0),2218)
         self.assertIn("Publisher index confirmed; destination unchecked",self.a.get("/app.js").text)
         self.assertEqual(self.a.get("/indexing/scraper/output/review-candidates.json").status_code,404)
         self.assertEqual(len(rows),len(set(x["id"] for x in rows)))

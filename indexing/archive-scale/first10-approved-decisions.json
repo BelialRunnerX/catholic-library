@@ -1,0 +1,325 @@
+{
+  "status": "Root reviewed exact source evidence; approved for free US hosting of historical edition with derivative clearly labeled OCR, original scan retained as source link",
+  "records": [
+    {
+      "edition_id": "ia-thephilocaliaofo00origuoft",
+      "sha256": "7457a8773acc1c4c9566463fbb12f66cee760d0fcbc60199cc6ac132a259059f",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "THE PHILOCALIA OF ORIGEN; a compilation of selected passages from Origen's works made by St Gregory of Nazianzus and St Basil of Caesarea; translated into English by Rev. George Lewis; Edinburgh T. & T. Clark, 1911.",
+      "completeness_evidence": "Institutional extent xvi + 242 pp, 276 scan images; whole provider OCR verified. Index headings and printed pages 239, 240, 241 and 242 present near end, followed by historical publisher advertisements and library spine marker. No evidence of truncation.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1911,
+      "display_title": "The Philocalia of Origen",
+      "display_author": "Origen; compiled by St Gregory of Nazianzus and St Basil of Caesarea",
+      "translator_editor": "Rev. George Lewis, English translation",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-ccdb21ddcadd36eb"
+      ],
+      "confirmed_words": 102152,
+      "source_sha1": "3086a085e1b42597e8b40f494ed4b1a501a7ccb9",
+      "source_md5": "f87426a7845279a9c7759b1440d9dde6",
+      "source_bytes": 657023,
+      "reviewed_subjects": [
+        "Patristics",
+        "Scripture",
+        "Biblical interpretation",
+        "Origen",
+        "Theology"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-acommentaryonthe00bachuoft",
+      "sha256": "ed4ad16d5a3606992be5d6b8251586447917e8857244d26e8887d60602019b88",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "A Commentary on the New Code of Canon Law, Rev. Chas. Augustine O.S.B. D.D., volume II: Clergy and Hierarchy; B. Herder Book Co., St Louis and London, 1918. Printed copyright 1918, Joseph Gummersbach.",
+      "completeness_evidence": "Title page identifies this exact volume II, not entire eight-volume series. 624 scan images; TOC covers clergy and hierarchy; body progresses to final appendix Episcopal Faculties on printed pp 588\u2013591, final 29\u201330 numbered qualifications and library accession marker explicitly vol 2. Complete provider OCR.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1918,
+      "display_title": "A Commentary on the New Code of Canon Law \u2014 Volume II: Clergy and Hierarchy",
+      "display_author": "Rev. Charles Augustine, O.S.B.",
+      "translator_editor": "1918 printed edition; volume II",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-124bd2155afd789e"
+      ],
+      "confirmed_words": 161927,
+      "source_sha1": "daa149659146509abf287f73165456ea0c70a27f",
+      "source_md5": "69b21becca33816795e62435119278ed",
+      "source_bytes": 1148585,
+      "reviewed_subjects": [
+        "Canon law",
+        "1917 Code of Canon Law",
+        "Clergy",
+        "Hierarchy",
+        "Bishops",
+        "Historical canon law"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-pulpitorator03zolluoft",
+      "sha256": "c7f9a32f6afa42564c6d041ce7f21530b306c55a8005174aa5d31139983f755a",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "The Pulpit Orator, Rev. John Evangelist Zollner; translated from German/adapted by Rev. Augustine Wirth O.S.B.; with preface Rev. A.A. Lambing. Twelfth revised edition, Vol. III, Fr. Pustet & Co., Ratisbon/Rome/New York/Cincinnati, 1911.",
+      "completeness_evidence": "492 scan images. TOC final Fourth Sunday after Pentecost moral sketch On Purity of Intention starts p478, printed p479 contains final peroration and Amen, followed by library accession/spine marker v.3. Whole provider OCR, exact volume complete; general index belongs to vol VI.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1911,
+      "display_title": "The Pulpit Orator \u2014 Volume III: Low Sunday to Fourth Sunday after Pentecost",
+      "display_author": "Rev. Johann Evangelist Zollner",
+      "translator_editor": "Rev. Augustine Wirth, O.S.B., translation and adaptation; preface Rev. Andrew A. Lambing",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-48f15c655c101eba"
+      ],
+      "confirmed_words": 217095,
+      "source_sha1": "077f53a12cac4ba276003abfaa25ff3473aa8d59",
+      "source_md5": "aa047dbb801669ff0a63fc0191506e58",
+      "source_bytes": 1393873,
+      "reviewed_subjects": [
+        "Sermons",
+        "Liturgy",
+        "Catholic spirituality",
+        "Papal Primacy",
+        "Papal infallibility",
+        "Mass",
+        "Moral theology"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-histoireecclsi01greguoft",
+      "sha256": "8010d3e64e881d9e46e6746cceaa0a7f32b76bd7e2496f14b8362b0ec8fa9dcb",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "Histoire eccl\u00e9siastique des Francs, Georges Florent Gr\u00e9goire, \u00e9v\u00eaque de Tours, en dix livres; tome I, revised and translated by J. Guadet and Taranne; Jules Renouard, Paris, 1836.",
+      "completeness_evidence": "508 scan images. Actual OCR has LIVRE PREMIER through SIXI\u00c8ME headings (six books in tome I), supplementary \u00e9claircissements, end plan/restitution of church at printed p458, errata and volume-I library pocket label. Full canonical OCR, images/maps omitted in searchable text derivative; original source scan linked for visual content.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1836,
+      "display_title": "Histoire eccl\u00e9siastique des Francs \u2014 Tome I",
+      "display_author": "St Gregory of Tours",
+      "translator_editor": "Joseph Guadet and Nicolas-Rodolphe Taranne, French translation and textual review",
+      "language_override": "fr",
+      "related_catalogue_ids": [
+        "ext-de32da2cd356c482"
+      ],
+      "confirmed_words": 151022,
+      "source_sha1": "641fafab6cec713723a09618c87137f09e3ea9ad",
+      "source_md5": "856fd7bd9356729d41f62c76b7e2629f",
+      "source_bytes": 1022126,
+      "reviewed_subjects": [
+        "Patristics",
+        "Church history",
+        "Gregory of Tours",
+        "France",
+        "Late antiquity"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-problemsofage00hewiuoft",
+      "sha256": "5d7239ec3da4619820eae1e25a40c58cf44f2bae6d50366069509c14ff06ef9f",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "Problems of the Age; Studies in St. Augustine, Kindred Topics, Rev. Augustine F. Hewit of the Congregation of St Paul; The Catholic Publication House, New York, 1868.",
+      "completeness_evidence": "Institutional extent 287 + 156 pp, 466 scan images. Two essays and separate contents present at start; terminal printed pp154\u2013156 of Studies in St Augustine include final theological discussion, then historic Catholic Publication Society advertisements and exact library title/date label. Whole canonical OCR verified.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1868,
+      "display_title": "Problems of the Age; with Studies in St. Augustine on Kindred Topics",
+      "display_author": "Rev. Augustine Francis Hewit, C.S.P.",
+      "translator_editor": "",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-7299104ef36a962b"
+      ],
+      "confirmed_words": 121123,
+      "source_sha1": "dccd6f1829cd39b3b475819d91b4e93031efa9cb",
+      "source_md5": "0db541c9509c9112fac273f1ce7c5a94",
+      "source_bytes": 808806,
+      "reviewed_subjects": [
+        "St Augustine",
+        "Natural theology",
+        "Revelation",
+        "Original sin",
+        "Grace",
+        "Sacraments",
+        "Catholic theology"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-statechurch00ryanuoft",
+      "sha256": "3e64e7d864beba6ff023d952508f58b1b57e79e0881e26d77169bd89ae69cfb5",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "The State and the Church, written and edited for National Catholic Welfare Council Department of Social Action by John A. Ryan DD LLD and Moorhouse F.X. Millar SJ; Macmillan, New York, published May 1922.",
+      "completeness_evidence": "354 scan images; full source includes final index pages 327\u2013331, alphabetic terminal W/Z entries (Washington through Cardinal Zigliara), then matching title/date library label. Entire publisher OCR transferred, no truncation indicators. Historical social-doctrine scholarship, not blanket magisterial endorsement.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1922,
+      "display_title": "The State and the Church",
+      "display_author": "Rev. John A. Ryan and Moorhouse F. X. Millar, S.J.",
+      "translator_editor": "Prepared for the National Catholic Welfare Council, Department of Social Action",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-3ad40c22417fa658"
+      ],
+      "confirmed_words": 128077,
+      "source_sha1": "f996ea7b04a2825acdec01fedd08f576ffd61738",
+      "source_md5": "206667e43f18db9d270e3de23192563b",
+      "source_bytes": 879845,
+      "reviewed_subjects": [
+        "Catholic social teaching",
+        "Church and state",
+        "Political theology",
+        "Moral theology",
+        "Government",
+        "Sovereignty"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-acommentarybywri00unknuoft",
+      "sha256": "2a61647f39e6ae16a4a68fd5f4f91b01490652ff844282e9552b37b83ec05e8f",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "A Commentary, by Writers of the First Five Centuries, on the Place of St Peter in the New Testament; and that of St Peter\u2019s Successors in the Church, Very Rev. J. Waterworth, Provost of Nottingham; Thomas Baker, London, MDCCCLXXI (1871).",
+      "completeness_evidence": "Institutional extent xlix + 425 pp, 490 scan images. Early preface and two treatises; terminal Vatican Council discussion on printed pp423\u2013425 including ex cathedra definition, then historic publisher ads and accession/title/date label. Whole provider OCR verified.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1871,
+      "display_title": "A Commentary by Writers of the First Five Centuries on the Place of St. Peter in the New Testament and of His Successors in the Church",
+      "display_author": "Very Rev. James Waterworth",
+      "translator_editor": "",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-db3d78bf4090a0e3"
+      ],
+      "confirmed_words": 164292,
+      "source_sha1": "3b9de66d0fd430e7d5c1e54fcedbfd31bc10bdd8",
+      "source_md5": "48f91278f5bf7292dd6e6cb78840caa2",
+      "source_bytes": 1047616,
+      "reviewed_subjects": [
+        "Papal Primacy",
+        "Papacy",
+        "St Peter",
+        "Patristics",
+        "Papal infallibility",
+        "Vatican I",
+        "Church history"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-americancollege00branuoft",
+      "sha256": "a0313b2d4a084aec4091d76077f9e8d5f8dabcb61c882d018846bc9735c78125",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "History of the American College of the Roman Catholic Church of the United States, Rome, Italy, Rt. Rev. Henry A. Brann DD LLD; Benziger Brothers, New York/Cincinnati/Chicago, 1910.",
+      "completeness_evidence": "Institutional extent 570 pp, 652 scan images. Body plus final student roster/list through printed pp568\u2013570 and Benziger publisher advertisements; terminal historic library receipt marker 1910. Whole provider OCR. Tabular data and illustrations OCR imperfect, consult original institutional facsimile for tables; typeset output does not reproduce image content.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1910,
+      "display_title": "History of the American College of the Roman Catholic Church of the United States, Rome, Italy",
+      "display_author": "Rt. Rev. Henry A. Brann",
+      "translator_editor": "",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-93a261f631e369d6"
+      ],
+      "confirmed_words": 107724,
+      "source_sha1": "f90e2b3af2e4e97e10fff0c2aa3ca8d3e4bc0e80",
+      "source_md5": "b227866d979c2bb620ac55040a5fb6ca",
+      "source_bytes": 727863,
+      "reviewed_subjects": [
+        "Church history",
+        "American Catholicism",
+        "Rome",
+        "Seminaries",
+        "Catholic education"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-ahandbookofpatro00tixeuoft",
+      "sha256": "20a4a5f087b5ea89ccdce43afc76496ee5045a2b400b5f5f5573f4160b27e045",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "A Handbook of Patrology by Rev. J. Tixeront DD, authorized translation based on fourth French edition, second edition, B. Herder Book Co., St Louis & London, printed 1923; copyright and imprimatur 1920.",
+      "completeness_evidence": "Institutional extent 380 pp, 400 scan images; TOC and entire patrology survey; terminal index through printed p379 and final alphabetical Z entries including Zeno, Zenobius, Zosimas and Zosimus consistent with final p380; exact whole OCR and end thereof. Printed title 1923, copyright 1920; correct catalogue record.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1923,
+      "display_title": "A Handbook of Patrology \u2014 Second Edition",
+      "display_author": "Rev. Joseph Tixeront",
+      "translator_editor": "Authorized English translation based on the fourth French edition",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-451856af7bcb0339"
+      ],
+      "confirmed_words": 149297,
+      "source_sha1": "45ad9aafa35a02271a4ffb042df2cc11d9d5f78e",
+      "source_md5": "d7732e1277bbd3d475d55550970711b9",
+      "source_bytes": 1031912,
+      "reviewed_subjects": [
+        "Patristics",
+        "Patrology",
+        "Church Fathers",
+        "Early Christian literature",
+        "Church history"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "bibliographic_date_note": "Institutional catalogue date 1920 is printed copyright/imprimatur; actual second-edition title page states 1923. Both US public domain dates.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    },
+    {
+      "edition_id": "ia-lifeandlaborsofr00verwuoft",
+      "sha256": "8dde07e392e3f1c9097ccba7902cea82acc85ec7e9f939b0d2212132a3401d90",
+      "approve": true,
+      "recommended_for_publication": true,
+      "hosting_jurisdiction": "US",
+      "title_page_evidence": "Life and Labors of Rt. Rev. Frederic Baraga, first Bishop of Marquette, Mich.; with sketches of other missionaries, by P. Chrysostomus Verwyst O.F.M., Milwaukee M.H. Wiltzius & Co., 1900.",
+      "completeness_evidence": "Institutional extent xv + 476 pp, 542 scan images. Body includes languages/missions and extended appendix through clear pp470 and 474, final concluding biographical paragraph on Vincent Roy and matching 1900 library accession/title label. Complete provider OCR; final numeric page OCR distorted, whole-book content and appendix conclusion present. Historical context/language retained.",
+      "rights_evidence": "Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained.",
+      "printed_publication_year": 1900,
+      "display_title": "Life and Labors of Rt. Rev. Frederic Baraga, First Bishop of Marquette",
+      "display_author": "P. Chrysostomus Verwyst, O.F.M.",
+      "translator_editor": "",
+      "language_override": "en",
+      "related_catalogue_ids": [
+        "ext-25eb34a5b270c9b3"
+      ],
+      "confirmed_words": 150797,
+      "source_sha1": "d26d26a953a4ce3d9b0a0a4d677a27beb26f5aa1",
+      "source_md5": "43aaa3bb91882b4408bcee4a2a255e04",
+      "source_bytes": 1005350,
+      "reviewed_subjects": [
+        "Church history",
+        "Catholic biography",
+        "Frederic Baraga",
+        "Missionaries",
+        "American Catholicism",
+        "Saints"
+      ],
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "operator_review": "Approved for free US-hosted historical text preservation based on exact full provider bytes, reviewed printed title/date, end matter, institutional copyright status and no modern editorial supplements visible."
+    }
+  ]
+}

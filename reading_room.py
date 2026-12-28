@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 
 MAX_FILE=64*1024*1024
 MAX_PDF=128*1024*1024
-MAX_MANIFEST=2*1024*1024
+MAX_MANIFEST=16*1024*1024
 PAGE=12000
 ID=re.compile(r"[a-z0-9][a-z0-9_-]{0,79}\Z")
 SHA=re.compile(r"[a-f0-9]{64}\Z")
@@ -70,6 +70,17 @@ APPROVED_IDS={
     'pg-70561',
     'pg-70693'
 }
+# A separately commit-pinned allowlist enables reviewed additive batches.
+# Never use IDs supplied by the mutable archive manifest as trust authority.
+_APPROVED_INDEX=Path(__file__).parent/"deploy/approved-ids.json"
+if _APPROVED_INDEX.exists():
+    a=json.loads(_APPROVED_INDEX.read_text("utf-8"))
+    ids=a.get("ids")
+    if (a.get("schema")!=1 or not isinstance(ids,list) or not 40<=len(ids)<=5000
+        or not all(isinstance(x,str) and ID.fullmatch(x) for x in ids)
+        or len(set(ids))!=len(ids) or not APPROVED_IDS.issubset(ids)):
+        raise RuntimeError("Invalid pinned archive eligibility index")
+    APPROVED_IDS=set(ids)
 PUBLIC_FIELDS=("edition_id","title","author","translator_editor","publication_year",
  "publication","subjects","language","format","bytes","sha256","source_item",
  "source_download","source_license","rights","rights_evidence","verified_at","reading_note","hosting_review","source_sha256","kind","pages")
@@ -170,7 +181,7 @@ class Archive:
         originals={}
         for eid,r in self.records().items():
             trusted=approved.get(eid)
-            if not trusted or any(r.get(k)!=trusted.get(k) for k in ("sha256","bytes","format","file","source_item","source_download","title","publication_year","rights")):continue
+            if not trusted or any(r.get(k)!=trusted.get(k) for k in ("sha256","bytes","format","file","source_item","source_download","title","publication_year","rights","related_catalogue_ids")):continue
             if self.checked(r):originals[eid]=r
         candidates={}
         try:
@@ -242,7 +253,9 @@ class Archive:
     def metadata(self,r):
         out={k:r.get(k) for k in PUBLIC_FIELDS}
         eid=r["edition_id"]
-        out.update(related_catalogue_ids=RELATED.get(eid,[]),
+        linked=r.get("related_catalogue_ids",RELATED.get(eid,[]))
+        linked=[x for x in linked if isinstance(x,str) and ID.fullmatch(x)] if isinstance(linked,list) else []
+        out.update(related_catalogue_ids=linked,
                    reader_url=f"/reading-room.html?edition={eid}",
                    download_url=f"/archive/download/{eid}",
                    inline_url=f"/archive/pdf/{eid}" if r["format"]=="pdf" else None)

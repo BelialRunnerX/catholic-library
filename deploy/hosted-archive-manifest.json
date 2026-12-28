@@ -1197,6 +1197,1018 @@
       "reading_note": "Original unmodified Project Gutenberg ebook: full source license and notices preserved. Free redistribution; consult source edition for print pagination.",
       "archive_batch": "bcl-public-domain-batch2",
       "hosting_review": "US historical publication basis reviewed; applicable Boston US-hosting scope only; retain original file and source notices, provide no-charge access."
+    },
+    {
+      "edition_id": "ia-thephilocaliaofo00origuoft",
+      "catalogue_id": "ext-e60f770f834b7d79",
+      "source_identifier": "thephilocaliaofo00origuoft",
+      "title": "The Philocalia of Origen",
+      "author": "Origen; compiled by St Gregory of Nazianzus and St Basil of Caesarea",
+      "publication_year": 1911,
+      "publication": "Edinburgh : T. and T. Clark",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Scripture",
+        "Biblical interpretation",
+        "Origen",
+        "Theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/thephilocaliaofo00origuoft",
+      "metadata_url": "https://archive.org/metadata/thephilocaliaofo00origuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1911, Edinburgh : T. and T. Clark, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative thephilocaliaofo00origuoft_djvu.txt (657023 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: THE PHILOCALIA OF ORIGEN; a compilation of selected passages from Origen's works made by St Gregory of Nazianzus and St Basil of Caesarea; translated into English by Rev. George Lewis; Edinburgh T. & T. Clark, 1911.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thephilocaliaofo00origuoft/thephilocaliaofo00origuoft_djvu.txt",
+      "source_file": {
+        "name": "thephilocaliaofo00origuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "657023",
+        "sha1": "3086a085e1b42597e8b40f494ed4b1a501a7ccb9",
+        "md5": "f87426a7845279a9c7759b1440d9dde6",
+        "source": "derivative",
+        "original": "thephilocaliaofo00origuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "thephilocaliaofo00origuoft",
+        "title": "The Philocalia of Origen",
+        "creator": [
+          "Origen",
+          "Gregory, of Nazianzus, Saint",
+          "Basil, Saint, Bishop of Caesarea, ca. 329-379",
+          "Robinson, J. Armitage (Joseph Armitage), 1858-1933"
+        ],
+        "date": "1911",
+        "publisher": "Edinburgh : T. and T. Clark",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xvi, 242 p. ; 23 cm",
+          "\"The Philocalia ... is a compilation of selected passages from Origen's works made by SS. Gregory and Basil.\"",
+          "Includes bibliographical references and index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "276"
+      },
+      "source_bytes": 657023,
+      "source_sha1": "3086a085e1b42597e8b40f494ed4b1a501a7ccb9",
+      "source_md5": "f87426a7845279a9c7759b1440d9dde6",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "thephilocaliaofo00origuoft.pdf",
+        "format": "Text PDF",
+        "size": "22809150",
+        "sha1": "e74bf41df6ea6701329299061d31afa46e7ff885",
+        "md5": "3ea1cb778c0123846304a8cbc7bd2159"
+      },
+      "verified_at": "2026-12-28T03:52:58Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent xvi + 242 pp, 276 scan images; whole provider OCR verified. Index headings and printed pages 239, 240, 241 and 242 present near end, followed by historical publisher advertisements and library spine marker. No evidence of truncation.",
+      "file": "files/ia-thephilocaliaofo00origuoft.txt",
+      "bytes": 657023,
+      "sha256": "7457a8773acc1c4c9566463fbb12f66cee760d0fcbc60199cc6ac132a259059f",
+      "source_validation": {
+        "word_count": 102152,
+        "characters": 656610,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_author": "Origen; Gregory, of Nazianzus, Saint; Basil, Saint, Bishop of Caesarea, ca. 329-379; Robinson, J. Armitage (Joseph Armitage), 1858-1933",
+      "translator_editor": "Rev. George Lewis, English translation",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-ccdb21ddcadd36eb"
+      ],
+      "catalogue_subjects": [
+        "Apologetics",
+        "Theology -- Early works to 1800",
+        "Christian literature, Early"
+      ]
+    },
+    {
+      "edition_id": "ia-acommentaryonthe00bachuoft",
+      "catalogue_id": "ext-124bd2155afd789e",
+      "source_identifier": "acommentaryonthe00bachuoft",
+      "title": "A Commentary on the New Code of Canon Law — Volume II: Clergy and Hierarchy",
+      "author": "Rev. Charles Augustine, O.S.B.",
+      "publication_year": 1918,
+      "publication": "St. Louis : B. Herder Book Co",
+      "volume": null,
+      "subjects": [
+        "Canon law",
+        "1917 Code of Canon Law",
+        "Clergy",
+        "Hierarchy",
+        "Bishops",
+        "Historical canon law"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/acommentaryonthe00bachuoft",
+      "metadata_url": "https://archive.org/metadata/acommentaryonthe00bachuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1918, St. Louis : B. Herder Book Co, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative acommentaryonthe00bachuoft_djvu.txt (1148585 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: A Commentary on the New Code of Canon Law, Rev. Chas. Augustine O.S.B. D.D., volume II: Clergy and Hierarchy; B. Herder Book Co., St Louis and London, 1918. Printed copyright 1918, Joseph Gummersbach.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/acommentaryonthe00bachuoft/acommentaryonthe00bachuoft_djvu.txt",
+      "source_file": {
+        "name": "acommentaryonthe00bachuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1148585",
+        "sha1": "daa149659146509abf287f73165456ea0c70a27f",
+        "md5": "69b21becca33816795e62435119278ed",
+        "source": "derivative",
+        "original": "acommentaryonthe00bachuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "acommentaryonthe00bachuoft",
+        "title": "A commentary on the new Code of canon Law",
+        "creator": "Charles Augustine, Rev. P., O.S.B., b. 1872",
+        "date": "1918",
+        "publisher": "St. Louis : B. Herder Book Co",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "8 v. ; 20 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "624"
+      },
+      "source_bytes": 1148585,
+      "source_sha1": "daa149659146509abf287f73165456ea0c70a27f",
+      "source_md5": "69b21becca33816795e62435119278ed",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "acommentaryonthe00bachuoft.pdf",
+        "format": "Text PDF",
+        "size": "32675456",
+        "sha1": "cbcfba1c39ab35b9d7998c46f50faffae5ead992",
+        "md5": "6f89e49a15c855d38d57a5dd40c5fdb1"
+      },
+      "verified_at": "2026-12-28T03:53:17Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Title page identifies this exact volume II, not entire eight-volume series. 624 scan images; TOC covers clergy and hierarchy; body progresses to final appendix Episcopal Faculties on printed pp 588–591, final 29–30 numbered qualifications and library accession marker explicitly vol 2. Complete provider OCR.",
+      "file": "files/ia-acommentaryonthe00bachuoft.txt",
+      "bytes": 1148585,
+      "sha256": "ed4ad16d5a3606992be5d6b8251586447917e8857244d26e8887d60602019b88",
+      "source_validation": {
+        "word_count": 161927,
+        "characters": 1146954,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "A commentary on the new Code of canon Law",
+      "catalogue_author": "Charles Augustine, Rev. P., O.S.B., b. 1872",
+      "translator_editor": "1918 printed edition; volume II",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-124bd2155afd789e"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Canon law"
+      ]
+    },
+    {
+      "edition_id": "ia-pulpitorator03zolluoft",
+      "catalogue_id": "ext-48f15c655c101eba",
+      "source_identifier": "pulpitorator03zolluoft",
+      "title": "The Pulpit Orator — Volume III: Low Sunday to Fourth Sunday after Pentecost",
+      "author": "Rev. Johann Evangelist Zollner",
+      "publication_year": 1911,
+      "publication": "New York : Frederick Pustet",
+      "volume": "3",
+      "subjects": [
+        "Sermons",
+        "Liturgy",
+        "Catholic spirituality",
+        "Papal Primacy",
+        "Papal infallibility",
+        "Mass",
+        "Moral theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/pulpitorator03zolluoft",
+      "metadata_url": "https://archive.org/metadata/pulpitorator03zolluoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1911, New York : Frederick Pustet, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative pulpitorator03zolluoft_djvu.txt (1393873 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: The Pulpit Orator, Rev. John Evangelist Zollner; translated from German/adapted by Rev. Augustine Wirth O.S.B.; with preface Rev. A.A. Lambing. Twelfth revised edition, Vol. III, Fr. Pustet & Co., Ratisbon/Rome/New York/Cincinnati, 1911.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/pulpitorator03zolluoft/pulpitorator03zolluoft_djvu.txt",
+      "source_file": {
+        "name": "pulpitorator03zolluoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1393873",
+        "sha1": "077f53a12cac4ba276003abfaa25ff3473aa8d59",
+        "md5": "aa047dbb801669ff0a63fc0191506e58",
+        "source": "derivative",
+        "original": "pulpitorator03zolluoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "pulpitorator03zolluoft",
+        "title": "The pulpit orator : containing seven elaborate skeleton sermons, or homiletic, dogmatical, liturgical, symbolical, and moral sketches, for every Sunday of the year. Also elaborate skeleton sermons for the chief festivals and other occasions",
+        "creator": [
+          "Zollner, Johann Evangelist",
+          "Wirth, Augustine, O.S.B., 1828-1901",
+          "Lambing, Andrew Arnold, 1842-1918"
+        ],
+        "date": "1911",
+        "publisher": "New York : Frederick Pustet",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "6 v",
+          "Includes index",
+          "v.1. From the 1st Sunday of Advent to the 5th Sunday after Epiphany -- v.2. From the 6th Sunday after Epiphany to Easter Sunday -- v.3. From Low Sunday to the 4th Sunday after Pentecost -- v.4. From the 5th to 14th Sunday after Pentecost -- v.5. From the 15th to the last Sunday after Pentecost -- v.6. Chief festivals and other occasions"
+        ],
+        "volume": "3",
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "492"
+      },
+      "source_bytes": 1393873,
+      "source_sha1": "077f53a12cac4ba276003abfaa25ff3473aa8d59",
+      "source_md5": "aa047dbb801669ff0a63fc0191506e58",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "pulpitorator03zolluoft.pdf",
+        "format": "Text PDF",
+        "size": "47956485",
+        "sha1": "0f0beaa4f6f84a736a4966adf940089056ff3deb",
+        "md5": "b2e0917c4977048f3ae71bb2d931330b"
+      },
+      "verified_at": "2026-12-28T03:53:19Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 492 scan images. TOC final Fourth Sunday after Pentecost moral sketch On Purity of Intention starts p478, printed p479 contains final peroration and Amen, followed by library accession/spine marker v.3. Whole provider OCR, exact volume complete; general index belongs to vol VI.",
+      "file": "files/ia-pulpitorator03zolluoft.txt",
+      "bytes": 1393873,
+      "sha256": "c7f9a32f6afa42564c6d041ce7f21530b306c55a8005174aa5d31139983f755a",
+      "source_validation": {
+        "word_count": 217095,
+        "characters": 1391492,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "The pulpit orator : containing seven elaborate skeleton sermons, or homiletic, dogmatical, liturgical, symbolical, and moral sketches, for every Sunday of the year. Also elaborate skeleton sermons for the chief festivals and other occasions",
+      "catalogue_author": "Zollner, Johann Evangelist; Wirth, Augustine, O.S.B., 1828-1901; Lambing, Andrew Arnold, 1842-1918",
+      "translator_editor": "Rev. Augustine Wirth, O.S.B., translation and adaptation; preface Rev. Andrew A. Lambing",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-48f15c655c101eba"
+      ],
+      "catalogue_subjects": [
+        "Catholic Church",
+        "Church year sermons -- Outlines, syllabi, etc"
+      ]
+    },
+    {
+      "edition_id": "ia-histoireecclsi01greguoft",
+      "catalogue_id": "ext-de32da2cd356c482",
+      "source_identifier": "histoireecclsi01greguoft",
+      "title": "Histoire ecclésiastique des Francs — Tome I",
+      "author": "St Gregory of Tours",
+      "publication_year": 1836,
+      "publication": "Paris : J. Renouard",
+      "volume": "1",
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Gregory of Tours",
+        "France",
+        "Late antiquity"
+      ],
+      "language": "fr",
+      "source_item": "https://archive.org/details/histoireecclsi01greguoft",
+      "metadata_url": "https://archive.org/metadata/histoireecclsi01greguoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1836-1838, Paris : J. Renouard, Robarts - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative histoireecclsi01greguoft_djvu.txt (1022126 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: Histoire ecclésiastique des Francs, Georges Florent Grégoire, évêque de Tours, en dix livres; tome I, revised and translated by J. Guadet and Taranne; Jules Renouard, Paris, 1836.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/histoireecclsi01greguoft/histoireecclsi01greguoft_djvu.txt",
+      "source_file": {
+        "name": "histoireecclsi01greguoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1022126",
+        "sha1": "641fafab6cec713723a09618c87137f09e3ea9ad",
+        "md5": "856fd7bd9356729d41f62c76b7e2629f",
+        "source": "derivative",
+        "original": "histoireecclsi01greguoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "histoireecclsi01greguoft",
+        "title": "Histoire ecclésiastique des Francs, en dix livres : revue et collationnée sur de nouveaux MSS. ; et traduite par J. Guadet et Taranne",
+        "creator": [
+          "Gregory, Saint, Bishop of Tours, 538-594",
+          "Guadet, J. (Joseph), 1795-1881",
+          "Taranne, N. R. (Nicolas Rodolphe), 1795-1857"
+        ],
+        "date": "1836-1838",
+        "publisher": "Paris : J. Renouard",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26 27",
+        "volume": "1",
+        "language": "fre",
+        "ppi": "400",
+        "imagecount": "508"
+      },
+      "source_bytes": 1022126,
+      "source_sha1": "641fafab6cec713723a09618c87137f09e3ea9ad",
+      "source_md5": "856fd7bd9356729d41f62c76b7e2629f",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "histoireecclsi01greguoft.pdf",
+        "format": "Text PDF",
+        "size": "27338389",
+        "sha1": "b6528f1084cc886ca6307773c07ed38a3603762a",
+        "md5": "02995d7c5ea55de199d68fc0edf6fa1f"
+      },
+      "verified_at": "2026-12-28T03:53:36Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 508 scan images. Actual OCR has LIVRE PREMIER through SIXIÈME headings (six books in tome I), supplementary éclaircissements, end plan/restitution of church at printed p458, errata and volume-I library pocket label. Full canonical OCR, images/maps omitted in searchable text derivative; original source scan linked for visual content.",
+      "file": "files/ia-histoireecclsi01greguoft.txt",
+      "bytes": 1022126,
+      "sha256": "8010d3e64e881d9e46e6746cceaa0a7f32b76bd7e2496f14b8362b0ec8fa9dcb",
+      "source_validation": {
+        "word_count": 151022,
+        "characters": 994137,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "Histoire ecclésiastique des Francs, en dix livres : revue et collationnée sur de nouveaux MSS. ; et traduite par J. Guadet et Taranne",
+      "catalogue_author": "Gregory, Saint, Bishop of Tours, 538-594; Guadet, J. (Joseph), 1795-1881; Taranne, N. R. (Nicolas Rodolphe), 1795-1857",
+      "translator_editor": "Joseph Guadet and Nicolas-Rodolphe Taranne, French translation and textual review",
+      "catalogue_language": [
+        "fre"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-de32da2cd356c482"
+      ],
+      "catalogue_subjects": [
+        "Franks -- History To 768",
+        "France -- History Carlovingian and early period to 987",
+        "France -- Church history"
+      ]
+    },
+    {
+      "edition_id": "ia-problemsofage00hewiuoft",
+      "catalogue_id": "ext-7299104ef36a962b",
+      "source_identifier": "problemsofage00hewiuoft",
+      "title": "Problems of the Age; with Studies in St. Augustine on Kindred Topics",
+      "author": "Rev. Augustine Francis Hewit, C.S.P.",
+      "publication_year": 1868,
+      "publication": "New York : Catholic Publication House",
+      "volume": null,
+      "subjects": [
+        "St Augustine",
+        "Natural theology",
+        "Revelation",
+        "Original sin",
+        "Grace",
+        "Sacraments",
+        "Catholic theology"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/problemsofage00hewiuoft",
+      "metadata_url": "https://archive.org/metadata/problemsofage00hewiuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1868, New York : Catholic Publication House, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative problemsofage00hewiuoft_djvu.txt (808806 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: Problems of the Age; Studies in St. Augustine, Kindred Topics, Rev. Augustine F. Hewit of the Congregation of St Paul; The Catholic Publication House, New York, 1868.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/problemsofage00hewiuoft/problemsofage00hewiuoft_djvu.txt",
+      "source_file": {
+        "name": "problemsofage00hewiuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "808806",
+        "sha1": "dccd6f1829cd39b3b475819d91b4e93031efa9cb",
+        "md5": "0db541c9509c9112fac273f1ce7c5a94",
+        "source": "derivative",
+        "original": "problemsofage00hewiuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "problemsofage00hewiuoft",
+        "title": "Problems of the age : with Studies in St. Augustine on kindred topics",
+        "creator": [
+          "Hewit, Augustine Francis, 1820-1897",
+          "Hewit, Augustine Francis, 1820-1897"
+        ],
+        "date": "1868",
+        "publisher": "New York : Catholic Publication House",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "287, 156 p",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "466"
+      },
+      "source_bytes": 808806,
+      "source_sha1": "dccd6f1829cd39b3b475819d91b4e93031efa9cb",
+      "source_md5": "0db541c9509c9112fac273f1ce7c5a94",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "problemsofage00hewiuoft.pdf",
+        "format": "Text PDF",
+        "size": "23145208",
+        "sha1": "1a9b9a18b8a8935101083da3adad5825179d0809",
+        "md5": "46d4e941044c78fa445f2cc77e0437fd"
+      },
+      "verified_at": "2026-12-28T03:53:38Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent 287 + 156 pp, 466 scan images. Two essays and separate contents present at start; terminal printed pp154–156 of Studies in St Augustine include final theological discussion, then historic Catholic Publication Society advertisements and exact library title/date label. Whole canonical OCR verified.",
+      "file": "files/ia-problemsofage00hewiuoft.txt",
+      "bytes": 808806,
+      "sha256": "5d7239ec3da4619820eae1e25a40c58cf44f2bae6d50366069509c14ff06ef9f",
+      "source_validation": {
+        "word_count": 121123,
+        "characters": 808631,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "Problems of the age : with Studies in St. Augustine on kindred topics",
+      "catalogue_author": "Hewit, Augustine Francis, 1820-1897",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-7299104ef36a962b"
+      ],
+      "catalogue_subjects": [
+        "Augustine, Saint, Bishop of Hippo",
+        "Catholic Church"
+      ]
+    },
+    {
+      "edition_id": "ia-statechurch00ryanuoft",
+      "catalogue_id": "ext-3ad40c22417fa658",
+      "source_identifier": "statechurch00ryanuoft",
+      "title": "The State and the Church",
+      "author": "Rev. John A. Ryan and Moorhouse F. X. Millar, S.J.",
+      "publication_year": 1922,
+      "publication": "New York : Macmillan",
+      "volume": null,
+      "subjects": [
+        "Catholic social teaching",
+        "Church and state",
+        "Political theology",
+        "Moral theology",
+        "Government",
+        "Sovereignty"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/statechurch00ryanuoft",
+      "metadata_url": "https://archive.org/metadata/statechurch00ryanuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1922, New York : Macmillan, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative statechurch00ryanuoft_djvu.txt (879845 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: The State and the Church, written and edited for National Catholic Welfare Council Department of Social Action by John A. Ryan DD LLD and Moorhouse F.X. Millar SJ; Macmillan, New York, published May 1922.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/statechurch00ryanuoft/statechurch00ryanuoft_djvu.txt",
+      "source_file": {
+        "name": "statechurch00ryanuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "879845",
+        "sha1": "f996ea7b04a2825acdec01fedd08f576ffd61738",
+        "md5": "206667e43f18db9d270e3de23192563b",
+        "source": "derivative",
+        "original": "statechurch00ryanuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "statechurch00ryanuoft",
+        "title": "The state and the church",
+        "creator": [
+          "Ryan, John Augustine, 1869-1945",
+          "National Catholic Welfare Council (U.S.)",
+          "Millar, Moorhouse F. X., 1886-"
+        ],
+        "date": "1922",
+        "publisher": "New York : Macmillan",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Includes bibliographical references and index",
+          "28 30 31"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "354"
+      },
+      "source_bytes": 879845,
+      "source_sha1": "f996ea7b04a2825acdec01fedd08f576ffd61738",
+      "source_md5": "206667e43f18db9d270e3de23192563b",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "statechurch00ryanuoft.pdf",
+        "format": "Text PDF",
+        "size": "22571829",
+        "sha1": "11330ab37e8a508d7b0c2356e586663f3f64caef",
+        "md5": "6969d57dbc44e56e6234463523832fcc"
+      },
+      "verified_at": "2026-12-28T03:53:57Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. 354 scan images; full source includes final index pages 327–331, alphabetic terminal W/Z entries (Washington through Cardinal Zigliara), then matching title/date library label. Entire publisher OCR transferred, no truncation indicators. Historical social-doctrine scholarship, not blanket magisterial endorsement.",
+      "file": "files/ia-statechurch00ryanuoft.txt",
+      "bytes": 879845,
+      "sha256": "3e64e7d864beba6ff023d952508f58b1b57e79e0881e26d77169bd89ae69cfb5",
+      "source_validation": {
+        "word_count": 128077,
+        "characters": 879278,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "The state and the church",
+      "catalogue_author": "Ryan, John Augustine, 1869-1945; National Catholic Welfare Council (U.S.); Millar, Moorhouse F. X., 1886-",
+      "translator_editor": "Prepared for the National Catholic Welfare Council, Department of Social Action",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-3ad40c22417fa658"
+      ],
+      "catalogue_subjects": [
+        "Church and state -- Catholic Church",
+        "State, The"
+      ]
+    },
+    {
+      "edition_id": "ia-acommentarybywri00unknuoft",
+      "catalogue_id": "ext-ac697d8b7aa0f7be",
+      "source_identifier": "acommentarybywri00unknuoft",
+      "title": "A Commentary by Writers of the First Five Centuries on the Place of St. Peter in the New Testament and of His Successors in the Church",
+      "author": "Very Rev. James Waterworth",
+      "publication_year": 1871,
+      "publication": "London : Thomas Baker",
+      "volume": null,
+      "subjects": [
+        "Papal Primacy",
+        "Papacy",
+        "St Peter",
+        "Patristics",
+        "Papal infallibility",
+        "Vatican I",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/acommentarybywri00unknuoft",
+      "metadata_url": "https://archive.org/metadata/acommentarybywri00unknuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1871, London : Thomas Baker, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative acommentarybywri00unknuoft_djvu.txt (1047616 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: A Commentary, by Writers of the First Five Centuries, on the Place of St Peter in the New Testament; and that of St Peter’s Successors in the Church, Very Rev. J. Waterworth, Provost of Nottingham; Thomas Baker, London, MDCCCLXXI (1871).  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/acommentarybywri00unknuoft/acommentarybywri00unknuoft_djvu.txt",
+      "source_file": {
+        "name": "acommentarybywri00unknuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1047616",
+        "sha1": "3b9de66d0fd430e7d5c1e54fcedbfd31bc10bdd8",
+        "md5": "48f91278f5bf7292dd6e6cb78840caa2",
+        "source": "derivative",
+        "original": "acommentarybywri00unknuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "acommentarybywri00unknuoft",
+        "title": "A Commentary by writers of the first five centuries on the place of St. Peter in the New Testament : and that of St. Peter's successors in the church",
+        "creator": "Waterworth, James",
+        "date": "1871",
+        "publisher": "London : Thomas Baker",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xlix, 425 p. ; 21 cm",
+          "Binder's title on spine: St. Peter in the New Testament"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "490"
+      },
+      "source_bytes": 1047616,
+      "source_sha1": "3b9de66d0fd430e7d5c1e54fcedbfd31bc10bdd8",
+      "source_md5": "48f91278f5bf7292dd6e6cb78840caa2",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "acommentarybywri00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "36875601",
+        "sha1": "1e6deaf9d159bdadc0a77e9fa3c4443eef05aafb",
+        "md5": "db391da1d3c3969b13d63de6bb91c0b6"
+      },
+      "verified_at": "2026-12-28T03:54:02Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent xlix + 425 pp, 490 scan images. Early preface and two treatises; terminal Vatican Council discussion on printed pp423–425 including ex cathedra definition, then historic publisher ads and accession/title/date label. Whole provider OCR verified.",
+      "file": "files/ia-acommentarybywri00unknuoft.txt",
+      "bytes": 1047616,
+      "sha256": "2a61647f39e6ae16a4a68fd5f4f91b01490652ff844282e9552b37b83ec05e8f",
+      "source_validation": {
+        "word_count": 164292,
+        "characters": 1044582,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "A Commentary by writers of the first five centuries on the place of St. Peter in the New Testament : and that of St. Peter's successors in the church",
+      "catalogue_author": "Waterworth, James",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-db3d78bf4090a0e3"
+      ],
+      "catalogue_subjects": [
+        "Peter, the Apostle, Saint",
+        "Papacy",
+        "Fathers of the church"
+      ]
+    },
+    {
+      "edition_id": "ia-americancollege00branuoft",
+      "catalogue_id": "ext-93a261f631e369d6",
+      "source_identifier": "americancollege00branuoft",
+      "title": "History of the American College of the Roman Catholic Church of the United States, Rome, Italy",
+      "author": "Rt. Rev. Henry A. Brann",
+      "publication_year": 1910,
+      "publication": "New York : Benziger",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "American Catholicism",
+        "Rome",
+        "Seminaries",
+        "Catholic education"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/americancollege00branuoft",
+      "metadata_url": "https://archive.org/metadata/americancollege00branuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1910, New York : Benziger, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative americancollege00branuoft_djvu.txt (727863 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: History of the American College of the Roman Catholic Church of the United States, Rome, Italy, Rt. Rev. Henry A. Brann DD LLD; Benziger Brothers, New York/Cincinnati/Chicago, 1910.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/americancollege00branuoft/americancollege00branuoft_djvu.txt",
+      "source_file": {
+        "name": "americancollege00branuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "727863",
+        "sha1": "f90e2b3af2e4e97e10fff0c2aa3ca8d3e4bc0e80",
+        "md5": "b227866d979c2bb620ac55040a5fb6ca",
+        "source": "derivative",
+        "original": "americancollege00branuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "americancollege00branuoft",
+        "title": "History of the American College of the Roman Catholic Church of the United States, Rome, Italy",
+        "creator": "Brann, Henry A. (Henry Athanasius), 1837-1921",
+        "date": "1910",
+        "publisher": "New York : Benziger",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "570 p. : 21 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "652"
+      },
+      "source_bytes": 727863,
+      "source_sha1": "f90e2b3af2e4e97e10fff0c2aa3ca8d3e4bc0e80",
+      "source_md5": "b227866d979c2bb620ac55040a5fb6ca",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "americancollege00branuoft.pdf",
+        "format": "Text PDF",
+        "size": "32949099",
+        "sha1": "6c23b31eefaa75f9cf086c23e866438420017095",
+        "md5": "7228b7017076cefede5f055c9126ff94"
+      },
+      "verified_at": "2026-12-28T03:54:19Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent 570 pp, 652 scan images. Body plus final student roster/list through printed pp568–570 and Benziger publisher advertisements; terminal historic library receipt marker 1910. Whole provider OCR. Tabular data and illustrations OCR imperfect, consult original institutional facsimile for tables; typeset output does not reproduce image content.",
+      "file": "files/ia-americancollege00branuoft.txt",
+      "bytes": 727863,
+      "sha256": "a0313b2d4a084aec4091d76077f9e8d5f8dabcb61c882d018846bc9735c78125",
+      "source_validation": {
+        "word_count": 107724,
+        "characters": 726687,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_author": "Brann, Henry A. (Henry Athanasius), 1837-1921",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-93a261f631e369d6"
+      ],
+      "catalogue_subjects": [
+        "American College of the Roman Catholic Church of the United States, Rome, Italy"
+      ]
+    },
+    {
+      "edition_id": "ia-ahandbookofpatro00tixeuoft",
+      "catalogue_id": "ext-0b9168f7990179e4",
+      "source_identifier": "ahandbookofpatro00tixeuoft",
+      "title": "A Handbook of Patrology — Second Edition",
+      "author": "Rev. Joseph Tixeront",
+      "publication_year": 1923,
+      "publication": "St. Louis, Mo. : B. Herder",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Patrology",
+        "Church Fathers",
+        "Early Christian literature",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/ahandbookofpatro00tixeuoft",
+      "metadata_url": "https://archive.org/metadata/ahandbookofpatro00tixeuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1920, St. Louis, Mo. : B. Herder, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative ahandbookofpatro00tixeuoft_djvu.txt (1031912 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: A Handbook of Patrology by Rev. J. Tixeront DD, authorized translation based on fourth French edition, second edition, B. Herder Book Co., St Louis & London, printed 1923; copyright and imprimatur 1920. Institutional catalogue date 1920 is printed copyright/imprimatur; actual second-edition title page states 1923. Both US public domain dates. ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/ahandbookofpatro00tixeuoft/ahandbookofpatro00tixeuoft_djvu.txt",
+      "source_file": {
+        "name": "ahandbookofpatro00tixeuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1031912",
+        "sha1": "45ad9aafa35a02271a4ffb042df2cc11d9d5f78e",
+        "md5": "d7732e1277bbd3d475d55550970711b9",
+        "source": "derivative",
+        "original": "ahandbookofpatro00tixeuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "ahandbookofpatro00tixeuoft",
+        "title": "A handbook of patrology",
+        "creator": "Tixeront, J. (Joseph), 1856-1925",
+        "date": "1920",
+        "publisher": "St. Louis, Mo. : B. Herder",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "4 p.l., 380 p. 21 cm",
+          "\"Authorized translation, based upon the 4th French edition.\"",
+          "222.02 T 544 E"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "400"
+      },
+      "source_bytes": 1031912,
+      "source_sha1": "45ad9aafa35a02271a4ffb042df2cc11d9d5f78e",
+      "source_md5": "d7732e1277bbd3d475d55550970711b9",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "ahandbookofpatro00tixeuoft.pdf",
+        "format": "Text PDF",
+        "size": "24847235",
+        "sha1": "f9ab19596843f241506348f6d42162669ac0b6bf",
+        "md5": "b8c313d333c80ead7eeb1853f87f43ad"
+      },
+      "verified_at": "2026-12-28T03:54:22Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent 380 pp, 400 scan images; TOC and entire patrology survey; terminal index through printed p379 and final alphabetical Z entries including Zeno, Zenobius, Zosimas and Zosimus consistent with final p380; exact whole OCR and end thereof. Printed title 1923, copyright 1920; correct catalogue record.",
+      "file": "files/ia-ahandbookofpatro00tixeuoft.txt",
+      "bytes": 1031912,
+      "sha256": "20a4a5f087b5ea89ccdce43afc76496ee5045a2b400b5f5f5573f4160b27e045",
+      "source_validation": {
+        "word_count": 149297,
+        "characters": 1030897,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_publication_year": 1920,
+      "bibliographic_date_note": "Institutional catalogue date 1920 is printed copyright/imprimatur; actual second-edition title page states 1923. Both US public domain dates.",
+      "catalogue_title": "A handbook of patrology",
+      "catalogue_author": "Tixeront, J. (Joseph), 1856-1925",
+      "translator_editor": "Authorized English translation based on the fourth French edition",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-451856af7bcb0339"
+      ],
+      "catalogue_subjects": [
+        "Fathers of the church -- History and criticism",
+        "Christian literature, Early -- History and criticism"
+      ]
+    },
+    {
+      "edition_id": "ia-lifeandlaborsofr00verwuoft",
+      "catalogue_id": "ext-e06d26c569926e17",
+      "source_identifier": "lifeandlaborsofr00verwuoft",
+      "title": "Life and Labors of Rt. Rev. Frederic Baraga, First Bishop of Marquette",
+      "author": "P. Chrysostomus Verwyst, O.F.M.",
+      "publication_year": 1900,
+      "publication": "Milwaukee, Wis. : M.H. Wiltzius",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "Catholic biography",
+        "Frederic Baraga",
+        "Missionaries",
+        "American Catholicism",
+        "Saints"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/lifeandlaborsofr00verwuoft",
+      "metadata_url": "https://archive.org/metadata/lifeandlaborsofr00verwuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: historical pre-1931 printed edition; institutional scan metadata and title-page evidence reviewed. Unmodified original source retained. US hosting scope only.",
+      "rights_evidence": "Internet Archive item metadata: 1900, Milwaukee, Wis. : M.H. Wiltzius, Kelly - University of Toronto, copyright marker NOT_IN_COPYRIGHT, exact canonical whole-book OCR text derivative lifeandlaborsofr00verwuoft_djvu.txt (1005350 bytes). Operator review: Historical pre-1931 copyright expired in US for this printed edition. Institutional scan metadata NOT_IN_COPYRIGHT, unrestricted canonical provider whole-book OCR, exact length and SHA1/MD5 match; no modern supplements indicated in title/end OCR. Unmodified OCR and public source link retained. Title-page evidence: Life and Labors of Rt. Rev. Frederic Baraga, first Bishop of Marquette, Mich.; with sketches of other missionaries, by P. Chrysostomus Verwyst O.F.M., Milwaukee M.H. Wiltzius & Co., 1900.  ",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/lifeandlaborsofr00verwuoft/lifeandlaborsofr00verwuoft_djvu.txt",
+      "source_file": {
+        "name": "lifeandlaborsofr00verwuoft_djvu.txt",
+        "format": "DjVuTXT",
+        "size": "1005350",
+        "sha1": "d26d26a953a4ce3d9b0a0a4d677a27beb26f5aa1",
+        "md5": "43aaa3bb91882b4408bcee4a2a255e04",
+        "source": "derivative",
+        "original": "lifeandlaborsofr00verwuoft_djvu.xml"
+      },
+      "source_facts": {
+        "identifier": "lifeandlaborsofr00verwuoft",
+        "title": "Life and labors of Rt. Rev. Frederic Baraga, first bishop of Marquette, Mich. : to which are added short sketches of the lives and labors of other Indian missionaries of the Northwest",
+        "creator": "Verwyst, Chrysostom, 1841-1925",
+        "date": "1900",
+        "publisher": "Milwaukee, Wis. : M.H. Wiltzius",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xv, 476 p. : 19 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "542"
+      },
+      "source_bytes": 1005350,
+      "source_sha1": "d26d26a953a4ce3d9b0a0a4d677a27beb26f5aa1",
+      "source_md5": "43aaa3bb91882b4408bcee4a2a255e04",
+      "source_format": "txt",
+      "format": "txt",
+      "media_type": "text/plain; charset=utf-8",
+      "planned_pdf_kind": "searchable-ocr-typeset-derivative",
+      "available_original_pdf": {
+        "name": "lifeandlaborsofr00verwuoft.pdf",
+        "format": "Text PDF",
+        "size": "35297824",
+        "sha1": "e4190d07e381e31ee254fdc83cdda3c5c40ade39",
+        "md5": "a34169ef6e22a9386358d15b16ff9bfe"
+      },
+      "verified_at": "2026-12-28T03:54:41Z",
+      "hosting_review": "US historical publication reviewed; exact SHA-256 and edition completeness confirmed. Institutional extent xv + 476 pp, 542 scan images. Body includes languages/missions and extended appendix through clear pp470 and 474, final concluding biographical paragraph on Vincent Roy and matching 1900 library accession/title label. Complete provider OCR; final numeric page OCR distorted, whole-book content and appendix conclusion present. Historical context/language retained.",
+      "file": "files/ia-lifeandlaborsofr00verwuoft.txt",
+      "bytes": 1005350,
+      "sha256": "8dde07e392e3f1c9097ccba7902cea82acc85ec7e9f939b0d2212132a3401d90",
+      "source_validation": {
+        "word_count": 150797,
+        "characters": 1004533,
+        "note": "Complete provider OCR derivative transferred; historical text OCR quality and title-page/completeness require review."
+      },
+      "reading_note": "Complete unmodified canonical provider OCR; searchable typeset historical edition, not facsimile. OCR errors retained, images and original layouts not reproduced. Consult institutional original scan for images, tables, print pagination and precise citation.",
+      "catalogue_title": "Life and labors of Rt. Rev. Frederic Baraga, first bishop of Marquette, Mich. : to which are added short sketches of the lives and labors of other Indian missionaries of the Northwest",
+      "catalogue_author": "Verwyst, Chrysostom, 1841-1925",
+      "translator_editor": "",
+      "catalogue_language": [
+        "eng"
+      ],
+      "pdf_required": true,
+      "related_catalogue_ids": [
+        "ext-25eb34a5b270c9b3"
+      ],
+      "catalogue_subjects": [
+        "Baraga, Frederic, 1797-1868",
+        "Catholic Church",
+        "Indians of North America -- Northwest, Old Missions",
+        "Missionaries -- Northwest, Old Biography",
+        "Bishops -- Northwest, Old Biography"
+      ]
     }
   ],
   "summary": {
@@ -1205,5 +2217,6 @@
     "bytes": 77066472,
     "txt_count": 39,
     "pdf_count": 1
-  }
+  },
+  "count": 50
 }

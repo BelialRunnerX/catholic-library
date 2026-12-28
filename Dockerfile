@@ -7,7 +7,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py ./app.py
 COPY reading_room.py ./reading_room.py
-COPY deploy/fetch_archive.py deploy/hosted-archive-manifest.json deploy/unpack_vendor_assets.py ./deploy/
+COPY deploy/fetch_archive.py deploy/hosted-archive-manifest.json deploy/approved-ids.json deploy/unpack_vendor_assets.py ./deploy/
 COPY deploy/vendor-assets ./deploy/vendor-assets/
 COPY public ./public
 RUN python deploy/unpack_vendor_assets.py

@@ -1,8 +1,9 @@
 {
-  "public_records": 2886,
-  "index_confirmed_only": 2210,
+  "public_records": 2892,
+  "index_confirmed_only": 2206,
   "destination_checked": 8,
   "pending_review": 389,
-  "index_run_utc": "2026-12-28T03:44:00Z",
-  "expansion_records": 2000
+  "index_run_utc": "2026-12-28T03:57:00Z",
+  "expansion_records": 2000,
+  "source_file_verified": 10
 }
