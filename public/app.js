@@ -100,7 +100,6 @@ $('featured-only').addEventListener('change',()=>{state.featured=$('featured-onl
 $('clear-filters').onclick=()=>clearFilters();
 $('grid').onclick=()=>{state.view='grid';onChange('push',false);};$('list').onclick=()=>{state.view='list';onChange('push',false);};
 $('nav-catalogue').onclick=()=>setMode('catalogue');$('nav-sources').onclick=()=>setMode('sources');
-$('home').onclick=e=>{e.preventDefault();clearFilters(true,false);setMode('catalogue');window.scrollTo({top:0,behavior:'smooth'});};
 for(const id of ['mobile-filters','result-filters'])$(id).onclick=()=>{if(mode==='sources')setMode('catalogue');setMobileFilters(!$('filters').classList.contains('open'));};
 $('show-results').onclick=()=>{setMobileFilters(false);$('result-count').focus({preventScroll:true});$('result-title').scrollIntoView({behavior:'smooth',block:'start'});};
 window.addEventListener('popstate',()=>{if(!loaded)return;typingTime=0;const resource=readUrl();if($('details').open)$('details').close();render();if(resource)openDetails(resource);});

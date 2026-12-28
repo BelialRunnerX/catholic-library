@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),net=
   for(let i=0;i<100;i++){try{if((await fetch(origin+'/healthz')).ok)break;}catch{}if(i===99)throw Error('local test server did not start');await new Promise(r=>setTimeout(r,100));}
   browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_BIN||'/usr/bin/chromium',args:['--no-sandbox','--disable-dev-shm-usage']});
   const page=await browser.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto(origin);await page.locator('.card').first().waitFor();
+  await page.goto(origin+'/catalogue.html');await page.locator('.card').first().waitFor();
   // Legacy local data is untouched but no longer read into a public catalogue or private shelf.
   await page.evaluate(()=>{localStorage.setItem('bcl-custom',JSON.stringify([{title:'Legacy guest hidden book',url:'https://example.org/old'}]));localStorage.setItem('bcl-saved','["r001"]');});await page.reload();await page.locator('.card').first().waitFor();
   assert.equal(await page.locator('#nav-saved,[data-save],#add-dialog').count(),0);assert.equal(await page.getByText('Legacy guest hidden book',{exact:true}).count(),0);

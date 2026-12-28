@@ -35,7 +35,7 @@ async function openEdition(id){
  const note=el('p',r.reading_note||'');note.className='rr-note';$('rr-actions').append(note);
  const d=link('Download PDF','/archive/download/'+id);d.className='primary';$('rr-actions').append(d,link('Open PDF separately','/archive/pdf/'+id));
  for(const [name,key] of [['Original source','source_item'],['Source rights notice','source_license']]){const a=external(name,r[key]);if(a)$('rr-actions').append(a);}
- for(let rid of r.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/?resource='+encodeURIComponent(rid)));}
+ for(let rid of r.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/catalogue.html?resource='+encodeURIComponent(rid)));}
  try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id);}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
 }
 for(const id of ['rr-search','rr-subject','rr-format'])$(id).addEventListener(id==='rr-search'?'input':'change',render);

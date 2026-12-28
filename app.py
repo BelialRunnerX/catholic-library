@@ -12,10 +12,10 @@ import time
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlencode
 
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, JSONResponse, Response, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, Response, StreamingResponse
 from reading_room import Archive, text_page
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -31,6 +31,9 @@ MAX_BODY = 8192
 MAX_BOOKS = 1000
 PUBLIC_FILES = {
     "/": "index.html", "/index.html": "index.html",
+    "/catalogue": "catalogue.html", "/catalogue/": "catalogue.html", "/catalogue.html": "catalogue.html",
+    "/collections": "collections.html", "/collections/": "collections.html", "/collections.html": "collections.html",
+    "/home.css": "home.css", "/home.js": "home.js", "/collections.js": "collections.js",
     "/support": "support.html", "/support.html": "support.html",
     "/reading-room": "reading-room.html", "/reading-room.html": "reading-room.html",
     "/reading-room.js": "reading-room.js", "/pdf-reader.mjs":"pdf-reader.mjs", "/reading-room.css": "reading-room.css",
@@ -554,7 +557,14 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         return FileResponse(p,media_type=typ,headers={"Cache-Control":"public,max-age=86400"})
 
     @web.api_route("/{path:path}", methods=["GET","HEAD"], include_in_schema=False)
-    def public_files(path: str):
+    def public_files(path: str, request: Request):
+        # Existing shared catalogue query and record links remain valid when the home page changes.
+        old_query={"q","resource","category","topic","author","source","kind","era","authority","language","access","date","featured","saved","sort","view","page","mode"}
+        if path in ("", "index.html") and old_query.intersection(request.query_params.keys()):
+            return RedirectResponse("/catalogue.html?"+urlencode(list(request.query_params.multi_items())),status_code=307)
+        if path in ("catalogue/", "collections/"):
+            query=urlencode(list(request.query_params.multi_items()))
+            return RedirectResponse("/"+path.rstrip("/")+".html"+("?"+query if query else ""),status_code=307)
         file = PUBLIC_FILES.get("/"+path)
         if not file:
             return private_json({"error":"Not found."},404)

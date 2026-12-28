@@ -112,8 +112,34 @@ class TestLibrary(unittest.TestCase):
         self.assertEqual(self.post(self.a,"/api/bookshelf",self.book(),csrf=csrf,origin="https://evil.invalid").status_code,403)
         self.assertEqual(self.post(self.a,"/api/bookshelf",self.book(),csrf=csrf).status_code,200)
 
+    def test_dedicated_home_collections_and_legacy_links(self):
+        home=self.a.get("/").text
+        self.assertIn("Choose where to begin",home)
+        self.assertNotIn('id="searchform"',home)
+        self.assertIn('href="/collections.html"',home)
+        self.assertIn('href="/catalogue.html"',home)
+        self.assertIn('href="/reading-room.html"',home)
+        self.assertIn('href="/bookshelf.html"',home)
+        catalogue=self.a.get("/catalogue.html").text
+        self.assertIn('id="searchform"',catalogue)
+        self.assertIn('id="facet-groups"',catalogue)
+        self.assertNotIn('Local shelf',catalogue)
+        collections=self.a.get("/collections.html").text
+        self.assertIn('id="collection-cards"',collections)
+        self.assertIn('id="era-cards"',collections)
+        self.assertIn('id="author-cards"',collections)
+        self.assertEqual(self.a.get('/home.js').status_code,200)
+        self.assertEqual(self.a.get('/collections.js').status_code,200)
+        self.assertEqual(self.a.get('/home.css').status_code,200)
+        for path in ['/','/index.html']:
+            r=self.a.get(path+'?author=St.+Augustine&topic=Grace&topic=Scripture',follow_redirects=False)
+            self.assertEqual(r.status_code,307)
+            self.assertEqual(r.headers['location'],'/catalogue.html?author=St.+Augustine&topic=Grace&topic=Scripture')
+        r=self.a.get('/?resource=r193',follow_redirects=False)
+        self.assertEqual(r.headers['location'],'/catalogue.html?resource=r193')
+
     def test_account_only_bookshelf_ui_and_custom_books(self):
-        public=self.a.get("/").text
+        public=self.a.get("/catalogue.html").text
         script=self.a.get("/app.js").text
         self.assertNotIn('nav-saved',public)
         self.assertNotIn('data-save=',script)
