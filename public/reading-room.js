@@ -13,7 +13,7 @@ function render(){
  $('rr-count').textContent=rows.length+' available historical edition'+(rows.length===1?'':'s')+(detected?' · exact subject':'');
  $('rr-books').replaceChildren();
  if(!rows.length){$('rr-books').append(el('p',editions.length?'No matching editions.':'Hosted editions are not currently available. The public link catalogue remains open.'));return;}
- for(let r of rows){if(!validId(r.edition_id))continue;let card=el('article');card.className='rr-book';card.append(el('p',r.format.toUpperCase()+' · '+r.publication_year),el('h3',r.title),el('p',r.author),el('p',r.translator_editor||''),el('p',r.subjects.join(' · ')),link('Read edition','/reading-room.html?edition='+encodeURIComponent(r.edition_id)),link('Download file','/archive/download/'+encodeURIComponent(r.edition_id)));$('rr-books').append(card);}
+ for(let r of rows){if(!validId(r.edition_id))continue;let card=el('article');card.className='rr-book';card.append(el('p',r.format.toUpperCase()+' · '+r.publication_year),el('h3',r.title),el('p',r.author),el('p',r.translator_editor||''),el('p',r.subjects.join(' · ')),el('p',r.reading_note||''),link('Read edition','/reading-room.html?edition='+encodeURIComponent(r.edition_id)),link('Download file','/archive/download/'+encodeURIComponent(r.edition_id)));$('rr-books').append(card);}
 }
 async function loadPage(n){
  if(!current)return;const serial=++requestSerial;
@@ -27,7 +27,7 @@ async function loadPage(n){
 async function openEdition(id){
  if(!validId(id))return;try{current=await fetchJSON('/api/reading-room/'+id);}catch{$('rr-count').textContent='The requested edition is not available.';return;}
  $('reader').hidden=false;$('edition-list').hidden=true;$('rr-title').textContent=current.title;$('rr-author').textContent=current.author;
- for(const [label,key] of [['Translator/editor','translator_editor'],['Edition/publication','publication'],['Year','publication_year'],['Language','language'],['Rights','rights'],['Rights evidence','rights_evidence'],['Verified on','verified_at'],['SHA-256','sha256']]){if(current[key])$('rr-meta').append(el('p',label+': '+current[key]));}
+ for(const [label,key] of [['Translator/editor','translator_editor'],['Edition/publication','publication'],['Year','publication_year'],['Language','language'],['Rights','rights'],['Rights evidence','rights_evidence'],['Reading note','reading_note'],['Hosting review','hosting_review'],['Verified on','verified_at'],['SHA-256','sha256']]){if(current[key])$('rr-meta').append(el('p',label+': '+current[key]));}
  $('rr-actions').append(link('Download original file','/archive/download/'+id));
  for(const [label,key] of [['Original source','source_item'],['Source license','source_license']]){const a=external(label,current[key]);if(a)$('rr-actions').append(a);}
  for(let rid of current.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/?resource='+encodeURIComponent(rid)));}

@@ -18,15 +18,60 @@ RELATED={
     "pg-8120":["ext-197349e470597b18"],"pg-22088":["ext-b11b76b43d25f5ad"],
     "ia-summatheologica07thomuoft":["r154"],"ia-summatheologica19thomuoft":["r154"],
     "ia-trent-waterworth-1848":["r191"],
+    "ia-anc-07":["ext-cc779ac0f9cf6d89"],
+    "ia-anc-19":["ext-6013a79831bad9ff"],
+    "ia-anc-05":["r147"],
+    "ia-anc-09":["r147"],
+    "ia-anc-17":["ext-9ac2afa4a324b348"],
+    "ia-npnf2-12":["ext-cbb93c102b69c3ca","ext-f718153e190f0aa7"],
 }
 # Explicit eligibility review of the initial manifest. This never grants rights in another
 # jurisdiction. The operator must confirm hosting jurisdiction and free distribution terms.
-APPROVED_IDS={"pg-77576","pg-45304","pg-45305","pg-8120","pg-22088","pg-77585",
- "ia-summatheologica07thomuoft","ia-trent-waterworth-1848","pg-70790","pg-73661",
- "ia-summatheologica19thomuoft"}
+APPROVED_IDS={
+    'pg-77576',
+    'pg-45304',
+    'pg-45305',
+    'pg-8120',
+    'pg-22088',
+    'pg-77585',
+    'ia-summatheologica07thomuoft',
+    'ia-trent-waterworth-1848',
+    'pg-70790',
+    'pg-73661',
+    'ia-summatheologica19thomuoft',
+    'ia-anc-02',
+    'ia-anc-03',
+    'ia-anc-05',
+    'ia-anc-06',
+    'ia-anc-07',
+    'ia-anc-08',
+    'ia-anc-09',
+    'ia-anc-11',
+    'ia-anc-13',
+    'ia-anc-14',
+    'ia-anc-15',
+    'ia-anc-16',
+    'ia-anc-17',
+    'ia-anc-18',
+    'ia-anc-19',
+    'ia-anc-20',
+    'ia-anc-21',
+    'ia-anc-22',
+    'ia-anc-24',
+    'ia-npnf2-02',
+    'ia-npnf2-04',
+    'ia-npnf2-08',
+    'ia-npnf2-10',
+    'ia-npnf2-12',
+    'ia-npnf2-14',
+    'pg-71937',
+    'pg-73020',
+    'pg-70561',
+    'pg-70693'
+}
 PUBLIC_FIELDS=("edition_id","title","author","translator_editor","publication_year",
  "publication","subjects","language","format","bytes","sha256","source_item",
- "source_download","source_license","rights","rights_evidence","verified_at")
+ "source_download","source_license","rights","rights_evidence","verified_at","reading_note","hosting_review")
 
 def https_url(value):
     try:

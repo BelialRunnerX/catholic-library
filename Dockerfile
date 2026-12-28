@@ -1,12 +1,13 @@
 FROM python:3.13-slim
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 BCL_DB_PATH=/var/lib/bcl/library.sqlite3
 RUN groupadd --gid 10001 bcl && useradd --uid 10001 --gid bcl --no-create-home --shell /usr/sbin/nologin bcl \
-    && install -o bcl -g bcl -m 700 -d /var/lib/bcl
+    && install -o bcl -g bcl -m 700 -d /var/lib/bcl /srv/bcl-archive
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py ./app.py
 COPY reading_room.py ./reading_room.py
+COPY deploy/fetch_archive.py deploy/hosted-archive-manifest.json ./deploy/
 COPY public ./public
 USER bcl
 EXPOSE 8000

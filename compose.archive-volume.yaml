@@ -1,0 +1,27 @@
+# Hosted archive and one-off writer; use together with compose.yaml.
+services:
+  library:
+    environment:
+      BCL_ARCHIVE_DIR: /srv/bcl-archive
+      BCL_ARCHIVE_RIGHTS_APPROVED: ${BCL_ARCHIVE_RIGHTS_APPROVED:-0}
+    volumes:
+      - hosted_archive:/srv/bcl-archive:ro
+  archive-fetch:
+    profiles: ["archive-fetch"]
+    build: .
+    entrypoint: ["python", "/app/deploy/fetch_archive.py", "--archive-dir", "/srv/bcl-archive", "--confirm-us-hosting"]
+    command: []
+    volumes:
+      - hosted_archive:/srv/bcl-archive
+    read_only: true
+    tmpfs:
+      - /tmp:size=16M
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"
+    pids_limit: 32
+    healthcheck:
+      disable: true
+volumes:
+  hosted_archive:
