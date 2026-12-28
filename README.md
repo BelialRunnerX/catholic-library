@@ -1,7 +1,7 @@
 # Benedict's Catholic Library — independent VPS edition
 
-Public searchable Catholic catalogue with 886 records at handoff, source filters,
-the Other Sources directory, local bookmarks and Discord community link; private
+Public searchable Catholic catalogue with 3,259 records at December 28, 2026, a dedicated /catalogue and collections directory,
+source filters and Other Sources; private account-only
 cross-device bookshelves and username/password accounts powered by FastAPI and SQLite.
 No ChatGPT Sites, Supabase, third-party account service, email, analytics, or cloud DB
 dependency. The independent app only needs Python and two maintained dependencies.
@@ -144,3 +144,7 @@ The responsive viewer has real page navigation/number, fit-width and percentage 
 
 ### Local PDF assets and publishing
 The released PDF.js 5.6.205 and redistributable DejaVu/Noto fonts are stored in an exact checksummed, split gzip bundle under `deploy/vendor-assets/` (licenses included). Before running a checkout, run `python deploy/unpack_vendor_assets.py` to reconstruct the actual files in `public/pdfjs/` and `deploy/fonts/`; this is network-independent and verifies every asset, is idempotent, and refuses modified or missing parts. Use `pip install -r requirements-pdf.txt` only for the internal PDF publication worker, then `python deploy/publish_pdf_editions.py --archive /srv/bcl-archive --jobs 2` on the reviewed archive. Verified original source text is retained; derivatives are explicitly identified in the PDF reader, and the original Trent scan remains unchanged.
+
+## Full-text archive research
+
+The isolated offline worker `python deploy/build_text_index.py --archive /srv/bcl-archive` builds an atomic SQLite FTS5 index of verified, rights-reviewed hosted PDFs, not external links or private records. Search supports phrase and edition filters; results link to an exact PDF page, with OCR caveats. The app reads the bounded index on its read-only archive mount. No OCR is run by this worker; blank or unreadable pages remain unindexed. It enforces the same 20% minimum free disk buffer and checks capacity before writes. A missing or interrupted index leaves browsing and downloads available.

@@ -21,7 +21,7 @@ function render(){
  card.append(el('p','PDF · '+r.publication_year+' · '+label(r)),el('h3',r.title),el('p',r.author),el('p',r.translator_editor||''),el('p',r.subjects.join(' · ')),note,actions);$('rr-books').append(card);}
 }
 function fallbackPDF(id){
- $('pdf-viewer').hidden=true;$('rr-native').hidden=false;$('rr-pdf').src='/archive/pdf/'+id;
+ $('pdf-viewer').hidden=true;$('rr-native').hidden=false;const p=Number(new URLSearchParams(location.search).get('page'));$('rr-pdf').src='/archive/pdf/'+id+(Number.isInteger(p)&&p>0?'#page='+p:'');
  $('rr-pdf-fallback').hidden=false;$('rr-pdf-fallback').textContent='If your device cannot embed the PDF, select Download PDF or Open PDF separately.';
 }
 async function openEdition(id){
@@ -38,5 +38,20 @@ async function openEdition(id){
  for(let rid of r.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/catalogue?resource='+encodeURIComponent(rid)));}
  try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id);}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
 }
+let searchGeneration=0,searchController=null;
+async function searchArchiveText(){
+ const q=$('archive-text-query').value.trim(),output=$('archive-text-results'),status=$('archive-text-status');if(!q)return;
+ if(searchController)searchController.abort();searchController=new AbortController();const serial=++searchGeneration;
+ status.textContent='Searching indexed pages…';output.replaceChildren();
+ const params=new URLSearchParams({q,phrase:String($('archive-text-phrase').checked)});const edition=$('archive-text-edition').value;if(edition)params.set('edition',edition);
+ try{
+  const response=await fetch('/api/text-search?'+params,{signal:searchController.signal});const data=await response.json();if(serial!==searchGeneration)return;if(!response.ok)throw Error(data.error||'Search unavailable');
+  if(!data.available){status.textContent='The text index is being built or is temporarily unavailable. You can still search titles and open any available edition.';return;}
+  status.textContent=data.results.length+' matching page'+(data.results.length===1?'':'s')+' shown · '+data.indexed_pages.toLocaleString()+' searchable pages across '+data.indexed_editions+' indexed editions · '+data.total_pdf_pages.toLocaleString()+' hosted pages with known pagination. Check the original page before quoting OCR.';
+  for(const r of data.results){if(!validId(r.edition_id)||!Number.isInteger(r.page)||r.page<1)continue;const card=el('article');card.className='rr-passage';const meta=el('p',r.author+' · '+r.publication_year+' · PDF page '+r.page);meta.className='rr-note';const quote=el('blockquote',r.excerpt);const read=link('Read page '+r.page,'/reading-room.html?edition='+encodeURIComponent(r.edition_id)+'&page='+r.page);card.append(el('h3',r.title),meta,quote,read);output.append(card);}
+  if(!data.results.length)output.append(el('p','No matching passage. Try fewer words or turn off exact phrase.'));
+ }catch(err){if(serial===searchGeneration&&err.name!=='AbortError')status.textContent=err.message||'Passage search temporarily unavailable.';}
+}
+$('archive-text-form').addEventListener('submit',e=>{e.preventDefault();searchArchiveText();});
 for(const id of ['rr-search','rr-subject','rr-format'])$(id).addEventListener(id==='rr-search'?'input':'change',render);
-(async()=>{try{let data=await fetchJSON('/api/reading-room');editions=(data.editions||[]).filter(r=>r.format==='pdf'&&validId(r.edition_id));const subjects=[...new Set(editions.flatMap(r=>r.subjects))].sort();for(let s of subjects){let o=el('option',s);o.value=s;$('rr-subject').append(o);}let params=new URLSearchParams(location.search);$('rr-search').value=params.get('q')||'';render();if(params.has('edition'))await openEdition(params.get('edition'));}catch{$('rr-count').textContent='Reading room temporarily unavailable.';}})();
+(async()=>{try{let data=await fetchJSON('/api/reading-room');editions=(data.editions||[]).filter(r=>r.format==='pdf'&&validId(r.edition_id));const subjects=[...new Set(editions.flatMap(r=>r.subjects))].sort();for(let s of subjects){let o=el('option',s);o.value=s;$('rr-subject').append(o);}for(const row of [...editions].sort((a,b)=>a.title.localeCompare(b.title))){const o=el('option',row.title+' — '+row.author);o.value=row.edition_id;$('archive-text-edition').append(o);}let params=new URLSearchParams(location.search);$('rr-search').value=params.get('q')||'';render();if(params.has('edition'))await openEdition(params.get('edition'));else if(params.has('text')){$('archive-text-query').value=params.get('text');await searchArchiveText();}}catch{$('rr-count').textContent='Reading room temporarily unavailable.';}})();

@@ -17,6 +17,7 @@ from urllib.parse import urlsplit, urlencode
 from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, Response, StreamingResponse
 from reading_room import Archive, text_page
+from fulltext_search import search as search_pdf_text
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
@@ -490,6 +491,15 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         library.require_origin(request)
         data = await read_json(request)
         return await run_in_threadpool(library.shelf_write, request, data, True)
+
+    @web.get("/api/text-search")
+    def text_search(request: Request, q: str, phrase: bool = False, edition: str | None = None):
+        # Query strings are not stored; existing bounded rate-limit keys are hashed.
+        library.rate([("fulltext:" + library.client_key(request), 90, 60)])
+        try:
+            return private_json(search_pdf_text(archive,q,phrase,edition))
+        except ValueError as ex:
+            raise ApiError(400,str(ex))
 
     @web.get("/api/reading-room")
     def reading_list():
