@@ -67304,44 +67304,30 @@
   },
   {
     "id": "ext-6415739a6baaa108",
-    "title": "Early Christian witnesses, or, Testimonies of the first centuries to the truth of christianity",
-    "author": "Fleming, James, 1816-1879",
-    "category": "Fathers",
+    "title": "Early Christian Witnesses: Testimonies of the First Centuries to the Truth of Christianity",
+    "author": "James Fleming",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical scholarship; not magisterial authority",
     "url": "https://archive.org/details/earlychristianwi00flem",
     "topics": [
       "Patristics",
-      "Church history"
+      "Apologetics",
+      "Early Christianity"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1878); source metadata lists 364 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1878 historical edition. Author; historical apologetic biographies, not original patristic writings. PDF321 printed p293 ends Augustine chapter and entire main text; period publisher advertisements follow.",
     "year": 1878,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1878; London : C. Kegan Paul",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Fathers of the church -- Biography",
-      "Apostolic Fathers"
-    ],
+    "source_index": "https://archive.org/metadata/earlychristianwi00flem",
+    "edition": "London : C. Kegan Paul, 1878; Author; historical apologetic biographies, not original patristic writings",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "earlychristianwi00flem",
-    "archive_collection": [
-      "Princeton",
-      "americana",
-      "fav-aristo25",
-      "fav-deepheart",
-      "fav-leelee1972",
-      "fav-maskedwriters",
-      "fav-plgo_org"
-    ],
-    "scan_image_count": 364,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-9e531efbfde954b5",
@@ -68539,46 +68525,30 @@
   {
     "id": "ext-56f42a88205ef279",
     "title": "Saint Chrysostom and Saint Augustin",
-    "author": "Schaff, Philip, 1819-1893",
-    "category": "Fathers",
+    "author": "Philip Schaff",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical scholarship; not magisterial authority",
     "url": "https://archive.org/details/saintchrysostoms00scha",
     "topics": [
       "Patristics",
-      "Church history",
-      "Priesthood",
-      "Saints"
+      "John Chrysostom",
+      "Augustine",
+      "Church history"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1891); source metadata lists 176 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1891 historical edition. Author; Protestant historical biography. PDF164 printed p158 ends bibliography; historical advertisements follow.",
     "year": 1891,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=2&output=json",
-    "edition": "Institutional archive scan, print edition 1891; New York, T. Whittaker",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "John Chrysostom, Saint, d. 407",
-      "Augustine, Saint, Bishop of Hippo",
-      "Fathers of the church -- Biography"
-    ],
+    "source_index": "https://archive.org/metadata/saintchrysostoms00scha",
+    "edition": "New York, T. Whittaker, 1891; Author; Protestant historical biography",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "saintchrysostoms00scha",
-    "archive_collection": [
-      "Princeton",
-      "americana",
-      "fav-gregorovivs",
-      "fav-pilgrim_auguste",
-      "fav-prof_courtney",
-      "fav-rengelhart",
-      "fav-theseeker77"
-    ],
-    "scan_image_count": 176,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-ba9700c1b4a8421c",
@@ -76634,43 +76604,29 @@
   {
     "id": "ext-90775bc664155102",
     "title": "Grundriss der Patrologie mit besonderer Berücksichtigung der Dogmengeschichte",
-    "author": "Rauschen, Gerhard, 1854-1917",
-    "category": "Fathers",
+    "author": "Gerhard Rauschen",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical scholarship; not magisterial authority",
     "url": "https://archive.org/details/grundrissderpatr00rausuoft",
     "topics": [
       "Patristics",
-      "Church history"
+      "History of doctrine",
+      "Bibliography"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1903); source metadata lists 256 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1903 historical edition. Author; German introductory handbook with printed ecclesiastical approbation. PDF247 printed p231 ends alphabetical index. German Fraktur OCR may be imperfect.",
     "year": 1903,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "German",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=2&output=json",
-    "edition": "Institutional archive scan, print edition 1903; Freiburg i.B., Herder",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Ecclesiastical history",
-      "Fathers of the church"
-    ],
+    "source_index": "https://archive.org/metadata/grundrissderpatr00rausuoft",
+    "edition": "Freiburg i.B., Herder, 1903; Author; German introductory handbook with printed ecclesiastical approbation",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "grundrissderpatr00rausuoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto",
-      "fav-clavius",
-      "fav-gregorovivs",
-      "fav-shmhz72",
-      "fav-trendyweb1"
-    ],
-    "scan_image_count": 256,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-ef77567680c7a116",
@@ -104635,6 +104591,88 @@
     "source_destination": "https://www.tertullian.org/fathers/catalogue_syriac_mss_jerusalem.htm",
     "rights_note": "External link only. Translation and editorial layers have not been cleared for redistribution; no hosted file represented.",
     "tagging_method": "Manually selected title and narrow subjects",
+    "review_required": false
+  },
+  {
+    "id": "ext-b09f6969fd7eb536",
+    "title": "S. Clement of Rome: An Appendix Containing the Newly Recovered Portions",
+    "author": "Clement of Rome; J. B. Lightfoot (editor)",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/anappendixconta00clemuoft",
+    "topics": [
+      "Patristics",
+      "Apostolic Fathers",
+      "Clement of Rome",
+      "Textual criticism"
+    ],
+    "summary": "1877 historical edition. J. B. Lightfoot, introductions, notes and translations; the so-called Second Clement is anonymous. PDF266 printed p470 concludes addenda and Cambridge printer colophon; partial recovered texts and commentary, not a full critical edition.",
+    "year": 1877,
+    "featured": false,
+    "access": "Free online",
+    "language": "Greek, Latin, English",
+    "source_index": "https://archive.org/metadata/anappendixconta00clemuoft",
+    "edition": "London : Macmillan & co, 1877; J. B. Lightfoot, introductions, notes and translations; the so-called Second Clement is anonymous",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "anappendixconta00clemuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-caae2d0f64bec070",
+    "title": "The Lives of the Popes: From the Time of Our Saviour Jesus Christ to the Accession of Gregory VII",
+    "author": "Bartolomeo Platina",
+    "category": "Research & archives",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Medieval",
+    "authority": "Historical scholarship; not magisterial authority",
+    "url": "https://archive.org/details/thelivesofthepop01platuoft",
+    "topics": [
+      "Church history",
+      "Papacy",
+      "Historical biography"
+    ],
+    "summary": "1900 historical edition. W. Benham, editor; English translation; historical Renaissance biography. PDF316 printed p288 ends chronological appendix with Edinburgh printer colophon; historical account, not authoritative papal biography.",
+    "year": 1900,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/thelivesofthepop01platuoft",
+    "edition": "London : Griffith, 1900; W. Benham, editor; English translation; historical Renaissance biography",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "thelivesofthepop01platuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-601dcc944d7aa02a",
+    "title": "Gregory of Nazianzum: The Divine",
+    "author": "Carl Ullmann",
+    "category": "Research & archives",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Modern",
+    "authority": "Historical scholarship; not magisterial authority",
+    "url": "https://archive.org/details/gregoryofnazianz00ullmuoft",
+    "topics": [
+      "Patristics",
+      "Gregory of Nazianzus",
+      "Church history"
+    ],
+    "summary": "1851 historical edition. G. V. Cox, English translator; historical study, biographical portion only as noted by translator. PDF337 printed p317 concludes The Sect of the Hypsistarians and THE END; period publisher advertisements follow.",
+    "year": 1851,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/gregoryofnazianz00ullmuoft",
+    "edition": "London, J. W. Parker, 1851; G. V. Cox, English translator; historical study, biographical portion only as noted by translator",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "gregoryofnazianz00ullmuoft",
     "review_required": false
   }
 ]

@@ -7812,11 +7812,536 @@
       "related_catalogue_ids": [
         "ext-d9e9c2165a2b7a81"
       ]
+    },
+    {
+      "edition_id": "ia-saintchrysostoms00scha",
+      "catalogue_id": "ext-56f42a88205ef279",
+      "source_identifier": "saintchrysostoms00scha",
+      "title": "Saint Chrysostom and Saint Augustin",
+      "author": "Philip Schaff",
+      "publication_year": 1891,
+      "publication": "New York, T. Whittaker",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "John Chrysostom",
+        "Augustine",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/saintchrysostoms00scha",
+      "metadata_url": "https://archive.org/metadata/saintchrysostoms00scha",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1891, New York, T. Whittaker, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF saintchrysostoms00scha.pdf (10066993 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF7 names Philip Schaff and Thomas Whittaker; PDF8 copyright 1891.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/saintchrysostoms00scha/saintchrysostoms00scha.pdf",
+      "source_file": {
+        "name": "saintchrysostoms00scha.pdf",
+        "format": "Text PDF",
+        "size": "10066993",
+        "sha1": "d7fd57d3a725119a2186f397766c02dc84e2eb44",
+        "md5": "ec35c26c21a94c803d232532bdcbbb07"
+      },
+      "source_facts": {
+        "identifier": "saintchrysostoms00scha",
+        "title": "Saint Chrysostom and Saint Augustin",
+        "creator": "Schaff, Philip, 1819-1893",
+        "date": "1891",
+        "publisher": "New York, T. Whittaker",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "viii p., 1 ., [11]-158 p. 20cm",
+          "\"Literature\": p. 54,158"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "176"
+      },
+      "source_bytes": 10066993,
+      "source_sha1": "d7fd57d3a725119a2186f397766c02dc84e2eb44",
+      "source_md5": "ec35c26c21a94c803d232532bdcbbb07",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "saintchrysostoms00scha.pdf",
+        "format": "Text PDF",
+        "size": "10066993",
+        "sha1": "d7fd57d3a725119a2186f397766c02dc84e2eb44",
+        "md5": "ec35c26c21a94c803d232532bdcbbb07"
+      },
+      "verified_at": "2026-12-28T15:07:36Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF164 printed p158 ends bibliography; historical advertisements follow.",
+      "translator_editor": "Author; Protestant historical biography",
+      "file": "files/ia-saintchrysostoms00scha.pdf",
+      "bytes": 10066993,
+      "sha256": "f304cb066dd3fb92daa31a7649ed664c6583eac78af31587e2ff60cfc710564d",
+      "source_validation": {
+        "pages": 172,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 172,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-56f42a88205ef279"
+      ]
+    },
+    {
+      "edition_id": "ia-anappendixconta00clemuoft",
+      "catalogue_id": "ext-b09f6969fd7eb536",
+      "source_identifier": "anappendixconta00clemuoft",
+      "title": "S. Clement of Rome: An Appendix Containing the Newly Recovered Portions",
+      "author": "Clement of Rome; J. B. Lightfoot (editor)",
+      "publication_year": 1877,
+      "publication": "London : Macmillan & co",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apostolic Fathers",
+        "Clement of Rome",
+        "Textual criticism"
+      ],
+      "language": "grc-la-en",
+      "source_item": "https://archive.org/details/anappendixconta00clemuoft",
+      "metadata_url": "https://archive.org/metadata/anappendixconta00clemuoft",
+      "source_collection": [
+        "trinitycollege",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1877, London : Macmillan & co, Trinity College - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF anappendixconta00clemuoft.pdf (25271316 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF7 gives J. B. Lightfoot, Macmillan London 1877; preface specifies newly discovered manuscript portions.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/anappendixconta00clemuoft/anappendixconta00clemuoft.pdf",
+      "source_file": {
+        "name": "anappendixconta00clemuoft.pdf",
+        "format": "Text PDF",
+        "size": "25271316",
+        "sha1": "93698317a2d75b52ed90085478e177c7a1793b92",
+        "md5": "01f7240f1cb3d156942024fe9314690f"
+      },
+      "source_facts": {
+        "identifier": "anappendixconta00clemuoft",
+        "title": "An appendix containing the newly recovered portions with introduction, notes and translations",
+        "creator": [
+          "Clement I, Pope",
+          "Lightfoot, Joseph Barber, 1828-1889"
+        ],
+        "date": "1877",
+        "publisher": "London : Macmillan & co",
+        "contributor": "Trinity College - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "1 v",
+        "volume": null,
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "500",
+        "imagecount": "274"
+      },
+      "source_bytes": 25271316,
+      "source_sha1": "93698317a2d75b52ed90085478e177c7a1793b92",
+      "source_md5": "01f7240f1cb3d156942024fe9314690f",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "anappendixconta00clemuoft.pdf",
+        "format": "Text PDF",
+        "size": "25271316",
+        "sha1": "93698317a2d75b52ed90085478e177c7a1793b92",
+        "md5": "01f7240f1cb3d156942024fe9314690f"
+      },
+      "verified_at": "2026-12-28T15:07:37Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF266 printed p470 concludes addenda and Cambridge printer colophon; partial recovered texts and commentary, not a full critical edition.",
+      "translator_editor": "J. B. Lightfoot, introductions, notes and translations; the so-called Second Clement is anonymous",
+      "file": "files/ia-anappendixconta00clemuoft.pdf",
+      "bytes": 25271316,
+      "sha256": "61d9ad05eab157dd23199c6a44aff101881182d5c9618fc7c6de4024a8da21af",
+      "source_validation": {
+        "pages": 270,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 270,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-b09f6969fd7eb536"
+      ]
+    },
+    {
+      "edition_id": "ia-thelivesofthepop01platuoft",
+      "catalogue_id": "ext-caae2d0f64bec070",
+      "source_identifier": "thelivesofthepop01platuoft",
+      "title": "The Lives of the Popes: From the Time of Our Saviour Jesus Christ to the Accession of Gregory VII",
+      "author": "Bartolomeo Platina",
+      "publication_year": 1900,
+      "publication": "London : Griffith",
+      "volume": "1",
+      "subjects": [
+        "Church history",
+        "Papacy",
+        "Historical biography"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/thelivesofthepop01platuoft",
+      "metadata_url": "https://archive.org/metadata/thelivesofthepop01platuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1900, London : Griffith, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF thelivesofthepop01platuoft.pdf (24013996 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF7 identifies B. Platina and W. Benham, Griffith Farran & Co. Limited, London; institutional catalogue dates this undated title leaf to 1900.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thelivesofthepop01platuoft/thelivesofthepop01platuoft.pdf",
+      "source_file": {
+        "name": "thelivesofthepop01platuoft.pdf",
+        "format": "Text PDF",
+        "size": "24013996",
+        "sha1": "f54f4c81f400ec087f797e55885ffb1e58dcda95",
+        "md5": "ee809700d37159c2ce0b28876506740b"
+      },
+      "source_facts": {
+        "identifier": "thelivesofthepop01platuoft",
+        "title": "The lives of the popes from the time of our Saviour Jesus Christ to the accession of Gregory VII",
+        "creator": "Platina, 1421-1481",
+        "date": "1900",
+        "publisher": "London : Griffith",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "UofT",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "vol. 1",
+          "2 v"
+        ],
+        "volume": "1",
+        "language": [
+          "eng",
+          "lat"
+        ],
+        "ppi": "500",
+        "imagecount": "324"
+      },
+      "source_bytes": 24013996,
+      "source_sha1": "f54f4c81f400ec087f797e55885ffb1e58dcda95",
+      "source_md5": "ee809700d37159c2ce0b28876506740b",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "thelivesofthepop01platuoft.pdf",
+        "format": "Text PDF",
+        "size": "24013996",
+        "sha1": "f54f4c81f400ec087f797e55885ffb1e58dcda95",
+        "md5": "ee809700d37159c2ce0b28876506740b"
+      },
+      "verified_at": "2026-12-28T15:07:38Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF316 printed p288 ends chronological appendix with Edinburgh printer colophon; historical account, not authoritative papal biography.",
+      "translator_editor": "W. Benham, editor; English translation; historical Renaissance biography",
+      "file": "files/ia-thelivesofthepop01platuoft.pdf",
+      "bytes": 24013996,
+      "sha256": "d2e294806cf5f6d04b67adc7795b5d48fc5cb04e7a2d2084261e7ee7e473a75d",
+      "source_validation": {
+        "pages": 320,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 320,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-caae2d0f64bec070"
+      ]
+    },
+    {
+      "edition_id": "ia-gregoryofnazianz00ullmuoft",
+      "catalogue_id": "ext-601dcc944d7aa02a",
+      "source_identifier": "gregoryofnazianz00ullmuoft",
+      "title": "Gregory of Nazianzum: The Divine",
+      "author": "Carl Ullmann",
+      "publication_year": 1851,
+      "publication": "London, J. W. Parker",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Gregory of Nazianzus",
+        "Church history"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/gregoryofnazianz00ullmuoft",
+      "metadata_url": "https://archive.org/metadata/gregoryofnazianz00ullmuoft",
+      "source_collection": [
+        "trinitycollege",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1851, London, J. W. Parker, Trinity College - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF gregoryofnazianz00ullmuoft.pdf (17960486 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF5 names Dr. Carl Ullmann, G. V. Cox, John W. Parker London 1851.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/gregoryofnazianz00ullmuoft/gregoryofnazianz00ullmuoft.pdf",
+      "source_file": {
+        "name": "gregoryofnazianz00ullmuoft.pdf",
+        "format": "Text PDF",
+        "size": "17960486",
+        "sha1": "a457fda855e9422fbbae5859a754cac3b90bc1b5",
+        "md5": "6139a876991bb3e73a33d9c40be0a673"
+      },
+      "source_facts": {
+        "identifier": "gregoryofnazianz00ullmuoft",
+        "title": "Gregory of Nazianzum",
+        "creator": [
+          "Ullmann, Karl, 1796-1865",
+          "Cox, George Valentine, 1786-1875"
+        ],
+        "date": "1851",
+        "publisher": "London, J. W. Parker",
+        "contributor": "Trinity College - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xvi, 317 p. 18 cm",
+        "volume": null,
+        "language": [
+          "eng",
+          "grc"
+        ],
+        "ppi": "400",
+        "imagecount": "348"
+      },
+      "source_bytes": 17960486,
+      "source_sha1": "a457fda855e9422fbbae5859a754cac3b90bc1b5",
+      "source_md5": "6139a876991bb3e73a33d9c40be0a673",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "gregoryofnazianz00ullmuoft.pdf",
+        "format": "Text PDF",
+        "size": "17960486",
+        "sha1": "a457fda855e9422fbbae5859a754cac3b90bc1b5",
+        "md5": "6139a876991bb3e73a33d9c40be0a673"
+      },
+      "verified_at": "2026-12-28T15:07:38Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF337 printed p317 concludes The Sect of the Hypsistarians and THE END; period publisher advertisements follow.",
+      "translator_editor": "G. V. Cox, English translator; historical study, biographical portion only as noted by translator",
+      "file": "files/ia-gregoryofnazianz00ullmuoft.pdf",
+      "bytes": 17960486,
+      "sha256": "48cc3636c4e2b3982004b84ec62f1cfb159d99686f1f07c23181ff469bca75fa",
+      "source_validation": {
+        "pages": 344,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 344,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-601dcc944d7aa02a"
+      ]
+    },
+    {
+      "edition_id": "ia-earlychristianwi00flem",
+      "catalogue_id": "ext-6415739a6baaa108",
+      "source_identifier": "earlychristianwi00flem",
+      "title": "Early Christian Witnesses: Testimonies of the First Centuries to the Truth of Christianity",
+      "author": "James Fleming",
+      "publication_year": 1878,
+      "publication": "London : C. Kegan Paul",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apologetics",
+        "Early Christianity"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/earlychristianwi00flem",
+      "metadata_url": "https://archive.org/metadata/earlychristianwi00flem",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1878, London : C. Kegan Paul, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF earlychristianwi00flem.pdf (13499641 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF7 names James Fleming, C. Kegan Paul London 1878.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/earlychristianwi00flem/earlychristianwi00flem.pdf",
+      "source_file": {
+        "name": "earlychristianwi00flem.pdf",
+        "format": "Text PDF",
+        "size": "13499641",
+        "sha1": "ccaf4427ec6ba01ccef9f6d88b3279659786d582",
+        "md5": "297877ba090f508bb59a40e89ffece40"
+      },
+      "source_facts": {
+        "identifier": "earlychristianwi00flem",
+        "title": "Early Christian witnesses, or, Testimonies of the first centuries to the truth of christianity",
+        "creator": "Fleming, James, 1816-1879",
+        "date": "1878",
+        "publisher": "London : C. Kegan Paul",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "xxiii, 293 p. ; 18 cm",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "364"
+      },
+      "source_bytes": 13499641,
+      "source_sha1": "ccaf4427ec6ba01ccef9f6d88b3279659786d582",
+      "source_md5": "297877ba090f508bb59a40e89ffece40",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "earlychristianwi00flem.pdf",
+        "format": "Text PDF",
+        "size": "13499641",
+        "sha1": "ccaf4427ec6ba01ccef9f6d88b3279659786d582",
+        "md5": "297877ba090f508bb59a40e89ffece40"
+      },
+      "verified_at": "2026-12-28T15:07:39Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF321 printed p293 ends Augustine chapter and entire main text; period publisher advertisements follow.",
+      "translator_editor": "Author; historical apologetic biographies, not original patristic writings",
+      "file": "files/ia-earlychristianwi00flem.pdf",
+      "bytes": 13499641,
+      "sha256": "511d56a011c697c3232e1b56360c488e7391b1d2fe9c7977213c4d9398fa7e00",
+      "source_validation": {
+        "pages": 360,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 360,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-6415739a6baaa108"
+      ]
+    },
+    {
+      "edition_id": "ia-grundrissderpatr00rausuoft",
+      "catalogue_id": "ext-90775bc664155102",
+      "source_identifier": "grundrissderpatr00rausuoft",
+      "title": "Grundriss der Patrologie mit besonderer Berücksichtigung der Dogmengeschichte",
+      "author": "Gerhard Rauschen",
+      "publication_year": 1903,
+      "publication": "Freiburg i.B., Herder",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "History of doctrine",
+        "Bibliography"
+      ],
+      "language": "de",
+      "source_item": "https://archive.org/details/grundrissderpatr00rausuoft",
+      "metadata_url": "https://archive.org/metadata/grundrissderpatr00rausuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1903, Freiburg i.B., Herder, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF grundrissderpatr00rausuoft.pdf (14850222 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: Title PDF7 identifies Gerhard Rauschen, Herder Freiburg 1903; PDF8 imprimatur dated 27 March 1903.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/grundrissderpatr00rausuoft/grundrissderpatr00rausuoft.pdf",
+      "source_file": {
+        "name": "grundrissderpatr00rausuoft.pdf",
+        "format": "Text PDF",
+        "size": "14850222",
+        "sha1": "71e841079a31a6b7328b7f552d93e5c969504107",
+        "md5": "9108fef956d9c5c674d7483b2ff362e5"
+      },
+      "source_facts": {
+        "identifier": "grundrissderpatr00rausuoft",
+        "title": "Grundriss der Patrologie mit besonderer Berücksichtigung der Dogmengeschichte",
+        "creator": "Rauschen, Gerhard, 1854-1917",
+        "date": "1903",
+        "publisher": "Freiburg i.B., Herder",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "University of Toronto",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "ger",
+        "ppi": "400",
+        "imagecount": "256"
+      },
+      "source_bytes": 14850222,
+      "source_sha1": "71e841079a31a6b7328b7f552d93e5c969504107",
+      "source_md5": "9108fef956d9c5c674d7483b2ff362e5",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "grundrissderpatr00rausuoft.pdf",
+        "format": "Text PDF",
+        "size": "14850222",
+        "sha1": "71e841079a31a6b7328b7f552d93e5c969504107",
+        "md5": "9108fef956d9c5c674d7483b2ff362e5"
+      },
+      "verified_at": "2026-12-28T15:07:39Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. PDF247 printed p231 ends alphabetical index. German Fraktur OCR may be imperfect.",
+      "translator_editor": "Author; German introductory handbook with printed ecclesiastical approbation",
+      "file": "files/ia-grundrissderpatr00rausuoft.pdf",
+      "bytes": 14850222,
+      "sha256": "6f59761a6542934c1521ca1daef4bcd6eb7712252054f3c1837366a058c9b4d1",
+      "source_validation": {
+        "pages": 252,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 252,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-90775bc664155102"
+      ]
     }
   ],
   "summary": {
     "approved_count": 99,
     "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
-  "count": 107
+  "count": 113
 }
