@@ -5,7 +5,7 @@ const groups=[
 const eras=['Biblical','Patristic','Medieval','Early modern','Modern','Contemporary','Cross-era'];
 const authors=['St. Augustine','St. Thomas Aquinas','St. John Henry Newman','Benedict XVI','Leo XIII','St. John Paul II','Congregation for the Doctrine of the Faith','Sacred Scripture'];
 const create=(tag,text,cls)=>{let e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
-function link(key,value,cls){const e=create('a',null,cls);e.href='/catalogue.html?'+new URLSearchParams({[key]:value});return e;}
+function link(key,value,cls){const e=create('a',null,cls);e.href='/catalogue?'+new URLSearchParams({[key]:value});return e;}
 function render(records){const n=(key,value)=>records.filter(r=>r[key]===value).length;
  const cards=document.getElementById('collection-cards');cards.replaceChildren();for(const [title,icon,desc] of groups){const a=link('category',title,'entry-card');const symbol=create('span',icon,'entry-symbol');symbol.setAttribute('aria-hidden','true');a.append(symbol,create('span',n('category',title).toLocaleString()+' resources','collection-count'),create('h3',title),create('p',desc),create('span','Browse collection →','entry-link'));cards.append(a);}
  for(const [key,values,id] of [['era',eras,'era-cards'],['author',authors,'author-cards']]){const wrap=document.getElementById(id);wrap.replaceChildren();for(const title of values){const count=n(key,title);if(!count)continue;const a=link(key,title,'collection-small');a.append(create('strong',title),create('span',count.toLocaleString()+' resources →'));wrap.append(a);}}

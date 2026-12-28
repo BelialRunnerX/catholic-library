@@ -117,10 +117,10 @@ class TestLibrary(unittest.TestCase):
         self.assertIn("Choose where to begin",home)
         self.assertNotIn('id="searchform"',home)
         self.assertIn('href="/collections.html"',home)
-        self.assertIn('href="/catalogue.html"',home)
+        self.assertIn('href="/catalogue"',home)
         self.assertIn('href="/reading-room.html"',home)
         self.assertIn('href="/bookshelf.html"',home)
-        catalogue=self.a.get("/catalogue.html").text
+        catalogue=self.a.get("/catalogue").text
         self.assertIn('id="searchform"',catalogue)
         self.assertIn('id="facet-groups"',catalogue)
         self.assertNotIn('Local shelf',catalogue)
@@ -134,12 +134,13 @@ class TestLibrary(unittest.TestCase):
         for path in ['/','/index.html']:
             r=self.a.get(path+'?author=St.+Augustine&topic=Grace&topic=Scripture',follow_redirects=False)
             self.assertEqual(r.status_code,307)
-            self.assertEqual(r.headers['location'],'/catalogue.html?author=St.+Augustine&topic=Grace&topic=Scripture')
+            self.assertEqual(r.headers['location'],'/catalogue?author=St.+Augustine&topic=Grace&topic=Scripture')
         r=self.a.get('/?resource=r193',follow_redirects=False)
-        self.assertEqual(r.headers['location'],'/catalogue.html?resource=r193')
+        self.assertEqual(r.headers['location'],'/catalogue?resource=r193')
+        self.assertEqual(self.a.get('/catalogue.html?q=Grace',follow_redirects=False).headers['location'],'/catalogue?q=Grace')
 
     def test_account_only_bookshelf_ui_and_custom_books(self):
-        public=self.a.get("/catalogue.html").text
+        public=self.a.get("/catalogue").text
         script=self.a.get("/app.js").text
         self.assertNotIn('nav-saved',public)
         self.assertNotIn('data-save=',script)

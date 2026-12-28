@@ -7,12 +7,12 @@ const root=path.join(__dirname,'..','public');
 let server=http.createServer((req,res)=>{
  const pathname=new URL(req.url,'http://127.0.0.1').pathname;
  if(pathname==='/api/reading-room'){res.setHeader('Content-Type','application/json');return res.end('{"editions":[]}');}
- const file=path.resolve(root,pathname==='/'?'index.html':pathname.slice(1));
+ const file=path.resolve(root,pathname==='/'?'index.html':pathname==='/catalogue'?'catalogue.html':pathname.slice(1));
  if(!file.startsWith(root+path.sep)||!fs.existsSync(file)){res.statusCode=404;return res.end();}
  const ext=path.extname(file);res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.jpg':'image/jpeg'})[ext]||'application/octet-stream');fs.createReadStream(file).pipe(res);
 });
 (async()=>{
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const url='http://127.0.0.1:'+server.address().port+'/catalogue.html';
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const url='http://127.0.0.1:'+server.address().port+'/catalogue';
  let browser;
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN}:{}),args:['--no-sandbox','--disable-dev-shm-usage']});

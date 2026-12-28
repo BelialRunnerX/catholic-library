@@ -561,10 +561,13 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         # Existing shared catalogue query and record links remain valid when the home page changes.
         old_query={"q","resource","category","topic","author","source","kind","era","authority","language","access","date","featured","saved","sort","view","page","mode"}
         if path in ("", "index.html") and old_query.intersection(request.query_params.keys()):
-            return RedirectResponse("/catalogue.html?"+urlencode(list(request.query_params.multi_items())),status_code=307)
-        if path in ("catalogue/", "collections/"):
+            return RedirectResponse("/catalogue?"+urlencode(list(request.query_params.multi_items())),status_code=307)
+        if path in ("catalogue/", "catalogue.html"):
             query=urlencode(list(request.query_params.multi_items()))
-            return RedirectResponse("/"+path.rstrip("/")+".html"+("?"+query if query else ""),status_code=307)
+            return RedirectResponse("/catalogue"+("?"+query if query else ""),status_code=307)
+        if path=="collections/":
+            query=urlencode(list(request.query_params.multi_items()))
+            return RedirectResponse("/collections.html"+("?"+query if query else ""),status_code=307)
         file = PUBLIC_FILES.get("/"+path)
         if not file:
             return private_json({"error":"Not found."},404)
