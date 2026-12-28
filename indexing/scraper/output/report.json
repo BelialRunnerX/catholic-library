@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-28T01:38:31.499154+00:00",
+  "base_count": 668,
+  "sources": {
+    "New Advent": {
+      "index": "https://www.newadvent.org/fathers/",
+      "parsed": 420,
+      "status": "ok"
+    },
+    "CCEL": {
+      "index": "https://www.ccel.org/fathers",
+      "parsed": 38,
+      "status": "ok"
+    },
+    "Tertullian Project": {
+      "index": "https://www.tertullian.org/fathers/",
+      "parsed": 106,
+      "status": "ok"
+    },
+    "Early Christian Writings": {
+      "index": "https://www.earlychristianwritings.com/",
+      "parsed": 216,
+      "status": "ok"
+    }
+  },
+  "index_links": 780,
+  "deduplicated": 173,
+  "unique": 607,
+  "index_confirmed_eligible": 218,
+  "destination_verified_eligible": 8,
+  "review_only": 389,
+  "destination_attempts": 8,
+  "destination_successes": 8,
+  "by_source": {
+    "New Advent": 162,
+    "CCEL": 38,
+    "Early Christian Writings": 18
+  },
+  "review_by_source": {
+    "New Advent": 86,
+    "Tertullian Project": 105,
+    "Early Christian Writings": 198
+  },
+  "limits": {
+    "min_delay": 3.0,
+    "destination_limit": 8,
+    "robots_required": true
+  },
+  "editorial_rescreen": true
+}

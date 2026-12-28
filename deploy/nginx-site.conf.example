@@ -1,0 +1,37 @@
+# ADD a distinct virtual host to the existing Nginx config.
+# Do NOT replace a global config or edit existing unrelated server blocks.
+# Example assumes certbot/nginx or the existing panel provides certificates.
+server {
+    listen 80;
+    listen [::]:80;
+    server_name benedictscatholiclibrary.com www.benedictscatholiclibrary.com;
+    # If using ACME HTTP challenge, provision certificates before replacing with redirect.
+    return 301 https://benedictscatholiclibrary.com$request_uri;
+}
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name benedictscatholiclibrary.com;
+    ssl_certificate /etc/letsencrypt/live/benedictscatholiclibrary.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/benedictscatholiclibrary.com/privkey.pem;
+    client_max_body_size 8k;
+
+    location / {
+        proxy_pass http://127.0.0.1:8765;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        # Overwrite, do not append arbitrary client-supplied values.
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Host $host;
+        proxy_read_timeout 30s;
+    }
+}
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name www.benedictscatholiclibrary.com;
+    ssl_certificate /etc/letsencrypt/live/benedictscatholiclibrary.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/benedictscatholiclibrary.com/privkey.pem;
+    return 301 https://benedictscatholiclibrary.com$request_uri;
+}

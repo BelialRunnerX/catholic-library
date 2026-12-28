@@ -1,1 +1,123 @@
-# catholic-library
+# Benedict's Catholic Library — independent VPS edition
+
+Public searchable Catholic catalogue with 886 records at handoff, source filters,
+the Other Sources directory, local bookmarks and Discord community link; private
+cross-device bookshelves and username/password accounts powered by FastAPI and SQLite.
+No ChatGPT Sites, Supabase, third-party account service, email, analytics, or cloud DB
+dependency. The independent app only needs Python and two maintained dependencies.
+
+## Verify locally (never use insecure settings in production)
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+BCL_ORIGINS=http://127.0.0.1:8765 BCL_INSECURE_DEV=1 \
+    BCL_DB_PATH=./data/dev.sqlite3 uvicorn app:app --host 127.0.0.1 --port 8765 --no-access-log
+```
+
+Open http://127.0.0.1:8765. Browse and filter without logging in; open My Bookshelf,
+sign up with a username and at least 12 password characters, save catalogue items
+or manually enter books, change status and ownership, export privately, and sign out.
+Accounts use usernames, not email. Email verification and forgotten-password
+recovery are deliberately not configured; users should retain passwords in a password manager.
+
+## Deploy safely on the existing Hostinger VPS
+
+1. Inspect the VPS first: existing proxy, listening ports, running services and
+   Docker/Compose availability. Prefer **one** existing reverse proxy. Never replace
+   the global proxy config, restart unrelated services, or expose a new public port
+   just for the app. Keep other sites and SSH untouched.
+2. Copy this folder (without private local databases, `.env`, or test credentials)
+   to a dedicated directory. Copy `.env.example` to `.env`; choose a free local port
+   and exact public HTTPS origin(s). The production default is HTTPS-only cookies.
+3. From that directory, run `docker compose config`, then
+   `docker compose up -d --build`. It binds only to 127.0.0.1 on the host (default
+   8765) and keeps account data in a named private Docker volume. The image is
+   non-root and read-only except the data volume and temporary filesystem.
+   `curl -f http://127.0.0.1:8765/healthz` should return `{"ok":true}`.
+4. Determine the *actual* proxy source IP reaching the container. If Docker sees
+   the host as the bridge gateway, use that exact address (plus 127.0.0.1 if needed)
+   for `BCL_PROXY_TRUST`, not wildcard or untrusted internet addresses. The existing
+   proxy must overwrite client-supplied forwarding headers. Without trusted
+   forwarding, rate limits are conservative and aggregate requests behind the proxy.
+5. Add a **new**, domain-specific site block to the existing Nginx/Caddy proxy.
+   Examples in `deploy/`; adjust the selected loopback port. Arrange TLS through
+   the existing proxy/Hostinger-supported service; Nginx example assumes issued
+   certs for both apex and www. Use `nginx -t` or `caddy validate` before reload,
+   never start a second process competing for :80/:443. Redirect www to apex to
+   keep one canonical session origin.
+6. Point Porkbun DNS A for `@` to the verified VPS IPv4, and `www` CNAME to the apex
+   (or the existing proxy's documented DNS targets). Do not add an AAAA record unless
+   the server actually serves that IPv6; preserve MX/TXT and other unrelated records.
+   Remove only conflicting old web-hosting DNS records after inspection. Wait for
+   DNS/TLS and verify HTTPS for both names.
+7. Test the public endpoint, account creation/login, add/change/delete shelf item,
+   sign-out and re-login/persistence, CSRF and two-account isolation. Use a disposable
+   test account and clean up its test books; never test private existing account data.
+
+## Accounts / security details
+
+* Server-side opaque random session IDs; only SHA-256 session token hashes are stored
+  in SQLite. Sessions expire after seven days and are rotated on login; logout revokes
+  the session server-side. Cookies are Secure, HttpOnly, SameSite=Lax, __Host-prefixed
+  in production; no secrets in repository or client storage.
+* Passwords use salted scrypt N=32768,r=8,p=3 (distinct 16-byte salts and 32-byte
+  derived keys); no plaintext passwords, emails or third-party analytics are stored.
+* Same-origin requests, pre-auth double-submit CSRF, and per-session CSRF enforced for
+  every state change. API results are private/no-store, no CORS permissions. All SQL
+  parameters bound. Per-user queries and composite primary key on user + item ID;
+  item IDs can be reused across accounts without leaking records. No URLs are fetched
+  server-side; optional HTTPS links open in the visitor's browser.
+* DB-backed login/signup rate limits per client/account and globally; bounded request
+  and field sizes, private SQLite volume, browser security headers. Reverse proxy
+  should add request/concurrency limits for public traffic as appropriate. No password
+  reset or email verification until intentionally configured.
+* User-generated notes and books are private; JSON export is available in the account.
+  Keep production backups private and restrict direct DB access to administrators.
+
+## Indexing / upgrades and backup
+
+`public/catalog.json` is the authoritative static resource list for this copy. Merge
+new independently verified records after deduplicating URLs/IDs and retaining stable
+catalogue IDs; deploy only metadata, not external copyrighted full texts. Do not
+replace the database or run `docker compose down -v` on upgrade. Update files,
+rebuild the app, and validate the same services. Back up SQLite via the online backup
+API, not a raw copy of a live WAL database. Store backups in a private location,
+not in the repo or public folder. For a host-based installation use
+`python deploy/backup.py /private/data/library.sqlite3 /private/backups/library-DATE.sqlite3`.
+For the Docker volume, securely mount it read-only into a separate Python backup
+container with a private backup destination, then run the same backup helper.
+Restoration should be offline with an explicit maintenance window and integrity check.
+
+Use the bundled sample proxy configs only after inspecting the concrete existing VPS
+configuration and certificate mechanism. No external server has been modified by this build.
+
+## Patristic indexing provenance
+The current public catalogue has **886 records** (668 curated links plus 218
+publisher-index-confirmed additions; 8 of the 218 additionally checked as actual
+HTTP destinations and HTML titles, and 210 not individually checked). The separate
+389 review candidates are deliberately excluded from publicly displayed resources.
+Public search exposes link-verification status and each new record includes source
+index, edition information, and verification notes. Research scripts, the
+transport/duplicate/review data, and manual curation provenance live under
+`indexing/`, not web-served routes. Run the documented
+`indexing/scraper/ingest.py` pipeline with honest limits and review flags, then
+`python indexing/merge_catalog.py` after checking the report. Only the
+index-confirmed reviewed list is merged; the script is idempotent and checks
+IDs, normalized URLs, title+author, verification fields, and the review queue.
+
+### Subject-tag precision (v2)
+Entering an existing tag in the main search bar uses exact, case/diacritic/punctuation-normalized subject matching, not keyword or synonym expansion. Subject chips and the dropdown combine conjunctively with other active filters. All other searches score catalogue text as before. Subject relevance identifies content addressed by the linked work/edition; it is not an endorsement of its claims or proof of doctrinal authority. The focused Papal primacy review is documented in `indexing/primacy-tag-review.json`; all 13 tagged records have specific textual evidence. Run `node tests/test_catalogue.js` for search and filter regressions.
+
+### Host-owned Reading Room (v3)
+
+The app includes a Reading Room and catalogue links to **related** hosted editions when available. The actual 32 MB collection is a separate deliverable and must not be copied into this Git repository, Docker image or account database. The default deployment exposes zero hosted editions.
+
+1. Confirm the VPS's hosting jurisdiction and the redistribution permissions of each edition first. The starter archive's manifest establishes US underlying public-domain status, not worldwide rights. Project Gutenberg copies remain free and unmodified with their original notices and license; do not charge for reader or download access. If not cleared for the VPS jurisdiction, do not mount/enable the archive. Use external catalogue links instead.
+2. Copy the validated archive's `manifest.json` and `files/` to a separate host directory (suggested `/srv/bcl-archive`). Keep evidence and SHA256SUMS privately alongside the staging archive, and verify checksums before publishing. Grant UID/GID 10001 directory traversal and file-read permissions, never write permissions. Do not alter the original book bytes. No credentials or account data belong in this directory.
+3. Set `BCL_ARCHIVE_HOST_DIR=/srv/bcl-archive` and, **only after the review in step 1**, `BCL_ARCHIVE_RIGHTS_APPROVED=1` in the private deployment environment. Run `docker compose -f compose.yaml -f compose.archive.yaml up -d --build` using the same Compose project as the existing site; the named bookshelf DB volume remains unchanged. The optional override mounts the archive read-only.
+4. Check `/api/reading-room` and the displayed Reading Room. Missing or altered files and unsupported rights/types are omitted, not advertised. Every served file is checked against manifest size, media type, SHA-256, allowed edition IDs, path and rights policy. The initial 11 edition IDs were explicitly reviewed; a new archive ingestion requires adding reviewed IDs to `reading_room.py` following the same validation rules. Reader pages are presentation chunks, not print pages; download always returns original bytes. PDFs support single byte ranges and a built-in browser viewer where supported, with a normal download fallback.
+
+No access to the archive requires login. Source URLs, editorial provenance and rights notices remain visible. Related catalogue links identify the underlying work but never imply the same translation or complete text; the adapted Spiritual Exercises has no exact match. Restrict the host archive directory to trusted administrators and mount read-only in the container. Tests: `python -m unittest discover -s tests -v`, `node tests/test_catalogue.js`. Browser-native PDF viewer behavior still needs a deployed-browser smoke test.

@@ -1,0 +1,13 @@
+# Optional addition; mount host-owned archive only after jurisdiction/rights review.
+services:
+  library:
+    environment:
+      BCL_ARCHIVE_DIR: /srv/bcl-archive
+      BCL_ARCHIVE_RIGHTS_APPROVED: ${BCL_ARCHIVE_RIGHTS_APPROVED:-0}
+    volumes:
+      - type: bind
+        source: ${BCL_ARCHIVE_HOST_DIR:-/srv/bcl-archive}
+        target: /srv/bcl-archive
+        read_only: true
+        bind:
+          create_host_path: false

@@ -1,0 +1,11 @@
+# Add these separate site blocks to the EXISTING Caddyfile. Do not replace it,
+# and do not start Caddy if another reverse proxy owns :80/:443.
+benedictscatholiclibrary.com {
+    request_body {
+        max_size 8KB
+    }
+    reverse_proxy 127.0.0.1:8765
+}
+www.benedictscatholiclibrary.com {
+    redir https://benedictscatholiclibrary.com{uri} permanent
+}

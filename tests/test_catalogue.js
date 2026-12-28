@@ -1,0 +1,30 @@
+'use strict';
+const assert=require('node:assert/strict');
+const C=require('../public/catalog-utils.js');
+const rows=require('../public/catalog.json');
+const base={sort:'relevance',query:'',saved:new Set()};
+const by=(query,options={})=>C.filtered(rows,{...base,query,...options});
+for(const topic of ['Papal primacy','Grace','Eucharist','Tradition']){
+ const result=by(topic),expected=rows.filter(r=>C.hasTopic(r,topic));
+ assert.ok(expected.length>0,topic);
+ assert.equal(result.length,expected.length);
+ assert.deepEqual(new Set(result.map(r=>r.id)),new Set(expected.map(r=>r.id)));
+ assert.deepEqual(new Set(by(topic.toUpperCase()+'  ').map(r=>r.id)),new Set(expected.map(r=>r.id)));
+ assert.deepEqual(new Set(by('',{topic}).map(r=>r.id)),new Set(expected.map(r=>r.id)));
+ console.log(topic,result.length);
+}
+const primacy=by('papal-primacy');
+assert.equal(primacy.length,13);
+assert.ok(primacy.some(r=>r.id==='r193'));
+assert.ok(primacy.some(r=>r.id==='r103'));
+for(const id of ['r080','r176','r195','r199','r068'])assert.ok(!primacy.some(r=>r.id===id));
+assert.ok(C.hasTopic(rows.find(r=>r.id==='r195'),'Eucharist'));
+const combined=by('Papal primacy',{topic:'Ecumenism'});
+assert.ok(combined.length>0);
+assert.deepEqual(new Set(combined.map(r=>r.id)),new Set(rows.filter(r=>C.hasTopic(r,'Papal primacy')&&C.hasTopic(r,'Ecumenism')).map(r=>r.id)));
+assert.ok(by('Papal primacy',{category:'Councils'}).every(r=>r.category==='Councils'&&C.hasTopic(r,'Papal primacy')));
+assert.ok(by('Lumen Gentium').some(r=>r.id==='r083'));
+assert.ok(by('John Paul II').length>0);
+assert.ok(by('papal primacy',{topic:'Grace'}).every(r=>C.hasTopic(r,'Grace')));
+assert.equal(new Set(rows.map(r=>r.id)).size,886);
+console.log('Exact normalized subject search, chips, text search, and intersections passed.');

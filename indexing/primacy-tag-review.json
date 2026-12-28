@@ -1,0 +1,238 @@
+[
+  {
+    "id": "r083",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
+    "evidence": "Lumen Gentium §§18, 22–23: the Petrine office and primacy in relation to episcopal collegiality.",
+    "before": [
+      "Ecclesiology",
+      "Church",
+      "Papacy",
+      "Mary"
+    ],
+    "after": [
+      "Papal primacy",
+      "Ecclesiology",
+      "Church",
+      "Papacy",
+      "Mary"
+    ]
+  },
+  {
+    "id": "r101",
+    "url": "https://www.newadvent.org/fathers/3811.htm",
+    "evidence": "Chalcedon canon 28 and accompanying acts explicitly discuss Old Rome’s primacy and Constantinople’s rank. The tag identifies subject matter, not acceptance of every canon.",
+    "before": [
+      "Christology",
+      "Two natures",
+      "Papacy"
+    ],
+    "after": [
+      "Papal primacy",
+      "Christology",
+      "Two natures",
+      "Papacy"
+    ]
+  },
+  {
+    "id": "r103",
+    "url": "https://www.newadvent.org/fathers/3813.htm",
+    "evidence": "Acts include Agatho’s letter to the emperor on Petrine authority and preservation of Roman faith; distinguish the letter from the conciliar definition.",
+    "before": [
+      "Christology",
+      "Monothelitism",
+      "Papacy",
+      "Agatho"
+    ],
+    "after": [
+      "Papal primacy",
+      "Christology",
+      "Monothelitism",
+      "Papacy",
+      "Agatho"
+    ]
+  },
+  {
+    "id": "r193",
+    "url": "https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html",
+    "evidence": "Vatican Latin Pastor Aeternus, chapters I–III: primacy, its perpetuity and jurisdiction.",
+    "before": [
+      "Papacy",
+      "Primacy",
+      "Infallibility"
+    ],
+    "after": [
+      "Papal primacy",
+      "Papacy",
+      "Infallibility"
+    ]
+  },
+  {
+    "id": "r194",
+    "url": "https://iarccum.org/doc/2198/",
+    "evidence": "IARCCUM English Pastor Aeternus, chapters II–III: successors of Peter and jurisdiction.",
+    "before": [
+      "Papacy",
+      "Primacy",
+      "Infallibility"
+    ],
+    "after": [
+      "Papal primacy",
+      "Papacy",
+      "Infallibility"
+    ]
+  },
+  {
+    "id": "r195",
+    "url": "https://www.romanmissal.org/denzinger/p251.html",
+    "evidence": "Linked Denzinger folio 251 covers Dz 691–693 (Filioque, Eucharistic bread, purgatory); primacy is on another folio. Remove primacy from this specific excerpt.",
+    "before": [
+      "Papal primacy",
+      "Filioque",
+      "Purgatory",
+      "Ecumenism"
+    ],
+    "after": [
+      "Filioque",
+      "Purgatory",
+      "Ecumenism",
+      "Eucharist"
+    ]
+  },
+  {
+    "id": "ext-91ba3491e08fdbb0",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html",
+    "evidence": "Ut Unum Sint §§88–96 discusses the Bishop of Rome and the exercise of primacy in Christian unity.",
+    "before": [
+      "Ecumenism",
+      "Church",
+      "Papacy",
+      "Unity"
+    ],
+    "after": [
+      "Papal primacy",
+      "Ecumenism",
+      "Church",
+      "Papacy",
+      "Unity"
+    ]
+  },
+  {
+    "id": "ext-2916b2f08309e4f7",
+    "url": "https://www.papalencyclicals.net/councils/ecum08.htm",
+    "evidence": "Constantinople IV (869–870), canon 21: papal and patriarchal rank and treatment of Roman see. Council status differs in Catholic and Orthodox traditions.",
+    "before": [
+      "Councils",
+      "Church history",
+      "Papacy",
+      "Ecclesiology"
+    ],
+    "after": [
+      "Papal primacy",
+      "Councils",
+      "Church history",
+      "Papacy",
+      "Ecclesiology"
+    ]
+  },
+  {
+    "id": "ext-876dbd2e7b6d0088",
+    "url": "https://www.papalencyclicals.net/councils/ecum17.htm",
+    "evidence": "Florence session 6 (6 July 1439), decree of union with the Greeks: universal primacy and governance.",
+    "before": [
+      "Councils",
+      "Ecumenism",
+      "Papal primacy",
+      "Filioque"
+    ],
+    "after": [
+      "Papal primacy",
+      "Councils",
+      "Ecumenism",
+      "Filioque"
+    ]
+  },
+  {
+    "id": "ext-1dd8e356f6ce2a64",
+    "url": "https://isidore.co/aquinas/english/ContraErrGraecorum.htm",
+    "evidence": "Contra Errores Graecorum II.32–38 deals directly with primacy and jurisdiction; the medieval treatise’s source attributions need historical scrutiny.",
+    "before": [
+      "Ecumenism",
+      "Trinity",
+      "Filioque",
+      "Papacy"
+    ],
+    "after": [
+      "Papal primacy",
+      "Ecumenism",
+      "Trinity",
+      "Filioque",
+      "Papacy"
+    ]
+  },
+  {
+    "id": "ext-75a51635e4dc1529",
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19981031_primato-successore-pietro_en.html",
+    "evidence": "CDF reflections §§3–13 exclusively discuss the nature and exercise of the primacy.",
+    "before": [
+      "Papal primacy",
+      "Papacy",
+      "Ecclesiology",
+      "Ecumenism"
+    ],
+    "after": [
+      "Papal primacy",
+      "Papacy",
+      "Ecclesiology",
+      "Ecumenism"
+    ]
+  },
+  {
+    "id": "ext-31b1c7aa344ccb98",
+    "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_29061896_satis-cognitum.html",
+    "evidence": "Satis Cognitum §§12–15 discusses Petrine succession and primacy of jurisdiction.",
+    "before": [
+      "Church",
+      "Ecclesiology",
+      "Papal primacy",
+      "Unity"
+    ],
+    "after": [
+      "Papal primacy",
+      "Church",
+      "Ecclesiology",
+      "Unity"
+    ]
+  },
+  {
+    "id": "ext-9c4a38e907cf3121",
+    "url": "https://www.newmanreader.org/works/miscellaneous/cathedra.html",
+    "evidence": "Cathedra Sempiterna discusses the enduring teaching and governing authority of Peter’s chair, not merely papal biography.",
+    "before": [
+      "Papacy",
+      "Church authority",
+      "Ecclesiology",
+      "John Henry Newman"
+    ],
+    "after": [
+      "Papal primacy",
+      "Papacy",
+      "Church authority",
+      "Ecclesiology",
+      "John Henry Newman"
+    ]
+  },
+  {
+    "id": "ext-dab5ea0bc3b7076e",
+    "url": "https://www.newadvent.org/fathers/3815.htm",
+    "evidence": "Sardica canons 3–5 set out the role of the Roman bishop in appeals; this is a historical local council, not itself an ecumenical definition.",
+    "before": [
+      "Patristics",
+      "Councils"
+    ],
+    "after": [
+      "Papal primacy",
+      "Patristics",
+      "Councils"
+    ]
+  }
+]

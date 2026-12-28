@@ -1,0 +1,31 @@
+services:
+  library:
+    build: .
+    init: true
+    restart: unless-stopped
+    environment:
+      BCL_DB_PATH: /var/lib/bcl/library.sqlite3
+      BCL_ORIGINS: ${BCL_ORIGINS:-https://benedictscatholiclibrary.com,https://www.benedictscatholiclibrary.com}
+      # Only trusted reverse-proxy source IP(s); never '*'.
+      FORWARDED_ALLOW_IPS: ${BCL_PROXY_TRUST:-127.0.0.1}
+    ports:
+      - "127.0.0.1:${BCL_HOST_PORT:-8765}:8000"
+    volumes:
+      - library_db:/var/lib/bcl
+    read_only: true
+    tmpfs:
+      - /tmp:size=16M
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 15s
+    pids_limit: 128
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2).read()"]
+      interval: 30s
+      timeout: 3s
+      start_period: 10s
+      retries: 3
+volumes:
+  library_db:
