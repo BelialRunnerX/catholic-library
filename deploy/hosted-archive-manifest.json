@@ -9400,11 +9400,367 @@
       "related_catalogue_ids": [
         "ext-f7fa158cf80d3fd7"
       ]
+    },
+    {
+      "edition_id": "ia-genuineepistleso00wake",
+      "catalogue_id": "ext-18cb7682d418bf7e",
+      "source_identifier": "genuineepistleso00wake",
+      "title": "The Genuine Epistles of the Apostolical Fathers — Wake, 1846",
+      "author": "Clement of Rome; Ignatius of Antioch; Polycarp of Smyrna; Barnabas (attributed); Hermas; anonymous early Christian writers",
+      "publication_year": 1846,
+      "publication": "Philadelphia : Published by an Association of Gentlemen",
+      "volume": null,
+      "subjects": [
+        "Apostolic Fathers",
+        "Patristics",
+        "Episcopacy",
+        "Martyrdom",
+        "Early church"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/genuineepistleso00wake",
+      "metadata_url": "https://archive.org/metadata/genuineepistleso00wake",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1846, Philadelphia : Published by an Association of Gentlemen, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF genuineepistleso00wake.pdf (24411694 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 7: Philadelphia association imprint 1846, from seventh London edition; page 9 contents distinguishes First Clement, Ignatius, Polycarp, Barnabas, Hermas and partial Second Clement.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/genuineepistleso00wake/genuineepistleso00wake.pdf",
+      "source_file": {
+        "name": "genuineepistleso00wake.pdf",
+        "format": "Text PDF",
+        "size": "24411694",
+        "sha1": "c4de7da81d2b13720962bb63005de7f34e456fd6",
+        "md5": "47ee4d27d50b6d99170988a8a35eeadb"
+      },
+      "source_facts": {
+        "identifier": "genuineepistleso00wake",
+        "title": "The genuine epistles of the Apostical Fathers, St. Clement, St. Ignatius, St. Polycarp, St. Barnabas, the Pastro of Hermas, and an account of the martyrdoms of St. Ignatius and St. Polycarp, written by those who were present at their sufferings ...",
+        "creator": "Wake, William, 1657-1737",
+        "date": "1846",
+        "publisher": "Philadelphia : Published by an Association of Gentlemen",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "xx, 300 p. ; 24 cm",
+          "Includes index"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "316"
+      },
+      "source_bytes": 24411694,
+      "source_sha1": "c4de7da81d2b13720962bb63005de7f34e456fd6",
+      "source_md5": "47ee4d27d50b6d99170988a8a35eeadb",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "genuineepistleso00wake.pdf",
+        "format": "Text PDF",
+        "size": "24411694",
+        "sha1": "c4de7da81d2b13720962bb63005de7f34e456fd6",
+        "md5": "47ee4d27d50b6d99170988a8a35eeadb"
+      },
+      "verified_at": "2026-12-28T19:59:26Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Index ends on printed p. 300 (PDF 306), The End. Includes traditionally attributed/spurious texts; historical Anglican translation and notes are distinct from the primary texts.",
+      "translator_editor": "William Wake (Anglican Archbishop of Canterbury, translator and introductory discourses); Philadelphia library edition from the seventh London edition",
+      "file": "files/ia-genuineepistleso00wake.pdf",
+      "bytes": 24411694,
+      "sha256": "73e79baa2c468b49d49519bde976e6592109cf859ad6c561f56df676364090d3",
+      "source_validation": {
+        "pages": 312,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 312,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated. Historical OCR may contain errors; verify quotations against the page image.",
+      "related_catalogue_ids": [
+        "ext-18cb7682d418bf7e"
+      ]
+    },
+    {
+      "edition_id": "ia-ecclesiasticalhi00euseuoft",
+      "catalogue_id": "ext-c3cb6d562166169c",
+      "source_identifier": "ecclesiasticalhi00euseuoft",
+      "title": "The Ecclesiastical History of Eusebius in Syriac (1898)",
+      "author": "Eusebius of Caesarea",
+      "publication_year": 1898,
+      "publication": "Cambridge : University Press",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "Patristics",
+        "Early church",
+        "Syriac Christianity"
+      ],
+      "language": "syc-en",
+      "source_item": "https://archive.org/details/ecclesiasticalhi00euseuoft",
+      "metadata_url": "https://archive.org/metadata/ecclesiasticalhi00euseuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1898, Cambridge : University Press, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF ecclesiasticalhi00euseuoft.pdf (33104209 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF 7 title page Cambridge University Press 1898; explicitly edited from manuscript witnesses and Armenian collation.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/ecclesiasticalhi00euseuoft/ecclesiasticalhi00euseuoft.pdf",
+      "source_file": {
+        "name": "ecclesiasticalhi00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "33104209",
+        "sha1": "36213472bc6c8ecc35c58fa5a897d63a6abdfa08",
+        "md5": "84cf2d90b3136619e13b0846f9ca5851"
+      },
+      "source_facts": {
+        "identifier": "ecclesiasticalhi00euseuoft",
+        "title": "The ecclesiastical history of Eusebius in Syriac",
+        "creator": "Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340",
+        "date": "1898",
+        "publisher": "Cambridge : University Press",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26 28 36",
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "448"
+      },
+      "source_bytes": 33104209,
+      "source_sha1": "36213472bc6c8ecc35c58fa5a897d63a6abdfa08",
+      "source_md5": "84cf2d90b3136619e13b0846f9ca5851",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "ecclesiasticalhi00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "33104209",
+        "sha1": "36213472bc6c8ecc35c58fa5a897d63a6abdfa08",
+        "md5": "84cf2d90b3136619e13b0846f9ca5851"
+      },
+      "verified_at": "2026-12-28T19:59:27Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Syriac body is right-to-left; original title/covers and English preface survive, with Syriac opening leaves near PDF 438–440. Machine OCR of Syriac is unreliable and not a verified transcription.",
+      "translator_editor": "William Wright and Norman McLean (editors); Adalbert Merx (collation of ancient Armenian version)",
+      "file": "files/ia-ecclesiasticalhi00euseuoft.pdf",
+      "bytes": 33104209,
+      "sha256": "b16ea489070f70501a364ac22f14cbc075d2da8865040ac0d99109846d7a05f9",
+      "source_validation": {
+        "pages": 444,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 444,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated. Syriac is read right to left; OCR of the Syriac pages is unreliable, consult the page image.",
+      "related_catalogue_ids": [
+        "ext-c3cb6d562166169c"
+      ]
+    },
+    {
+      "edition_id": "ia-thehomiliesofchr02chryuoft",
+      "catalogue_id": "ext-f1c607c5396df5c0",
+      "source_identifier": "thehomiliesofchr02chryuoft",
+      "title": "Homilies of St. John Chrysostom on Second Corinthians (1848)",
+      "author": "John Chrysostom",
+      "publication_year": 1848,
+      "publication": "Oxford : J.H. Parker",
+      "volume": "2",
+      "subjects": [
+        "Patristics",
+        "Scripture",
+        "Biblical commentary",
+        "Second Corinthians",
+        "Pauline epistles"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/thehomiliesofchr02chryuoft",
+      "metadata_url": "https://archive.org/metadata/thehomiliesofchr02chryuoft",
+      "source_collection": [
+        "emmanuelcollege",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-doctors",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1848, Oxford : J.H. Parker, Emmanuel - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF thehomiliesofchr02chryuoft.pdf (30483686 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF 11 title page Oxford John Henry Parker and London F. and J. Rivington 1848, preface PDF 13 names Rev. J. Ashworth.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/thehomiliesofchr02chryuoft/thehomiliesofchr02chryuoft.pdf",
+      "source_file": {
+        "name": "thehomiliesofchr02chryuoft.pdf",
+        "format": "Text PDF",
+        "size": "30483686",
+        "sha1": "a66209cd528fd79dd38d13c5778cb6d772b1775b",
+        "md5": "3332ad03f60e22e1f302e2261832b62f"
+      },
+      "source_facts": {
+        "identifier": "thehomiliesofchr02chryuoft",
+        "title": "The homilies of S. John of Chrysostom on the Second Epistle of St. Paul the Apostle to the Corinthians",
+        "creator": [
+          "John Chrysostom, Saint, d. 407",
+          "Ashworth, John Ashworth"
+        ],
+        "date": "1848",
+        "publisher": "Oxford : J.H. Parker",
+        "contributor": "Emmanuel - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Vol. 2",
+        "volume": "2",
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "396"
+      },
+      "source_bytes": 30483686,
+      "source_sha1": "a66209cd528fd79dd38d13c5778cb6d772b1775b",
+      "source_md5": "3332ad03f60e22e1f302e2261832b62f",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "thehomiliesofchr02chryuoft.pdf",
+        "format": "Text PDF",
+        "size": "30483686",
+        "sha1": "a66209cd528fd79dd38d13c5778cb6d772b1775b",
+        "md5": "3332ad03f60e22e1f302e2261832b62f"
+      },
+      "verified_at": "2026-12-28T19:59:27Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Greek-word index reaches printed p. 363, The End and corrigenda on PDF 385. English historical translation with notes, not a magisterial text.",
+      "translator_editor": "John Ashworth (translator, acknowledged in preface); Library of Fathers, translated by members of the English Church",
+      "file": "files/ia-thehomiliesofchr02chryuoft.pdf",
+      "bytes": 30483686,
+      "sha256": "9ad31be8e55b6ff9bf7cb8bd0755063179a1ad7b3a158cd7837d5c0fe425726a",
+      "source_validation": {
+        "pages": 392,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 392,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated. Historical OCR may contain errors; verify quotations against the page image.",
+      "related_catalogue_ids": [
+        "ext-f1c607c5396df5c0"
+      ]
+    },
+    {
+      "edition_id": "ia-historiaeecclesi00euseuoft",
+      "catalogue_id": "ext-5060068f9b9c121f",
+      "source_identifier": "historiaeecclesi00euseuoft",
+      "title": "Eusebii Pamphili Historiae Ecclesiasticae Libri X — Schwegler (1852)",
+      "author": "Eusebius of Caesarea",
+      "publication_year": 1852,
+      "publication": "Tubingae Typis et impensis L.F. Fues",
+      "volume": null,
+      "subjects": [
+        "Church history",
+        "Patristics",
+        "Early church",
+        "Greek patristics"
+      ],
+      "language": "grc-la",
+      "source_item": "https://archive.org/details/historiaeecclesi00euseuoft",
+      "metadata_url": "https://archive.org/metadata/historiaeecclesi00euseuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1852, Tubingae Typis et impensis L.F. Fues, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF historiaeecclesi00euseuoft.pdf (34902090 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF 5 original title states Libri X (ten books), Schwegler, Tübingen/Oxford 1852. Latin preface and Greek original text with apparatus.",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/historiaeecclesi00euseuoft/historiaeecclesi00euseuoft.pdf",
+      "source_file": {
+        "name": "historiaeecclesi00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "34902090",
+        "sha1": "7edf7e25e2b5097302ffef388e3f4c28e538abf5",
+        "md5": "2b01a8f702081fcbdd6275de10d50696"
+      },
+      "source_facts": {
+        "identifier": "historiaeecclesi00euseuoft",
+        "title": "Historiae ecclesiasticae libri 9. Recognovit Albertus Schwegler. Accedit brevis adnotatio critica",
+        "creator": [
+          "Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340",
+          "Schwegler, Albert, 1819-1857"
+        ],
+        "date": "1852",
+        "publisher": "Tubingae Typis et impensis L.F. Fues",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "University of Toronto",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "In Greek, editorial matter in Latin",
+          "26"
+        ],
+        "volume": null,
+        "language": [
+          "lat",
+          "grc"
+        ],
+        "ppi": "400",
+        "imagecount": "464"
+      },
+      "source_bytes": 34902090,
+      "source_sha1": "7edf7e25e2b5097302ffef388e3f4c28e538abf5",
+      "source_md5": "2b01a8f702081fcbdd6275de10d50696",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "historiaeecclesi00euseuoft.pdf",
+        "format": "Text PDF",
+        "size": "34902090",
+        "sha1": "7edf7e25e2b5097302ffef388e3f4c28e538abf5",
+        "md5": "2b01a8f702081fcbdd6275de10d50696"
+      },
+      "verified_at": "2026-12-28T19:59:28Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Greek index ends printed p. 440 (PDF 454); chronological table pp. 441–442 (PDF 455–456). Historical critical apparatus and chronology are editorial scholarship.",
+      "translator_editor": "Albert Schwegler (critical editor); Tübingen: Ludwig Friedrich Fues; Oxford: John Henry Parker",
+      "file": "files/ia-historiaeecclesi00euseuoft.pdf",
+      "bytes": 34902090,
+      "sha256": "a815815225719fbeb7472f47de777ea99f9625305128ac47b7163cdb0734c627",
+      "source_validation": {
+        "pages": 460,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 460,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated. Historical OCR may contain errors; verify quotations against the page image.",
+      "related_catalogue_ids": [
+        "ext-5060068f9b9c121f"
+      ]
     }
   ],
   "summary": {
     "approved_count": 99,
     "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
-  "count": 125
+  "count": 129
 }

@@ -39,9 +39,11 @@ assert.ok(mixed.rows.every(r=>C.hasTopic(r,'Papal primacy')&&C.profile(r).role==
 assert.ok(!C.filtered(rows,{query:'Papal primacy',role:[C.ROLE.teaching]}).some(r=>r.id===chal.id));
 assert.ok(C.filtered(rows,{query:'Grace',role:[C.ROLE.mixed]}).some(r=>r.id===orange.id));
 assert.ok(!C.filtered(rows,{query:'Grace',role:[C.ROLE.primary]}).some(r=>r.id===orange.id));
-assert.equal(C.faceted(rows,{query:'',role:[]}).rows.length,3454);
+assert.ok(rows.length>=3454);
+assert.equal(rows.length,require('../public/catalogue-status.json').public_records);
+assert.equal(C.faceted(rows,{query:'',role:[]}).rows.length,rows.length);
 assert.deepEqual(C.readState(C.writeState({role:[C.ROLE.mixed,C.ROLE.scholar],query:'Grace'})).role,[C.ROLE.mixed,C.ROLE.scholar]);
-console.log('PASS: reviewed mixed-document distinctions, Chieti, source-role filtering and exact bound PDF page sections; all 3454 catalogue records preserved');
+console.log('PASS: reviewed mixed-document distinctions, Chieti, source-role filtering and exact bound PDF page sections; all '+rows.length+' catalogue records preserved');
 // Deterministic DOM / HTML fixture executes the actual UI helpers.
 const fs=require('node:fs'),vm=require('node:vm');
 const source=fs.readFileSync(require.resolve('../public/app.js'),'utf8'),render=source.slice(source.indexOf('function profileMarkup'),source.indexOf('function openDetails'));

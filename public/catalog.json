@@ -67572,42 +67572,32 @@
   },
   {
     "id": "ext-18cb7682d418bf7e",
-    "title": "The genuine epistles of the Apostical Fathers, St. Clement, St. Ignatius, St. Polycarp, St. Barnabas, the Pastro of Hermas, and an account of the martyrdoms of St. Ignatius and St. Polycarp, written by those who were present at their sufferings ...",
-    "author": "Wake, William, 1657-1737",
+    "title": "The Genuine Epistles of the Apostolical Fathers — Wake, 1846",
+    "author": "Clement of Rome; Ignatius of Antioch; Polycarp of Smyrna; Barnabas (attributed); Hermas; anonymous early Christian writers",
     "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
-    "era": "Modern",
-    "authority": "Reference / scholarship",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/genuineepistleso00wake",
     "topics": [
+      "Apostolic Fathers",
       "Patristics",
-      "Church history"
+      "Episcopacy",
+      "Martyrdom",
+      "Early church"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1846); source metadata lists 316 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1846 historical edition. William Wake (Anglican Archbishop of Canterbury, translator and introductory discourses); Philadelphia library edition from the seventh London edition. Index ends on printed p. 300 (PDF 306), The End. Includes traditionally attributed/spurious texts; historical Anglican translation and notes are distinct from the primary texts.",
     "year": 1846,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=2&output=json",
-    "edition": "Institutional archive scan, print edition 1846; Philadelphia : Published by an Association of Gentlemen",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Apostolic Fathers",
-      "Fathers of the Church",
-      "Christian literature, Early"
-    ],
+    "source_index": "https://archive.org/metadata/genuineepistleso00wake",
+    "edition": "Philadelphia : Published by an Association of Gentlemen, 1846; William Wake (Anglican Archbishop of Canterbury, translator and introductory discourses); Philadelphia library edition from the seventh London edition",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "genuineepistleso00wake",
-    "archive_collection": [
-      "Princeton",
-      "americana",
-      "fav-folksinger_",
-      "fav-yvee555"
-    ],
-    "scan_image_count": 316,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-59292b60a64cb127",
@@ -98596,41 +98586,31 @@
   },
   {
     "id": "ext-c3cb6d562166169c",
-    "title": "The ecclesiastical history of Eusebius in Syriac",
-    "author": "Eusebius, of Caesarea, Bishop of Caesarea, ca. 260-ca. 340",
+    "title": "The Ecclesiastical History of Eusebius in Syriac (1898)",
+    "author": "Eusebius of Caesarea",
     "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Patristic",
-    "authority": "Historical edition / study — not magisterial authority",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/ecclesiasticalhi00euseuoft",
     "topics": [
+      "Church history",
       "Patristics",
-      "Church history"
+      "Early church",
+      "Syriac Christianity"
     ],
-    "summary": "Historical printed edition (1898); institutional catalogue lists Cambridge : University Press. Consult the actual title page and text for scholarly context and exact attribution.",
+    "summary": "1898 historical edition. William Wright and Norman McLean (editors); Adalbert Merx (collation of ancient Armenian version). Syriac body is right-to-left; original title/covers and English preface survive, with Syriac opening leaves near PDF 438–440. Machine OCR of Syriac is unreliable and not a verified transcription.",
     "year": 1898,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
-    "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=collection%3Auniversity_of_toronto+AND+mediatype%3Atexts+AND+year%3A%5B1400+TO+1930%5D+AND+%28subject%3A%22Fathers+of+the+church%22+OR+subject%3Apatristics+OR+title%3A%22patrologia%22+OR+title%3A%22ante-nicene%22+OR+title%3A%22nicene+and+post-nicene%22+OR+subject%3A%22Church+history%22%29&output=json",
-    "edition": "Cambridge : University Press, 1898",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Manually reviewed from title and institutional subjects; do not infer exact doctrinal authority",
-    "bibliographic_subjects": [
-      "Church history -- Primitive and early church, ca. 30-600",
-      "Syriac language -- Texts"
-    ],
+    "access": "Free online",
+    "language": "Syriac with English preface",
+    "source_index": "https://archive.org/metadata/ecclesiasticalhi00euseuoft",
+    "edition": "Cambridge : University Press, 1898; William Wright and Norman McLean (editors); Adalbert Merx (collation of ancient Armenian version)",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "ecclesiasticalhi00euseuoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto"
-    ],
-    "rights_note": "Linked institutional source only. Catalogue says NOT_IN_COPYRIGHT; actual file and edition not independently verified for hosting.",
-    "source_metadata_url": "https://archive.org/metadata/ecclesiasticalhi00euseuoft",
-    "meta_review": "Conservative linked-edition review; destination and file rights verification pending. Historical secondary sources can reflect confessional viewpoints."
+    "review_required": false
   },
   {
     "id": "ext-a39648fd4458038e",
@@ -104701,6 +104681,63 @@
     "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
     "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "5edselecttreatis01athauoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-f1c607c5396df5c0",
+    "title": "Homilies of St. John Chrysostom on Second Corinthians (1848)",
+    "author": "John Chrysostom",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/thehomiliesofchr02chryuoft",
+    "topics": [
+      "Patristics",
+      "Scripture",
+      "Biblical commentary",
+      "Second Corinthians",
+      "Pauline epistles"
+    ],
+    "summary": "1848 historical edition. John Ashworth (translator, acknowledged in preface); Library of Fathers, translated by members of the English Church. Greek-word index reaches printed p. 363, The End and corrigenda on PDF 385. English historical translation with notes, not a magisterial text.",
+    "year": 1848,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/thehomiliesofchr02chryuoft",
+    "edition": "Oxford : J.H. Parker, 1848; John Ashworth (translator, acknowledged in preface); Library of Fathers, translated by members of the English Church",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "thehomiliesofchr02chryuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-5060068f9b9c121f",
+    "title": "Eusebii Pamphili Historiae Ecclesiasticae Libri X — Schwegler (1852)",
+    "author": "Eusebius of Caesarea",
+    "category": "Fathers",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
+    "url": "https://archive.org/details/historiaeecclesi00euseuoft",
+    "topics": [
+      "Church history",
+      "Patristics",
+      "Early church",
+      "Greek patristics"
+    ],
+    "summary": "1852 historical edition. Albert Schwegler (critical editor); Tübingen: Ludwig Friedrich Fues; Oxford: John Henry Parker. Greek index ends printed p. 440 (PDF 454); chronological table pp. 441–442 (PDF 455–456). Historical critical apparatus and chronology are editorial scholarship.",
+    "year": 1852,
+    "featured": false,
+    "access": "Free online",
+    "language": "Greek and Latin",
+    "source_index": "https://archive.org/metadata/historiaeecclesi00euseuoft",
+    "edition": "Tubingae Typis et impensis L.F. Fues, 1852; Albert Schwegler (critical editor); Tübingen: Ludwig Friedrich Fues; Oxford: John Henry Parker",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "historiaeecclesi00euseuoft",
     "review_required": false
   }
 ]
