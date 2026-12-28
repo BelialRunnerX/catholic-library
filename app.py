@@ -17,6 +17,7 @@ from urllib.parse import urlsplit, urlencode
 from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, Response, StreamingResponse
 from reading_room import Archive, text_page
+import archivist
 from fulltext_search import search as search_pdf_text
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -36,6 +37,7 @@ PUBLIC_FILES = {
     "/collections": "collections.html", "/collections/": "collections.html", "/collections.html": "collections.html",
     "/home.css": "home.css", "/home.js": "home.js", "/collections.js": "collections.js",
     "/support": "support.html", "/support.html": "support.html",
+    "/archivist":"archivist.html", "/archivist.html":"archivist.html", "/archivist.js":"archivist.js", "/archivist.css":"archivist.css",
     "/reading-room": "reading-room.html", "/reading-room.html": "reading-room.html",
     "/reading-room.js": "reading-room.js", "/pdf-highlight.mjs":"pdf-highlight.mjs", "/pdf-reader.mjs":"pdf-reader.mjs", "/reading-room.css": "reading-room.css",
     "/bookshelf": "bookshelf.html", "/bookshelf/": "bookshelf.html",
@@ -170,6 +172,7 @@ class Library:
         with self.db() as con:
             con.execute("PRAGMA journal_mode=WAL")
             con.executescript(SCHEMA)
+            con.executescript(archivist.SCHEMA)
         os.chmod(self.db_path, 0o600)
 
     @contextmanager
@@ -627,6 +630,10 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
     async def api_error(_request, exc):
         return private_json({"error": exc.message}, exc.status)
 
+    @web.exception_handler(archivist.ReviewError)
+    async def review_error(_request, exc):
+        return private_json({"error": exc.message}, exc.status)
+
     @web.exception_handler(sqlite3.Error)
     async def db_error(_request, _exc):
         return private_json({"error":"The library is temporarily unavailable."},503)
@@ -636,6 +643,42 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         with library.db() as c:
             c.execute("SELECT 1 FROM users LIMIT 1").fetchone()
         return private_json({"ok":True})
+
+    @web.get("/api/archivist")
+    def archivist_own(request:Request):
+        with library.db() as c:
+            sess=library.require_session(request,c); uid=sess["user_id"]
+            return private_json({"role":archivist.role_for(c,uid),"items":archivist.own(c,uid)})
+
+    @web.post("/api/archivist")
+    async def archivist_submit(request:Request):
+        data=await read_json(request)
+        def change():
+            sess=library.require_session(request);library.require_csrf(request,sess)
+            uid=sess["user_id"]
+            library.rate([("archivist-submit:"+str(uid),10,3600),("archivist-submit-global",120,60)])
+            with library.db() as c:
+                c.execute("BEGIN IMMEDIATE");sess=library.require_session(request,c);library.require_csrf(request,sess)
+                return private_json({"id":archivist.submit(c,sess["user_id"],data)},201)
+        return await run_in_threadpool(change)
+
+    @web.get("/api/archivist/review")
+    def archivist_review(request:Request,status:str="pending",offset:int=0):
+        with library.db() as c:
+            sess=library.require_session(request,c)
+            return private_json(archivist.review_queue(c,sess["user_id"],status,offset))
+
+    @web.post("/api/archivist/review")
+    @web.post("/api/archivist/merge")
+    async def archivist_review_write(request:Request):
+        data=await read_json(request)
+        def change():
+            with library.db() as c:
+                c.execute("BEGIN IMMEDIATE");sess=library.require_session(request,c);library.require_csrf(request,sess)
+                action=archivist.merge if request.url.path.endswith("/merge") else archivist.edit
+                action(c,sess["user_id"],data)
+                return private_json({"ok":True})
+        return await run_in_threadpool(change)
 
     @web.get("/api/account")
     def account(request: Request):
