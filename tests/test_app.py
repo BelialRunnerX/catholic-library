@@ -127,7 +127,8 @@ class TestLibrary(unittest.TestCase):
         collections=self.a.get("/collections.html").text
         self.assertIn('id="collection-cards"',collections)
         self.assertIn('id="era-cards"',collections)
-        self.assertIn('id="author-cards"',collections)
+        for section in ('father-cards','doctor-cards','council-cards','author-directory','author-query','author-era'):
+            self.assertIn(f'id="{section}"',collections)
         self.assertEqual(self.a.get('/home.js').status_code,200)
         self.assertEqual(self.a.get('/collections.js').status_code,200)
         self.assertEqual(self.a.get('/home.css').status_code,200)
