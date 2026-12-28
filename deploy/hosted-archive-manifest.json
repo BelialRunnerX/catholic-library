@@ -8337,11 +8337,531 @@
       "related_catalogue_ids": [
         "ext-90775bc664155102"
       ]
+    },
+    {
+      "edition_id": "ia-geschichtederalt01harnuoft",
+      "catalogue_id": "ext-cbc3de20d4c9ef13",
+      "source_identifier": "geschichtederalt01harnuoft",
+      "title": "Geschichte der altchristlichen Litteratur bis Eusebius — Erster Teil, first scan part",
+      "author": "Adolf von Harnack",
+      "publication_year": 1893,
+      "publication": "Leipzig, Hinrichs",
+      "volume": "1, pt.1",
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Reference"
+      ],
+      "language": "de",
+      "source_item": "https://archive.org/details/geschichtederalt01harnuoft",
+      "metadata_url": "https://archive.org/metadata/geschichtederalt01harnuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1893, Leipzig, Hinrichs, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF geschichtederalt01harnuoft.pdf (39864327 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF pages 6–7 printed Leipzig J. C. Hinrichs 1893 title leaves; metadata volume 1 part 1",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/geschichtederalt01harnuoft/geschichtederalt01harnuoft.pdf",
+      "source_file": {
+        "name": "geschichtederalt01harnuoft.pdf",
+        "format": "Text PDF",
+        "size": "39864327",
+        "sha1": "975a59aea02caeb12592e59ce3ec06bca22f5ab0",
+        "md5": "5eb3a16e404c40f85eba72edeffcc442"
+      },
+      "source_facts": {
+        "identifier": "geschichtederalt01harnuoft",
+        "title": "Geschichte der altchristlichen Litteratur bis Eusebius",
+        "creator": "Harnack, Adolf von, 1851-1930",
+        "date": "1893",
+        "publisher": "Leipzig, Hinrichs",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "University of Toronto",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "Vol. 1, pt. 1. Die Überlieferung und der Bestand.- Vol. 1, pt. 2. Christliche Schriften.- Vol. 2, pt. 1. Die Chronologie der Litteratur bis Irenäus.- Vol. 2, pt. 2. Die Chronologie der Litteratur von Irenäus bis Eusebius",
+          "26"
+        ],
+        "volume": "1, pt.1",
+        "language": "ger",
+        "ppi": "400",
+        "imagecount": "554"
+      },
+      "source_bytes": 39864327,
+      "source_sha1": "975a59aea02caeb12592e59ce3ec06bca22f5ab0",
+      "source_md5": "5eb3a16e404c40f85eba72edeffcc442",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "geschichtederalt01harnuoft.pdf",
+        "format": "Text PDF",
+        "size": "39864327",
+        "sha1": "975a59aea02caeb12592e59ce3ec06bca22f5ab0",
+        "md5": "5eb3a16e404c40f85eba72edeffcc442"
+      },
+      "verified_at": "2026-12-28T15:59:55Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. German historical scholarship, first scan part only, covers material through printed page 480; ends with Christliche Schriften aus Aegypten, not the entire first volume or complete series.",
+      "translator_editor": "with the collaboration of Erwin Preuschen",
+      "file": "files/ia-geschichtederalt01harnuoft.pdf",
+      "bytes": 39864327,
+      "sha256": "0e267c0f97a533fe900dd9521dd11b6303b416680682139320300a5addd9a493",
+      "source_validation": {
+        "pages": 550,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 550,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-cbc3de20d4c9ef13"
+      ]
+    },
+    {
+      "edition_id": "ia-diebriefedesigna00baueuoft",
+      "catalogue_id": "ext-823adef89244ced7",
+      "source_identifier": "diebriefedesigna00baueuoft",
+      "title": "Die Briefe des Ignatius von Antiochia und der Polykarpbrief",
+      "author": "Walter Bauer; Ignatius of Antioch; Polycarp of Smyrna",
+      "publication_year": 1920,
+      "publication": "Tübingen : Mohr",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Apostolic Fathers",
+        "Epistles"
+      ],
+      "language": "de-grc",
+      "source_item": "https://archive.org/details/diebriefedesigna00baueuoft",
+      "metadata_url": "https://archive.org/metadata/diebriefedesigna00baueuoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1920, Tübingen : Mohr, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF diebriefedesigna00baueuoft.pdf (14203089 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 5 title explicitly Tübingen J. C. B. Mohr (Paul Siebeck) 1920; Handbuch zum Neuen Testament, Ergänzungsband, Die Apostolischen Väter II",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/diebriefedesigna00baueuoft/diebriefedesigna00baueuoft.pdf",
+      "source_file": {
+        "name": "diebriefedesigna00baueuoft.pdf",
+        "format": "Text PDF",
+        "size": "14203089",
+        "sha1": "e7c91646e29dd9c463bf3fb58b58f2aaea041b34",
+        "md5": "dad76a1596f9b89c1237319c5f9c7a63"
+      },
+      "source_facts": {
+        "identifier": "diebriefedesigna00baueuoft",
+        "title": "Die Briefe des Ignatius von Antiochia und der Polykarpbrief",
+        "creator": [
+          "Bauer, Walter, 1877-1960",
+          "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+          "Polycarp, Saint, Bishop of Smyrna"
+        ],
+        "date": "1920",
+        "publisher": "Tübingen : Mohr",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "msn",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": [
+          "ger",
+          "grc"
+        ],
+        "ppi": "400",
+        "imagecount": "128"
+      },
+      "source_bytes": 14203089,
+      "source_sha1": "e7c91646e29dd9c463bf3fb58b58f2aaea041b34",
+      "source_md5": "dad76a1596f9b89c1237319c5f9c7a63",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "diebriefedesigna00baueuoft.pdf",
+        "format": "Text PDF",
+        "size": "14203089",
+        "sha1": "e7c91646e29dd9c463bf3fb58b58f2aaea041b34",
+        "md5": "dad76a1596f9b89c1237319c5f9c7a63"
+      },
+      "verified_at": "2026-12-28T15:59:56Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. German scholarly commentary and presentation of Ignatius and Polycarp letters; printed page 298 ends Polycarp epistle discussion. Historical Protestant scholarship, not magisterial.",
+      "translator_editor": "Walter Bauer, commentary; Hans Lietzmann, series editor",
+      "file": "files/ia-diebriefedesigna00baueuoft.pdf",
+      "bytes": 14203089,
+      "sha256": "64e1163dc06bf1bc81a04f3e609b6a7d6fc295234875aef4e251fa4b07f6d746",
+      "source_validation": {
+        "pages": 124,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 124,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-823adef89244ced7"
+      ]
+    },
+    {
+      "edition_id": "ia-manualofpatrolog00steauoft",
+      "catalogue_id": "ext-76c7b8888d4769ec",
+      "source_identifier": "manualofpatrolog00steauoft",
+      "title": "A Manual of Patrology",
+      "author": "Wallace Nelson Stearns",
+      "publication_year": 1899,
+      "publication": "New York, Scribner",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Reference"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/manualofpatrolog00steauoft",
+      "metadata_url": "https://archive.org/metadata/manualofpatrolog00steauoft",
+      "source_collection": [
+        "robarts",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "toronto-patristic",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1899, New York, Scribner, Robarts - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF manualofpatrolog00steauoft.pdf (8986910 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 9 New York Charles Scribner's Sons 1899; page 10 copyright 1899",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/manualofpatrolog00steauoft/manualofpatrolog00steauoft.pdf",
+      "source_file": {
+        "name": "manualofpatrolog00steauoft.pdf",
+        "format": "Text PDF",
+        "size": "8986910",
+        "sha1": "eacedc1c27c28792be7b08f092a7a6b7ac6c96da",
+        "md5": "020043535e103e710e91287c334d0791"
+      },
+      "source_facts": {
+        "identifier": "manualofpatrolog00steauoft",
+        "title": "A manual of patrology, being a concise account of the chief persons, sects, orders etc. in Christian history, from the first century to the period of the Reformation, with select bibliographical references",
+        "creator": "Stearns, Wallace Nelson",
+        "date": "1899",
+        "publisher": "New York, Scribner",
+        "contributor": "Robarts - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "26",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "214"
+      },
+      "source_bytes": 8986910,
+      "source_sha1": "eacedc1c27c28792be7b08f092a7a6b7ac6c96da",
+      "source_md5": "020043535e103e710e91287c334d0791",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "manualofpatrolog00steauoft.pdf",
+        "format": "Text PDF",
+        "size": "8986910",
+        "sha1": "eacedc1c27c28792be7b08f092a7a6b7ac6c96da",
+        "md5": "020043535e103e710e91287c334d0791"
+      },
+      "verified_at": "2026-12-28T15:59:56Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Reference work on persons, sects and orders from first century to Reformation, with bibliography and map index ending on PDF page 203. Historical scholarship, not magisterial.",
+      "translator_editor": "Introduction by J. H. Thayer",
+      "file": "files/ia-manualofpatrolog00steauoft.pdf",
+      "bytes": 8986910,
+      "sha256": "f64f9572c646cb9afed0ca3884331de3c90d508ed1879c7abcd0cdce3c2bbc60",
+      "source_validation": {
+        "pages": 210,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 210,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-76c7b8888d4769ec"
+      ]
+    },
+    {
+      "edition_id": "ia-livesofmosteminent01cave",
+      "catalogue_id": "ext-84ca1aaa5a5cf602",
+      "source_identifier": "livesofmosteminent01cave",
+      "title": "Lives of the Most Eminent Fathers of the Church — Volume I (1840)",
+      "author": "William Cave",
+      "publication_year": 1840,
+      "publication": "Oxford, Printed by J. Vincent for T. Tegg, London",
+      "volume": "1",
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Saints"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/livesofmosteminent01cave",
+      "metadata_url": "https://archive.org/metadata/livesofmosteminent01cave",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1840, Oxford, Printed by J. Vincent for T. Tegg, London, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF livesofmosteminent01cave.pdf (28637419 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 9 Oxford J. Vincent for Thomas Tegg London 1840, new edition revised by Henry Cary, vol. I",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/livesofmosteminent01cave/livesofmosteminent01cave.pdf",
+      "source_file": {
+        "name": "livesofmosteminent01cave.pdf",
+        "format": "Text PDF",
+        "size": "28637419",
+        "sha1": "708d7d9ed3706d194fa4f922e4c43b38f551d397",
+        "md5": "92f6ea052aec6cf0bbdb0029814e4cfc"
+      },
+      "source_facts": {
+        "identifier": "livesofmosteminent01cave",
+        "title": "Lives of the most eminent fathers of the church that flourished in the first four centuries; with an historical account of the state of paganism under the first Christian emperors",
+        "creator": [
+          "Cave, William, 1637-1713",
+          "Cary, Henry, 1804-1870. ed"
+        ],
+        "date": "1840",
+        "publisher": "Oxford, Printed by J. Vincent for T. Tegg, London",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "\"Table of editions referred to\": v. 1, p. [iv]-v",
+        "volume": "1",
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "506"
+      },
+      "source_bytes": 28637419,
+      "source_sha1": "708d7d9ed3706d194fa4f922e4c43b38f551d397",
+      "source_md5": "92f6ea052aec6cf0bbdb0029814e4cfc",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "livesofmosteminent01cave.pdf",
+        "format": "Text PDF",
+        "size": "28637419",
+        "sha1": "708d7d9ed3706d194fa4f922e4c43b38f551d397",
+        "md5": "92f6ea052aec6cf0bbdb0029814e4cfc"
+      },
+      "verified_at": "2026-12-28T15:59:57Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Volume I only; printed page 463 chronological table at PDF page 495; actual scanned page images exist even where OCR is weak. Anglican historical scholarship.",
+      "translator_editor": "revised by Henry Cary",
+      "file": "files/ia-livesofmosteminent01cave.pdf",
+      "bytes": 28637419,
+      "sha256": "f96529f1d9353ab03cecae5fe0dd76e50023693008bb0e70caf9f19a1250e887",
+      "source_validation": {
+        "pages": 502,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 502,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-84ca1aaa5a5cf602"
+      ]
+    },
+    {
+      "edition_id": "ia-onrightuseofearl00blun",
+      "catalogue_id": "ext-c9599e7e78177c24",
+      "source_identifier": "onrightuseofearl00blun",
+      "title": "On the Right Use of the Early Fathers — Third Edition",
+      "author": "John James Blunt",
+      "publication_year": 1869,
+      "publication": "London : J. Murray",
+      "volume": null,
+      "subjects": [
+        "Patristics",
+        "Church history",
+        "Hermeneutics"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/onrightuseofearl00blun",
+      "metadata_url": "https://archive.org/metadata/onrightuseofearl00blun",
+      "source_collection": [
+        "Princeton",
+        "americana"
+      ],
+      "source_discovery": "princeton",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1869, London : J. Murray, Princeton Theological Seminary Library, NOT_IN_COPYRIGHT, canonical PDF onrightuseofearl00blun.pdf (33605338 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 11 John Murray London third edition 1869",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/onrightuseofearl00blun/onrightuseofearl00blun.pdf",
+      "source_file": {
+        "name": "onrightuseofearl00blun.pdf",
+        "format": "Text PDF",
+        "size": "33605338",
+        "sha1": "abd4527838d79f438c4324b49ae8bcb42a9e8ac3",
+        "md5": "b31018aae52310c9aff67a407ecd9f5d"
+      },
+      "source_facts": {
+        "identifier": "onrightuseofearl00blun",
+        "title": "On the right use of the early Fathers",
+        "creator": "Blunt, John J. (John James), 1794-1855",
+        "date": "1869",
+        "publisher": "London : J. Murray",
+        "contributor": "Princeton Theological Seminary Library",
+        "scanningcenter": "nj",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": "Includes bibliographical references and index",
+        "volume": null,
+        "language": "eng",
+        "ppi": "400",
+        "imagecount": "576"
+      },
+      "source_bytes": 33605338,
+      "source_sha1": "abd4527838d79f438c4324b49ae8bcb42a9e8ac3",
+      "source_md5": "b31018aae52310c9aff67a407ecd9f5d",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "onrightuseofearl00blun.pdf",
+        "format": "Text PDF",
+        "size": "33605338",
+        "sha1": "abd4527838d79f438c4324b49ae8bcb42a9e8ac3",
+        "md5": "b31018aae52310c9aff67a407ecd9f5d"
+      },
+      "verified_at": "2026-12-28T15:59:58Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Two series of Cambridge lectures on interpreting the Fathers, with index at printed page 542 (PDF 566). Anglican scholarly perspective, including contested anti-Roman readings; not Catholic doctrinal authority.",
+      "translator_editor": "Third edition",
+      "file": "files/ia-onrightuseofearl00blun.pdf",
+      "bytes": 33605338,
+      "sha256": "4346bb57abc86bf29fc3ac7f2896cef53ed2f547c17eb072a79945df2259d522",
+      "source_validation": {
+        "pages": 572,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 572,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-c9599e7e78177c24"
+      ]
+    },
+    {
+      "edition_id": "ia-lentensermons00unknuoft",
+      "catalogue_id": "ext-cc4c431a48249205",
+      "source_identifier": "lentensermons00unknuoft",
+      "title": "Lenten Sermons — First Edition (1891)",
+      "author": "Various Catholic preachers",
+      "publication_year": 1891,
+      "publication": "Elizabeth, NJ : [s.n",
+      "volume": null,
+      "subjects": [
+        "Sermons",
+        "Spirituality",
+        "Devotion",
+        "Lent",
+        "Passion of Christ"
+      ],
+      "language": "en",
+      "source_item": "https://archive.org/details/lentensermons00unknuoft",
+      "metadata_url": "https://archive.org/metadata/lentensermons00unknuoft",
+      "source_collection": [
+        "kellylibrary",
+        "toronto",
+        "university_of_toronto"
+      ],
+      "source_discovery": "kelly-theology",
+      "rights": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+      "rights_evidence": "Institutional Internet Archive metadata: 1891, Elizabeth, NJ : [s.n, Kelly - University of Toronto, NOT_IN_COPYRIGHT, canonical PDF lentensermons00unknuoft.pdf (28524723 bytes). Exact provider MD5, SHA1, local SHA256 and structural validation. Title-page evidence: PDF page 5 Elizabeth N.J. 1891 first edition edited by Augustine Wirth, O.S.B.; copyright 1891 on page 6",
+      "status": "validated-file",
+      "source_download": "https://archive.org/download/lentensermons00unknuoft/lentensermons00unknuoft.pdf",
+      "source_file": {
+        "name": "lentensermons00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "28524723",
+        "sha1": "7d4a7c5fa10524abd9ea6267914ba4412e29e272",
+        "md5": "e573e4e5c468586d2da7794ee9a3d8ba"
+      },
+      "source_facts": {
+        "identifier": "lentensermons00unknuoft",
+        "title": "Lenten sermons",
+        "creator": "Wirth, Augustine, O.S.B., 1828-1901",
+        "date": "1891",
+        "publisher": "Elizabeth, NJ : [s.n",
+        "contributor": "Kelly - University of Toronto",
+        "scanningcenter": "uoft",
+        "sponsor": "MSN",
+        "rights": null,
+        "licenseurl": null,
+        "possible-copyright-status": "NOT_IN_COPYRIGHT",
+        "description": [
+          "393 p",
+          "The way of the cross -- Skeleton sermons on the Seven last words -- From Mount Olivet to Mount Calvary -- Man's relation to God -- The Seven last words of Christ on the cross -- Questions of the soul"
+        ],
+        "volume": null,
+        "language": "eng",
+        "ppi": "500",
+        "imagecount": "412"
+      },
+      "source_bytes": 28524723,
+      "source_sha1": "7d4a7c5fa10524abd9ea6267914ba4412e29e272",
+      "source_md5": "e573e4e5c468586d2da7794ee9a3d8ba",
+      "source_format": "pdf",
+      "format": "pdf",
+      "media_type": "application/pdf",
+      "planned_pdf_kind": "source-original",
+      "available_original_pdf": {
+        "name": "lentensermons00unknuoft.pdf",
+        "format": "Text PDF",
+        "size": "28524723",
+        "sha1": "7d4a7c5fa10524abd9ea6267914ba4412e29e272",
+        "md5": "e573e4e5c468586d2da7794ee9a3d8ba"
+      },
+      "verified_at": "2026-12-28T15:59:59Z",
+      "hosting_review": "Actual historical edition and title/end reviewed. Catholic sermons organized by Lenten courses including the Way of the Cross and Good Friday; final printed page 393 ends Amen on PDF page 401.",
+      "translator_editor": "Rev. Augustine Wirth, O.S.B., editor",
+      "file": "files/ia-lentensermons00unknuoft.pdf",
+      "bytes": 28524723,
+      "sha256": "cef51ce739c02e50667612cf0d54143c4504e4398e06751796d39fafe0c30d1e",
+      "source_validation": {
+        "pages": 408,
+        "encrypted": false,
+        "document_actions_detected": false,
+        "note": "Structural validation only; title-page/edition completeness review separate."
+      },
+      "pdf_pages": 408,
+      "reading_note": "Original institutional PDF facsimile, unchanged source bytes; printed pagination may differ from PDF viewer page. Historical editorial perspective as indicated.",
+      "related_catalogue_ids": [
+        "ext-cc4c431a48249205"
+      ]
     }
   ],
   "summary": {
     "approved_count": 99,
     "source": "80 previously published and 19 additionally reviewed exact historical source bytes; hosted counts require live PDF publisher confirmation"
   },
-  "count": 113
+  "count": 119
 }

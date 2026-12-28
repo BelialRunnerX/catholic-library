@@ -63909,42 +63909,30 @@
   },
   {
     "id": "ext-76c7b8888d4769ec",
-    "title": "A manual of patrology, being a concise account of the chief persons, sects, orders etc. in Christian history, from the first century to the period of the Reformation, with select bibliographical references",
-    "author": "Stearns, Wallace Nelson",
-    "category": "Fathers",
+    "title": "A Manual of Patrology",
+    "author": "Wallace Nelson Stearns",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical scholarship; not magisterial authority",
     "url": "https://archive.org/details/manualofpatrolog00steauoft",
     "topics": [
       "Patristics",
-      "Church history"
+      "Church history",
+      "Reference"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1899); source metadata lists 214 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1899 historical edition. Introduction by J. H. Thayer. Reference work on persons, sects and orders from first century to Reformation, with bibliography and map index ending on PDF page 203. Historical scholarship, not magisterial.",
     "year": 1899,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1899; New York, Scribner",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Fathers of the church"
-    ],
+    "source_index": "https://archive.org/metadata/manualofpatrolog00steauoft",
+    "edition": "New York, Scribner, 1899; Introduction by J. H. Thayer",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "manualofpatrolog00steauoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto",
-      "fav-ggough",
-      "fav-gregorovivs",
-      "fav-songosun"
-    ],
-    "scan_image_count": 214,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-b9b795dda5efb961",
@@ -66322,41 +66310,30 @@
   },
   {
     "id": "ext-84ca1aaa5a5cf602",
-    "title": "Lives of the most eminent fathers of the church that flourished in the first four centuries; with an historical account of the state of paganism under the first Christian emperors",
-    "author": "Cave, William, 1637-1713",
-    "category": "Fathers",
+    "title": "Lives of the Most Eminent Fathers of the Church — Volume I (1840)",
+    "author": "William Cave",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical scholarship; not magisterial authority",
     "url": "https://archive.org/details/livesofmosteminent01cave",
     "topics": [
       "Patristics",
-      "Church history"
+      "Church history",
+      "Saints"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1840); source metadata lists 506 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1840 historical edition. revised by Henry Cary. Volume I only; printed page 463 chronological table at PDF page 495; actual scanned page images exist even where OCR is weak. Anglican historical scholarship.",
     "year": 1840,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1840; Oxford, Printed by J. Vincent for T. Tegg, London",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Fathers of the church",
-      "Apostolic Fathers",
-      "Paganism"
-    ],
+    "source_index": "https://archive.org/metadata/livesofmosteminent01cave",
+    "edition": "Oxford, Printed by J. Vincent for T. Tegg, London, 1840; revised by Henry Cary",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "livesofmosteminent01cave",
-    "archive_collection": [
-      "Princeton",
-      "americana",
-      "fav-deepheart"
-    ],
-    "scan_image_count": 506,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-fd3e0a2a023ea27b",
@@ -82679,47 +82656,33 @@
   },
   {
     "id": "ext-c9599e7e78177c24",
-    "title": "On the right use of the early Fathers",
-    "author": "Blunt, John J. (John James), 1794-1855",
-    "category": "Fathers",
+    "title": "On the Right Use of the Early Fathers — Third Edition",
+    "author": "John James Blunt",
+    "category": "Research & archives",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
-    "url": "https://archive.org/details/onrightuseearly02blungoog",
+    "authority": "Historical scholarship; not magisterial authority",
+    "url": "https://archive.org/details/onrightuseofearl00blun",
     "topics": [
       "Patristics",
       "Church history",
-      "Apologetics"
+      "Hermeneutics"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1869); source metadata lists 577 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "1869 historical edition. Third edition. Two series of Cambridge lectures on interpreting the Fathers, with index at printed page 542 (PDF 566). Anglican scholarly perspective, including contested anti-Roman readings; not Catholic doctrinal authority.",
     "year": 1869,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
-    "language": "English / Ancient Greek",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=2&output=json",
-    "edition": "Institutional archive scan, print edition 1869; London : J. Murray",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/onrightuseofearl00blun",
+    "edition": "London : J. Murray, 1869; Third edition",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "onrightuseofearl00blun",
     "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Daillé, Jean, 1594-1670",
-      "Gibbon, Edward, 1737-1794. History of the decline and fall of the Roman Empire",
-      "Gibbon, Edward, 1737-1794. The history of the decline and fall of the Roman empire",
-      "Church of England -- Controversial literature",
-      "Church of England",
-      "Church of England -- Doctrinal and controversial works",
-      "History of the decline and fall of the Roman Empire (Gibbon, Edward)",
-      "Fathers of the church"
-    ],
-    "archive_identifier": "onrightuseearly02blungoog",
-    "archive_collection": [
-      "americana",
-      "fav-dnstoddart",
-      "fav-jjnigro"
-    ],
-    "scan_image_count": 577,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "alternate_source_urls": [
+      "https://archive.org/details/onrightuseearly02blungoog"
+    ]
   },
   {
     "id": "ext-6b6f6aca1ef72bcd",
@@ -85093,7 +85056,7 @@
       "Patristics",
       "Church history"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1893); source metadata lists 1086 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
+    "summary": "Historical print resource catalogued by Internet Archive (1893); source metadata lists 1086 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement. A separately reviewed partial scan of the first part is available in the Reading Room, not the entire linked volume.",
     "year": 1893,
     "featured": false,
     "access": "Free public archive item (index; not independently tested)",
@@ -85114,7 +85077,8 @@
       "fav-laurentcp"
     ],
     "scan_image_count": 1086,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "rights_note": "Linked source only. Historical publication year is not an independent rights certification.",
+    "hosted_edition_note": "A separate 1893 scan part is hosted, ending at printed page 480; the linked longer source remains bibliographic metadata only."
   },
   {
     "id": "ext-a0a3bc90764dd6f9",
@@ -91599,50 +91563,29 @@
   {
     "id": "ext-823adef89244ced7",
     "title": "Die Briefe des Ignatius von Antiochia und der Polykarpbrief",
-    "author": "Bauer, Walter, 1877-1960",
+    "author": "Walter Bauer; Ignatius of Antioch; Polycarp of Smyrna",
     "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
-    "era": "Modern",
-    "authority": "Reference / scholarship",
+    "era": "Patristic",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/diebriefedesigna00baueuoft",
     "topics": [
       "Patristics",
-      "Church history",
-      "Theology",
-      "Doctrine",
-      "Priesthood",
-      "Saints"
+      "Apostolic Fathers",
+      "Epistles"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1920); source metadata lists 128 scanned images. Verify the edition and doctrinal context before citation. Catalogue metadata, not a doctrinal endorsement.",
+    "summary": "1920 historical edition. Walter Bauer, commentary; Hans Lietzmann, series editor. German scholarly commentary and presentation of Ignatius and Polycarp letters; printed page 298 ends Polycarp epistle discussion. Historical Protestant scholarship, not magisterial.",
     "year": 1920,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
-    "language": "German / Ancient Greek",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1920; Tübingen : Mohr",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
-    "review_required": false,
-    "tagging_method": "Publisher bibliographic subjects and title",
-    "bibliographic_subjects": [
-      "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
-      "Polycarp, Saint, Bishop of Smyrna",
-      "Fathers of the church",
-      "Theology -- History Early church, ca. 30-600"
-    ],
+    "access": "Free online",
+    "language": "German with Greek references",
+    "source_index": "https://archive.org/metadata/diebriefedesigna00baueuoft",
+    "edition": "Tübingen : Mohr, 1920; Walter Bauer, commentary; Hans Lietzmann, series editor",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "diebriefedesigna00baueuoft",
-    "archive_collection": [
-      "robarts",
-      "toronto",
-      "university_of_toronto",
-      "fav-bhills99",
-      "fav-corne_d_auroch_",
-      "fav-gabrielchou",
-      "fav-mmos",
-      "fav-papa_0608"
-    ],
-    "scan_image_count": 128,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "review_required": false
   },
   {
     "id": "ext-cc347829797b39c9",
@@ -104673,6 +104616,35 @@
     "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
     "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
     "archive_identifier": "gregoryofnazianz00ullmuoft",
+    "review_required": false
+  },
+  {
+    "id": "ext-cc4c431a48249205",
+    "title": "Lenten Sermons — First Edition (1891)",
+    "author": "Various Catholic preachers",
+    "category": "Spirituality",
+    "kind": "Book",
+    "source": "Internet Archive",
+    "era": "Modern",
+    "authority": "Historical scholarship; not magisterial authority",
+    "url": "https://archive.org/details/lentensermons00unknuoft",
+    "topics": [
+      "Sermons",
+      "Spirituality",
+      "Devotion",
+      "Lent",
+      "Passion of Christ"
+    ],
+    "summary": "1891 historical edition. Rev. Augustine Wirth, O.S.B., editor. Catholic sermons organized by Lenten courses including the Way of the Cross and Good Friday; final printed page 393 ends Amen on PDF page 401.",
+    "year": 1891,
+    "featured": false,
+    "access": "Free online",
+    "language": "English",
+    "source_index": "https://archive.org/metadata/lentensermons00unknuoft",
+    "edition": "Elizabeth, NJ : [s.n, 1891; Rev. Augustine Wirth, O.S.B., editor",
+    "metadata_verification": "Actual source bytes and provider SHA1/MD5 verified; title page, historical edition and end matter reviewed",
+    "rights_note": "Public domain in the United States: pre-1931 printed edition; institutional scan metadata and physical title/end reviewed; unchanged original scan. US hosting scope only.",
+    "archive_identifier": "lentensermons00unknuoft",
     "review_required": false
   }
 ]
