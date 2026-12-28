@@ -1,0 +1,71 @@
+# Independent Docker Manager project. Set variables in the project environment.
+# Requires a pinned commit of the public repository containing discord-bot/.
+services:
+  bootstrap:
+    image: python:3.13-slim
+    restart: "no"
+    environment:
+      BCL_SOURCE_COMMIT: ${BCL_SOURCE_COMMIT:?Pinned public commit required}
+      BCL_SOURCE_SHA256: ${BCL_SOURCE_SHA256:?Pinned source tar SHA-256 required}
+    volumes:
+      - bot_app:/app
+      - bot_index:/var/lib/bcl-bot
+    command:
+      - sh
+      - -ec
+      - |
+        chown 10001:10001 /var/lib/bcl-bot
+        chmod 700 /var/lib/bcl-bot
+        python - <<'PY'
+        import os, re, urllib.request, hashlib, tarfile, io, pathlib
+        commit=os.environ['BCL_SOURCE_COMMIT']
+        digest=os.environ['BCL_SOURCE_SHA256']
+        if not re.fullmatch('[0-9a-f]{40}',commit) or not re.fullmatch('[0-9a-f]{64}',digest): raise SystemExit("Invalid pinned release")
+        release=pathlib.Path('/app/releases')/commit
+        if not (release/'.ready').exists():
+            with urllib.request.urlopen('https://codeload.github.com/BelialRunnerX/catholic-library/tar.gz/'+commit,timeout=90) as r: data=r.read(64*1024*1024+1)
+            if len(data)>64*1024*1024 or hashlib.sha256(data).hexdigest()!=digest: raise SystemExit("Source digest mismatch")
+            release.mkdir(parents=True,exist_ok=True)
+            with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as tar: tar.extractall(release,filter='data')
+        PY
+        release="/app/releases/$${BCL_SOURCE_COMMIT}"
+        if [ ! -f "$$release/.ready" ]; then
+          python -m pip install --disable-pip-version-check --no-cache-dir --target "$$release/deps" -r "$$release/catholic-library-$${BCL_SOURCE_COMMIT}/discord-bot/requirements.txt"
+          touch "$$release/.ready"
+        fi
+  bot:
+    image: python:3.13-slim
+    user: "10001:10001"
+    init: true
+    restart: unless-stopped
+    environment:
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN:?Configure token securely}
+      GUILD_ID: ${GUILD_ID:?Numeric server ID required}
+      BCL_SEARCH_DB: /var/lib/bcl-bot/text.sqlite3
+      BCL_ARCHIVE_DIR: /srv/bcl-archive
+      PYTHONPATH: /app/releases/${BCL_SOURCE_COMMIT}/deps
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    working_dir: /app/releases/${BCL_SOURCE_COMMIT}/catholic-library-${BCL_SOURCE_COMMIT}/discord-bot
+    command: ["python","bot.py"]
+    volumes:
+      - bot_app:/app:ro
+      - bot_index:/var/lib/bcl-bot
+      - hosted_archive:/srv/bcl-archive:ro
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+    read_only: true
+    tmpfs:
+      - /tmp:size=32M
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 48
+    mem_limit: 768m
+    cpus: 0.75
+volumes:
+  bot_app:
+  bot_index:
+  hosted_archive:
+    external: true
+    name: ${BCL_ARCHIVE_VOLUME:?Existing verified archive volume name required}
