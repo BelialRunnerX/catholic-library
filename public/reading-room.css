@@ -18,3 +18,5 @@
 .pdf-stage canvas.rr-highlight-overlay{position:absolute;inset:0;width:100%;height:100%;background:transparent;box-shadow:none;pointer-events:none}
 .pdf-stage canvas.rr-highlight-overlay.drawing{pointer-events:auto;cursor:crosshair;touch-action:none}
 .pdf-stage:has(.rr-highlight-overlay.drawing){touch-action:none}
+
+.rr-citation-box{margin:0 0 1rem;padding:.7rem;border:1px solid #c6baa2;border-radius:6px}.rr-citation-box summary{cursor:pointer;font-weight:700;color:#26394b}

@@ -10,7 +10,7 @@ async function privateRequest(path,opts={}){
  try{const response=await fetch(path,{credentials:'same-origin',cache:'no-store',...opts,signal:controller.signal});const data=await response.json().catch(()=>({}));
  if(!response.ok)throw Error(data.error||'Account request failed.');return data;}finally{clearTimeout(timer);}
 }
-export async function startPdfReader(id,edition){
+export async function startPdfReader(id,edition,onRenderedPage=()=>{}){
  if(!/^[a-z0-9][a-z0-9_-]{0,79}$/.test(id))throw Error('Invalid edition');
  const shell=$('pdf-viewer'),stage=$('rr-page-stage'),holder=$('rr-canvas-holder');
  shell.hidden=false;
@@ -130,7 +130,7 @@ export async function startPdfReader(id,edition){
   $('rr-zoom').value=zoom;$('rr-zoom-out').disabled=zoom===levels[0];$('rr-zoom-in').disabled=zoom===levels[levels.length-1];
  }
  async function draw(n=page,scroll=true){
-  const targetPage=clamp(Number(n)||1,1,doc.numPages);if(targetPage!==page){draft=null;drag=null;highDrawing=false;}else if(drag){drag=null;draft=null;highDrawing=false;}
+  const targetPage=clamp(Number(n)||1,1,doc.numPages);if(targetPage!==page){draft=null;drag=null;highDrawing=false;onRenderedPage(null);}else if(drag){drag=null;draft=null;highDrawing=false;}
   page=targetPage;renderedPage=null;controls();markerControls();noteControls();highControls();
   const t=++serial;if(renderTask)renderTask.cancel();
   $('rr-pdf-status').textContent='Rendering page '+page+' of '+doc.numPages+'…';
@@ -151,7 +151,7 @@ export async function startPdfReader(id,edition){
    mountHighlights(canvas);renderTask=null;
    if(scroll)stage.scrollTo({top:0,left:0});
    $('rr-pdf-status').textContent='Page '+page+' of '+doc.numPages+' · '+Math.round(scale*100)+'%';
-   renderedPage=page;markerControls();noteShow(page);highShow();
+   renderedPage=page;markerControls();noteShow(page);highShow();onRenderedPage(page);
   }catch(err){if(t!==serial||err?.name==='RenderingCancelledException')return;$('rr-pdf-status').textContent='Unable to render this page. Use Open PDF separately or Download PDF.';if(!holder.firstChild)throw err;}
  }
  function go(n){draw(n).catch(()=>{});}
