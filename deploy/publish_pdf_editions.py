@@ -105,7 +105,8 @@ def validate_source(root,r):
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}",eid):raise ValueError(f"Invalid edition ID {eid!r}")
     path=safe_child(root,r["file"],"files")
     if not path.is_file():raise ValueError(f"Missing source {eid}: {path}")
-    if path.stat().st_size!=r["bytes"] or path.stat().st_size>MAX_SOURCE or sha(path)!=r["sha256"]:raise ValueError(f"Source integrity check failed: {eid}")
+    limit=MAX_PDF if r.get("format")=="pdf" else MAX_SOURCE
+    if r.get("format") not in ("pdf","txt") or path.stat().st_size!=r["bytes"] or path.stat().st_size>limit or sha(path)!=r["sha256"]:raise ValueError(f"Source integrity check failed: {eid}")
     return path
 def pdf_pages(path):
     if path.stat().st_size>MAX_PDF:raise ValueError(f"PDF exceeds bounded output size {path}")

@@ -75,6 +75,14 @@ CREATE TABLE IF NOT EXISTS bookshelf(
     reading_status TEXT NOT NULL CHECK(reading_status IN ('to-read','reading','read','reference')),
     notes TEXT NOT NULL, updated_at INTEGER NOT NULL, PRIMARY KEY(user_id,item_id)
 );
+CREATE TABLE IF NOT EXISTS reading_progress(
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    edition_id TEXT NOT NULL, pdf_sha TEXT NOT NULL, title TEXT NOT NULL, author TEXT NOT NULL,
+    page INTEGER NOT NULL CHECK(page BETWEEN 1 AND 10000),
+    pages INTEGER NOT NULL CHECK(pages BETWEEN page AND 10000),
+    updated_at INTEGER NOT NULL, PRIMARY KEY(user_id,edition_id,pdf_sha)
+);
+CREATE INDEX IF NOT EXISTS reading_progress_recent ON reading_progress(user_id,updated_at DESC);
 CREATE TABLE IF NOT EXISTS rate_limits(
     key TEXT PRIMARY KEY, hits INTEGER NOT NULL, expires_at INTEGER NOT NULL
 );
@@ -346,6 +354,54 @@ class Library:
         return private_json({"ok": True})
 
 
+    def progress_get(self, request: Request, archive: Archive, edition=None):
+        if edition is not None and (not isinstance(edition,str) or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,79}",edition)):
+            raise ApiError(400,"Invalid edition identifier.")
+        with self.db() as c:
+            sess=self.require_session(request,c)
+            query="SELECT edition_id,pdf_sha,title,author,page,pages,updated_at FROM reading_progress WHERE user_id=?"
+            params=[sess["user_id"]]
+            if edition is not None:query+=" AND edition_id=?";params.append(edition)
+            rows=c.execute(query+" ORDER BY updated_at DESC,edition_id,pdf_sha LIMIT ?",(*params,MAX_BOOKS)).fetchall()
+        records=archive.pdf_records(only=edition) if rows else {}
+        result=[]
+        for row in rows:
+            item=dict(row); current=records.get(item["edition_id"])
+            available=bool(current and current["sha256"]==item["pdf_sha"] and current.get("pages")==item["pages"] and 1<=item["page"]<=item["pages"])
+            item["available"]=available
+            item["resume_url"]=f'/reading-room.html?edition={item["edition_id"]}&page={item["page"]}' if available else None
+            result.append(item)
+        return private_json({"items":result})
+
+    def progress_write(self,request: Request, data:dict, archive:Archive, delete=False):
+        sess=self.require_session(request);self.require_csrf(request,sess)
+        eid,sha256=data.get("edition_id"),data.get("pdf_sha")
+        if not isinstance(eid,str) or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,79}",eid) or not isinstance(sha256,str) or not re.fullmatch(r"[0-9a-f]{64}",sha256):
+            raise ApiError(400,"Invalid edition or file digest.")
+        self.rate([("progress-write:"+str(sess["user_id"]),180,300)])
+        if not delete:
+            current=archive.pdf_record(eid)
+            if not current:raise ApiError(404,"Edition unavailable.")
+            if current["sha256"]!=sha256:raise ApiError(409,"This PDF edition has changed. Open it again before saving.")
+            total=current.get("pages");page=data.get("page")
+            if type(total) is not int or not 1<=total<=10000:raise ApiError(409,"Verified page metadata is temporarily unavailable.")
+            if type(page) is not int or not 1<=page<=total:raise ApiError(400,"Page is outside this exact PDF edition.")
+        with self.db() as c:
+            c.execute("BEGIN IMMEDIATE");sess=self.require_session(request,c);self.require_csrf(request,sess);uid=sess["user_id"]
+            if delete:
+                c.execute("DELETE FROM reading_progress WHERE user_id=? AND edition_id=? AND pdf_sha=?",(uid,eid,sha256))
+            else:
+                existing=c.execute("SELECT 1 FROM reading_progress WHERE user_id=? AND edition_id=? AND pdf_sha=?",(uid,eid,sha256)).fetchone()
+                count=c.execute("SELECT COUNT(*) FROM reading_progress WHERE user_id=?",(uid,)).fetchone()[0]
+                if not existing and count>=MAX_BOOKS:raise ApiError(409,"Saved page limit reached. Remove a marker first.")
+                updated=int(time.time()*1000)
+                c.execute("""INSERT INTO reading_progress(user_id,edition_id,pdf_sha,title,author,page,pages,updated_at)
+                    VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(user_id,edition_id,pdf_sha) DO UPDATE SET
+                    title=excluded.title,author=excluded.author,page=excluded.page,pages=excluded.pages,updated_at=excluded.updated_at""",
+                    (uid,eid,sha256,current["title"],current["author"],page,total,updated))
+        return private_json({"ok":True})
+
+
 def credentials(data):
     username, password = data.get("username"), data.get("password")
     if not isinstance(username, str) or not USERNAME.fullmatch(username):
@@ -491,6 +547,20 @@ def create_app(db_path=None, public_dir=None, origins=None, secure=None, archive
         library.require_origin(request)
         data = await read_json(request)
         return await run_in_threadpool(library.shelf_write, request, data, True)
+
+    @web.get("/api/reading-progress")
+    def reading_progress(request:Request, edition:str|None=None):
+        return library.progress_get(request,archive,edition)
+
+    @web.post("/api/reading-progress")
+    async def save_reading_progress(request:Request):
+        library.require_origin(request);data=await read_json(request)
+        return await run_in_threadpool(library.progress_write,request,data,archive,False)
+
+    @web.delete("/api/reading-progress")
+    async def delete_reading_progress(request:Request):
+        library.require_origin(request);data=await read_json(request)
+        return await run_in_threadpool(library.progress_write,request,data,archive,True)
 
     @web.get("/api/text-search")
     def text_search(request: Request, q: str, phrase: bool = False, edition: str | None = None):

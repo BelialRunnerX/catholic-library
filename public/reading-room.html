@@ -14,6 +14,7 @@
     <button type="button" id="rr-zoom-out" aria-label="Zoom out">−</button><label class="sr-only" for="rr-zoom">Zoom level</label><select id="rr-zoom"><option value="fit">Fit width</option><option value=".75">75%</option><option value="1">100%</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option><option value="2.5">250%</option></select><button type="button" id="rr-zoom-in" aria-label="Zoom in">+</button>
     <button type="button" id="rr-fullscreen" hidden>Fullscreen</button>
   </div>
+  <section class="rr-progress" aria-label="Private reading progress"><div><strong>My reading progress</strong><p id="rr-progress-status" role="status" aria-live="polite">Checking account…</p></div><a id="rr-progress-signin" href="/bookshelf.html" hidden>Sign in to save pages</a><button type="button" id="rr-progress-resume" hidden>Resume saved page</button><button type="button" id="rr-progress-save" hidden disabled>Save current page</button></section>
   <form class="pdf-find" id="rr-find-form"><label class="sr-only" for="rr-find">Search document text</label><input id="rr-find" type="search" placeholder="Find text in this PDF" maxlength="150"><button type="submit">Find</button><button type="button" id="rr-stop" hidden>Stop</button><span id="rr-find-status" role="status"></span></form>
   <div id="rr-find-results" class="pdf-find-results" hidden></div>
   <p id="rr-pdf-status" role="status" aria-live="polite">Opening the PDF…</p>

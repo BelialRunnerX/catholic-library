@@ -36,7 +36,7 @@ async function openEdition(id){
  const d=link('Download PDF','/archive/download/'+id);d.className='primary';$('rr-actions').append(d,link('Open PDF separately','/archive/pdf/'+id));
  for(const [name,key] of [['Original source','source_item'],['Source rights notice','source_license']]){const a=external(name,r[key]);if(a)$('rr-actions').append(a);}
  for(let rid of r.related_catalogue_ids||[]){if(typeof rid==='string')$('rr-actions').append(link('Related catalogue work (other edition)','/catalogue?resource='+encodeURIComponent(rid)));}
- try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id);}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
+ try{const viewer=await import('/pdf-reader.mjs');await viewer.startPdfReader(id,r);}catch(err){console.warn('PDF viewer unavailable:',err?.message);fallbackPDF(id);}
 }
 let searchGeneration=0,searchController=null;
 async function searchArchiveText(){

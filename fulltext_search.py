@@ -61,6 +61,9 @@ def search(archive,q,phrase=False,edition=None,limit=MAX_RESULTS):
                 valid[r['edition_id']]=r
             if not valid:return unavailable
             searchable=sum(r['indexed_pages'] for r in valid.values())
+            # When a reviewed scan is served before the publisher emits page metadata,
+            # the exact current SHA-matched index may supply its real page count.
+            total+=sum(r['pages'] for eid,r in valid.items() if records[eid].get('pages') is None)
             allowed=[eid for eid in valid if edition is None or eid==edition]
             candidates=[]
             if allowed:
