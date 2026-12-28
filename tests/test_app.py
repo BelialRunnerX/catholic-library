@@ -112,6 +112,28 @@ class TestLibrary(unittest.TestCase):
         self.assertEqual(self.post(self.a,"/api/bookshelf",self.book(),csrf=csrf,origin="https://evil.invalid").status_code,403)
         self.assertEqual(self.post(self.a,"/api/bookshelf",self.book(),csrf=csrf).status_code,200)
 
+    def test_account_only_bookshelf_ui_and_custom_books(self):
+        public=self.a.get("/").text
+        script=self.a.get("/app.js").text
+        self.assertNotIn('nav-saved',public)
+        self.assertNotIn('data-save=',script)
+        self.assertNotIn('localStorage',script)
+        self.assertNotIn('add-dialog',public)
+        self.assertIn('bookshelf.html?add=',script)
+        self.assertIn('Sign in to keep a private',public)
+        shelf=self.a.get("/bookshelf.html").text
+        self.assertIn("isn't in the online catalogue",shelf)
+        self.assertIn('id="shelfapp" hidden',shelf)
+        self.assertNotIn('local bookmarks',shelf)
+        self.assertEqual(self.a.get("/api/bookshelf").status_code,401)
+        self.assertEqual(self.post(self.a,"/api/bookshelf",self.book(id="private-book",title="My private book" )).status_code,401)
+        ca=self.signup(self.a,"ShelfReader")
+        custom=dict(self.book(id="private-book",title="My private book",owned=True),url="",isbn="9781234567890",notes="Private reading notes")
+        self.assertEqual(self.post(self.a,"/api/bookshelf",custom,csrf=ca).status_code,200)
+        self.assertEqual(self.a.get("/api/bookshelf").json()["items"][0]["title"],"My private book")
+        self.assertEqual(self.b.get("/api/bookshelf").status_code,401)
+        self.assertNotIn("My private book",self.a.get("/catalog.json").text)
+
     def test_signup_login_logout_rotation_and_password_storage(self):
         c1=self.signup(self.a,"Sample_User")
         old=self.a.cookies.get("__Host-bcl_session")

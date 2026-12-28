@@ -65,7 +65,7 @@
   const selectedSets=s=>Object.fromEntries(dimensions.map(({key})=>[key,new Set(selections(s[key]).map(normal).filter(Boolean))]));
   function recordMatches(r,s,ignoreCategory=false,subject=null){
     const record=buildIndex([r]).records[0],selected=selectedSets(s);
-    return (!s.featured||r.featured)&&(!s.savedOnly||s.saved?.has(r.id))&&scoreRecord(record,s.query,subject)>0&&dimensions.every(({key})=>ignoreCategory&&key==='category'||!selected[key].size||record.facets[key].some(v=>selected[key].has(v)));
+    return (!s.featured||r.featured)&&scoreRecord(record,s.query,subject)>0&&dimensions.every(({key})=>ignoreCategory&&key==='category'||!selected[key].size||record.facets[key].some(v=>selected[key].has(v)));
   }
   function sortRows(rows,s){
     return rows.sort((a,b)=>{const x=a.r,y=b.r;
@@ -85,7 +85,7 @@
     const rows=[];
     for(const record of idx.records){
       const {r,facets}=record;
-      if(s.featured&&!r.featured||s.savedOnly&&!s.saved?.has(r.id))continue;
+      if(s.featured&&!r.featured)continue;
       const score=scoreRecord(record,s.query,subject);if(!score)continue;
       const failures=[];
       for(const {key} of dimensions)if(selected[key].size&&!facets[key].some(v=>selected[key].has(v)))failures.push(key);
@@ -108,8 +108,8 @@
   function readState(params){
     const p=params instanceof URLSearchParams?params:new URLSearchParams(params),s={};
     for(const {key} of dimensions)s[key]=[...new Map(p.getAll(key).filter(x=>normal(x)).map(v=>[normal(v),v])).values()];
-    s.query=p.get('q')||'';s.featured=p.get('featured')==='1';s.savedOnly=p.get('saved')==='1';
-    s.mode=p.get('mode')==='sources'?'sources':s.savedOnly?'saved':'catalogue';
+    s.query=p.get('q')||'';s.featured=p.get('featured')==='1';
+    s.mode=p.get('mode')==='sources'?'sources':'catalogue';
     s.sort=['relevance','title','author','oldest','newest'].includes(p.get('sort'))?p.get('sort'):'relevance';
     s.view=p.get('view')==='list'?'list':'grid';s.page=Math.max(1,Math.min(100000,Math.floor(Number(p.get('page')))||1));
     s.resource=p.get('resource')||null;return s;
@@ -119,7 +119,7 @@
     if(s.query)p.set('q',s.query);
     for(const {key} of dimensions)for(const v of selections(s[key]))p.append(key,v);
     if(s.featured)p.set('featured','1');
-    if(mode==='sources')p.set('mode','sources');else if(mode==='saved'||s.savedOnly)p.set('saved','1');
+    if(mode==='sources')p.set('mode','sources');
     if(s.sort&&s.sort!=='relevance')p.set('sort',s.sort);
     if(s.view==='list')p.set('view','list');
     if(s.page>1)p.set('page',s.page);

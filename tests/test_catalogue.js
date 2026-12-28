@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const C=require('../public/catalog-utils.js');
 const rows=require('../public/catalog.json');
-const base={sort:'relevance',query:'',saved:new Set()};
+const base={sort:'relevance',query:''};
 const by=(query,options={})=>C.filtered(rows,{...base,query,...options});
 for(const topic of ['Papal primacy','Grace','Eucharist','Tradition']){
  const result=by(topic),expected=rows.filter(r=>C.hasTopic(r,topic));
@@ -52,18 +52,19 @@ assert.equal(normalizedDuplicates.rows.length,rows.filter(r=>C.hasTopic(r,"Grace
 assert.equal(normalizedDuplicates.facets.topic.filter(x=>x.selected).length,1);
 const dateFilter=get({date:['Before 500','Date unspecified'],era:['Patristic'],access:['Free online','Free online (publisher index)']});
 assert.deepEqual(keys(dateFilter),expecting(r=>r.era==='Patristic'&&['Before 500','Date unspecified'].includes(C.dateBucket(r.year))&&['Free online','Free online (publisher index)'].includes(r.access)));
-const saved=get({savedOnly:true,saved:new Set(['r193','r103']),query:'Papal primacy'});
-assert.deepEqual(keys(saved),new Set(['r193','r103']));
+// The public catalogue never filters by a private/device shelf.
+assert.deepEqual(keys(get({savedOnly:true,saved:new Set(['r193','r103']),query:'Papal primacy'})),keys(get({query:'Papal primacy'})));
+assert.equal(C.readState('?saved=1').mode,'catalogue');
 const noDup=[{id:'x',title:'test',author:'a',topics:['Grace','GRACE','Grace '],year:3},{id:'y',title:'test',author:'a',topics:['Grace'],year:null}];
 assert.equal(C.faceted(noDup,base).facets.topic.find(x=>x.id==='grace').count,2);
-const urlState={...filterSet,query:'papal primacy',featured:true,savedOnly:true,sort:'newest',page:3,view:'list'};
-const queryString=C.writeState(urlState,'saved').toString();
+const urlState={...filterSet,query:'papal primacy',featured:true,sort:'newest',page:3,view:'list'};
+const queryString=C.writeState(urlState,'catalogue').toString();
 const decoded=C.readState(queryString);
-for(const k of ['author','source','kind','topic','query','featured','savedOnly','sort','page','view'])assert.deepEqual(decoded[k],urlState[k],k);
+for(const k of ['author','source','kind','topic','query','featured','sort','page','view'])assert.deepEqual(decoded[k],urlState[k],k);
 assert.deepEqual(C.readState('?topic=Grace&category=Fathers').topic,['Grace']);
 assert.equal(C.readState('?page=-3&sort=invalid&view=unknown').page,1);
 assert.equal(C.readState('?page=-3&sort=invalid&view=unknown').sort,'relevance');
 assert.equal(C.readState('?mode=sources').mode,'sources');
 let testLarge=[...rows,...rows,...rows,...rows];
 const t=Date.now();C.faceted(testLarge,filterSet);for(let i=0;i<20;i++)C.faceted(testLarge,{...filterSet,query:i%2?'Grace':''});
-console.log('Multiple selections, disjunctive counts, normalized subject intersection, dates, availability, saved shelf and repeated URL state passed. 20 mixed queries over '+testLarge.length+' records: '+(Date.now()-t)+'ms');
+console.log('Multiple selections, disjunctive counts, normalized subject intersection, dates, availability, account-only shelf separation and repeated URL state passed. 20 mixed queries over '+testLarge.length+' records: '+(Date.now()-t)+'ms');
