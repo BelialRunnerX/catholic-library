@@ -83141,26 +83141,27 @@
   },
   {
     "id": "ext-1d6580651f952361",
-    "title": "The Apostolic fathers",
-    "author": "Lake, Kirsopp, 1872-1946",
+    "title": "The Apostolic Fathers, Volume I (1965 reprint of Lake’s 1912 edition)",
+    "author": "Apostolic Fathers; Kirsopp Lake (translator and editor)",
     "category": "Fathers",
     "kind": "Book",
     "source": "Internet Archive",
     "era": "Modern",
-    "authority": "Reference / scholarship",
+    "authority": "Historical edition or anthology; translation/editorial commentary not magisterial",
     "url": "https://archive.org/details/theapostolicfath00unknuoft",
     "topics": [
       "Patristics",
-      "Church history"
+      "Church history",
+      "Apostolic Fathers"
     ],
-    "summary": "Historical print resource catalogued by Internet Archive (1912); source metadata lists 438 scanned images. Verify the edition and doctrinal context before citation. Catalog metadata, not a doctrinal endorsement.",
-    "year": 1912,
+    "summary": "Greek–English facing-text collection: First and Second Clement, Ignatius, Polycarp, Didache and Barnabas. The precise scan contains a 1965 reprint and contemporary publisher material, despite the provider’s earlier series date. Historical primary texts and translator’s introductions; link only.",
+    "year": 1965,
     "featured": false,
-    "access": "Free public archive item (index; not independently tested)",
+    "access": "Free online",
     "language": "English / Ancient Greek",
-    "source_index": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A%5B1450+TO+1929%5D+AND+NOT+access-restricted-item%3Atrue+AND+%28collection%3Aamericana+OR+collection%3Atoronto+OR+collection%3Aeuropeanlibraries+OR+collection%3Arobarts+OR+collection%3Abostonpubliclibrary+OR+collection%3Auniversity_of_illinois_urbana_champaign+OR+collection%3Aprinceton+OR+collection%3Alibrary_of_congress+OR+collection%3Auniversity_of_alberta_libraries%29+AND+%28subject%3A%22Church+fathers%22+OR+subject%3A%22Christian+literature%2C+Early%22+OR+subject%3A%22Fathers+of+the+church%22+OR+subject%3A%22Scholasticism%22+OR+subject%3A%22Patrology%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=subject&fl%5B%5D=language&fl%5B%5D=publisher&fl%5B%5D=collection&fl%5B%5D=contributor&fl%5B%5D=access-restricted-item&fl%5B%5D=imagecount&fl%5B%5D=mediatype&fl%5B%5D=licenseurl&fl%5B%5D=rights&fl%5B%5D=downloads&sort%5B%5D=downloads+desc&rows=1000&page=1&output=json",
-    "edition": "Institutional archive scan, print edition 1912; London : W. Heinemann",
-    "metadata_verification": "Internet Archive public metadata index; access-restricted items excluded by query; destination not checked",
+    "source_index": "https://archive.org/metadata/theapostolicfath00unknuoft",
+    "edition": "Cambridge, Massachusetts: Harvard University Press; London: William Heinemann, 1965. First published September 1912.",
+    "metadata_verification": "Actual 434-page institutional PDF checked against provider MD5 and SHA1; scanned title and copyright leaves explicitly identify 1965, not the catalogue’s 1912–1913 date.",
     "review_required": false,
     "tagging_method": "Publisher bibliographic subjects and title",
     "bibliographic_subjects": [
@@ -83170,15 +83171,10 @@
     "archive_collection": [
       "kellylibrary",
       "toronto",
-      "university_of_toronto",
-      "fav-acornel3",
-      "fav-alexandria7",
-      "fav-alib",
-      "fav-asburyexeg8",
-      "fav-beattyoregonradio"
+      "university_of_toronto"
     ],
     "scan_image_count": 438,
-    "rights_note": "Linked source only. Historical publication year is not an independent rights certification."
+    "rights_note": "Linked source only. The historical 1912 text and the 1965 scan are not identical rights objects: exact reprint and later publisher material not cleared for local hosting."
   },
   {
     "id": "ext-cece5471090d6eff",
