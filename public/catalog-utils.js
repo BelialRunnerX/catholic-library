@@ -64,6 +64,24 @@
     const component=Number.isInteger(page)?orangeComponents.find(c=>page>=c.start&&page<=c.end):null;
     return {role:ROLE.mixed,component:component||null,components:orangeComponents,note:'Individually reviewed scan. Section ranges use PDF viewer pages, not printed pagination. Editorial headings may appear on primary-text pages; verify each passage before quoting.'};
   }
+  // A passage points only to an explicitly reviewed catalogue identity and
+  // the exact edition SHA/page count seen in the current live archive.
+  // A changed or missing PDF must never inherit an old location.
+  const cyprianPDF={edition:'ia-anc-08',sha:'d21d886c2f9f82a3014c3913ef221a9028d7f4287ae8392cd907b873bbc64be0',pages:428};
+  const zollnerPDF={edition:'ia-pulpitorator03zolluoft',sha:'7159cbab5b09136f5709ad087f986c2127944c10a88d3496a7e92380bfae401c',pages:446};
+  const passages={
+    'ext-571cca1a7ed2a47f':{url:'https://www.newadvent.org/fathers/050651.htm',pdf:cyprianPDF,items:[{page:137,title:'Epistle 51, section 8 — Cornelius and the place of Peter',note:'The letter discusses Roman episcopal succession and the legitimacy of Cornelius.'}]},
+    'ext-6c0fc6ef4dad0276':{url:'https://www.newadvent.org/fathers/050654.htm',pdf:cyprianPDF,items:[{page:166,title:'Epistle 54 (Oxford 59), section 14 — Rome and priestly unity',note:'Read the discussion of the chair of Peter together with its reference to each pastor’s assigned flock and local cases.'}]},
+    'ext-e0e03eec9aa9d144':{url:'https://www.newadvent.org/fathers/050670.htm',pdf:cyprianPDF,items:[{page:231,title:'Epistle 70, section 3 — Peter and Paul',note:'Discusses primacy language and cautions against arrogantly asserting it during a dispute.'}]},
+    'ext-f6c7f79e06732829':{url:'https://www.newadvent.org/fathers/050701.htm',pdf:cyprianPDF,items:[{page:330,title:'On the Unity of the Church, section 4',note:'New Advent numbers this Treatise 1; the 1868 edition numbers it Treatise III. Brackets mark variant readings; see the original scan before quoting.'}]},
+    'ext-48f15c655c101eba':{url:'https://archive.org/details/pulpitorator03zolluoft',pdf:zollnerPDF,items:[{page:417,title:'Printed p. 449 — The Infallibility of the Pope',note:'A historical catechetical sermon on infallibility, not an independent magisterial definition.'},{page:422,title:'Printed pp. 454–455 — The Election and Coronation of the Pope',note:'The opening discusses Peter’s headship and governing the Church through successors; distinct from the infallibility sermon.'}]}
+  };
+  function reviewedPassages(r,editions){
+    if(!r||!Object.hasOwn(passages,r.id)||!Array.isArray(editions))return [];
+    const review=passages[r.id];if(r.url!==review.url)return [];
+    const e=editions.find(e=>e&&e.edition_id===review.pdf.edition&&e.sha256===review.pdf.sha&&e.pages===review.pdf.pages&&e.format==='pdf');
+    return e?review.items.map(x=>({...x,url:'/reading-room.html?edition='+encodeURIComponent(e.edition_id)+'&page='+x.page})): [];
+  }
   const dimensions=[
     {key:'category',label:'Collection',plural:'Collections',open:true},
     {key:'author',label:'Author',plural:'Authors',search:true},
@@ -183,6 +201,6 @@
   }
   const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null;}catch{return null;}};
   const citation=r=>[r.author,r.title+(r.year?' ('+r.year+')':''),r.source,r.url].filter(Boolean).join('. ');
-  const api={normal,hasTopic,exactSubject,searchScore,matches:recordMatches,filtered,faceted,dimensions,selections,dateBucket,readState,writeState,safeUrl,citation,profile,editionProfile,ROLE,CHIETI};
+  const api={normal,hasTopic,exactSubject,searchScore,matches:recordMatches,filtered,faceted,dimensions,selections,dateBucket,readState,writeState,safeUrl,citation,profile,editionProfile,reviewedPassages,ROLE,CHIETI};
   if(typeof module!=='undefined')module.exports=api;else root.Catalogue=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
